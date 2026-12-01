@@ -9,8 +9,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MANAGED = "--managed" in sys.argv
-ORIGIN = "http://127.0.0.1:62301" if MANAGED else "http://127.0.0.1:62300"
-COMPOSE = (["docker", "compose", "-f", "deploy/managed.smoke.yaml"] if MANAGED else
+FREE = "--free" in sys.argv
+ORIGIN = "http://127.0.0.1:62302" if FREE else "http://127.0.0.1:62301" if MANAGED else "http://127.0.0.1:62300"
+COMPOSE = (["docker", "compose", "-f", "deploy/free.smoke.yaml"] if FREE else
+           ["docker", "compose", "-f", "deploy/managed.smoke.yaml"] if MANAGED else
            ["docker", "compose", "-f", "deploy/cloud.compose.yaml", "-f", "deploy/cloud.smoke.yaml"])
 
 
@@ -67,8 +69,9 @@ def main():
     checks["recreate_preserves_workspace_and_access"] = True
     inference_code = '''import asyncio,json
 from app.sales.local_ai import configured_local_backend
+from app.sales.remote_ai import configured_remote_backend
 async def run():
- b=configured_local_backend()
+ b=configured_remote_backend() or configured_local_backend()
  r=await b.complete([{'role':'user','content':'Viết một lời chào ngắn bằng tiếng Việt cho cửa hàng. Trả JSON với khóa reply.'}],max_output_tokens=64,timeout_s=90,schema={'type':'object','properties':{'reply':{'type':'string'}},'required':['reply'],'additionalProperties':False})
  value=json.loads(r.text)
  assert value.get('reply') and r.output_tokens>0 and r.status=='complete'
@@ -78,7 +81,7 @@ asyncio.run(run())'''
                             cwd=ROOT, check=True, capture_output=True, text=True, timeout=110)
     checks["real_container_model_completion"] = json.loads(result.stdout)
     report = {"passed": True, "scope": "local Docker only; external HTTPS and cloud host remain unverified", "checks": checks}
-    target = ROOT / (".runtime/cloud-check/managed-receipt.json" if MANAGED else ".runtime/cloud-check/receipt.json")
+    target = ROOT / (".runtime/cloud-check/free-receipt.json" if FREE else ".runtime/cloud-check/managed-receipt.json" if MANAGED else ".runtime/cloud-check/receipt.json")
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False))

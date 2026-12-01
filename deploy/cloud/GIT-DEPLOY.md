@@ -1,5 +1,7 @@
 # Đưa Momo lên host từ GitHub
 
+**Phương án được chọn hiện tại: chỉ dùng miễn phí.** Đọc [FREE-DEPLOY.md](FREE-DEPLOY.md). `railway.json` mặc định dùng web 512 MB và AI ZeroGPU tách biệt. Những cấu hình nguyên model trên một instance bên dưới là lựa chọn tham khảo nếu sau này có ngân sách, chưa được chọn để tạo tài nguyên.
+
 Repo đích do người dùng cung cấp: https://github.com/ThanhDatVN/momo_chatbot.
 Kiểm tra ban đầu ngày 01/12/2026: repo trống. Mã triển khai được chuẩn bị trong checkout riêng, không kèm `.runtime`, DB, token, model weights hay video. Git giữ mã nguồn và kích hoạt build; host vẫn cung cấp RAM, CPU, HTTPS và ổ dữ liệu.
 

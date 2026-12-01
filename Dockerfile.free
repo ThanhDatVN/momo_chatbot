@@ -1,0 +1,17 @@
+FROM python:3.11-slim
+WORKDIR /srv/promotion
+COPY requirements.lock ./
+RUN pip install --no-cache-dir -r requirements.lock
+COPY app ./app
+COPY examples ./examples
+COPY data/sales/source-registry.json data/sales/reference-facts.json ./data/sales/
+COPY data/sales/starter-v1/inputs/ ./data/sales/starter-v1/inputs/
+COPY data/sales/scenarios-v1/inputs/ ./data/sales/scenarios-v1/inputs/
+COPY scripts/run_free_host.py ./run_free_host.py
+RUN useradd --create-home --uid 10001 promotion && mkdir /state && chown promotion:promotion /state
+ENV PROMOTION_DB=/state/db/sales.sqlite3 PROMOTION_LEDGER_DB=/state/db/sales.sqlite3
+ENV PORT=8000 PYTHONUNBUFFERED=1
+EXPOSE 8000
+STOPSIGNAL SIGTERM
+HEALTHCHECK --interval=30s --timeout=5s --start-period=30s CMD python -c "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.environ.get('PORT','8000')+'/ready',timeout=3)"
+ENTRYPOINT ["python", "run_free_host.py"]

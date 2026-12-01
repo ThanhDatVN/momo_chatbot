@@ -22,6 +22,11 @@
       "bytes": 1519
     },
     {
+      "path": "Dockerfile.free",
+      "sha256": "222ce8949223dc8d2fc97eee3b570873b02fd6916c5d9be3c645fe2002746aac",
+      "bytes": 918
+    },
+    {
       "path": "Dockerfile.managed",
       "sha256": "4b2473e730a27d85df38cd68977c3ca006f65c1b72c0c2264695868d38fb72b2",
       "bytes": 1708
@@ -33,8 +38,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "6a67c1d0713412f96f4b57dfa8948fe063a080a64bf8b9d8ae614b1284a38e1b",
-      "bytes": 4090
+      "sha256": "b8eeebdb35a6a6c2a4744087436b6ce8f090370bf2193f474b0c0b0692d8d5c5",
+      "bytes": 4365
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -143,8 +148,8 @@
     },
     {
       "path": "app/main.py",
-      "sha256": "f3d1764e8702cd2620130d90934ca8dfe415aef522a9a7d2b7af01d5d068a01d",
-      "bytes": 7749
+      "sha256": "afeb974a5ce6b9181959824cc92cdc5996fb10ede1ff286779d52824aff7710c",
+      "bytes": 7840
     },
     {
       "path": "app/model_reconciliation.py",
@@ -193,8 +198,8 @@
     },
     {
       "path": "app/sales/ai_service.py",
-      "sha256": "6a7ff3796847ef81962c2e6954d179ae6ed664281994f764e4da189e6bc5f371",
-      "bytes": 11669
+      "sha256": "0e03ae9b735396228119f2818cb1a2bca69e4a784fcfbd41b78c69cfdee1cbf9",
+      "bytes": 11759
     },
     {
       "path": "app/sales/api.py",
@@ -342,6 +347,11 @@
       "bytes": 12369
     },
     {
+      "path": "app/sales/remote_ai.py",
+      "sha256": "4a135897b5037364ae2e0f2e6561d3a7bdba501668f4249e2bf2953a7520eb50",
+      "bytes": 6391
+    },
+    {
       "path": "app/sales/retention.py",
       "sha256": "6777eda033de6ad6314c72afc6212c3e5abe693047fa092b6234fd329de7d924",
       "bytes": 2107
@@ -428,8 +438,8 @@
     },
     {
       "path": "app/static/sales-ai.js",
-      "sha256": "55cc7372c423811aa61038b2c75734e1f98246f639f3556e6b1b9d6f26b433c6",
-      "bytes": 16854
+      "sha256": "7c2318b5e6b2f124f315be0b072cb8416cca557c45fbdec60bee5d719ef59e27",
+      "bytes": 17633
     },
     {
       "path": "app/static/sales-care.css",
@@ -952,9 +962,14 @@
       "bytes": 296
     },
     {
+      "path": "deploy/cloud/FREE-DEPLOY.md",
+      "sha256": "a0e7aff7ffb3918adfa6d72c5527524c4e0558065dca42e0e16c680fb13f71a8",
+      "bytes": 3643
+    },
+    {
       "path": "deploy/cloud/GIT-DEPLOY.md",
-      "sha256": "47e2e8f6380276445aa136b00161329d1d68076335a4d8fe4640922c4ca270b1",
-      "bytes": 5570
+      "sha256": "6ad0e2cbb85f20abce4d9b95781f5409e87dd288f6d94275b5c400b4e5edd9a4",
+      "bytes": 5936
     },
     {
       "path": "deploy/cloud/README.md",
@@ -972,9 +987,19 @@
       "bytes": 982
     },
     {
+      "path": "deploy/free.smoke.yaml",
+      "sha256": "02034960c40679948b2b01e8fda5323d965649871f2a9723368d5be19b733651",
+      "bytes": 422
+    },
+    {
       "path": "deploy/managed.smoke.yaml",
       "sha256": "7a16cab6853aabcc9063a12c85d5010eb37fae1cc9a8f7d840fb9810da595797",
       "bytes": 382
+    },
+    {
+      "path": "deploy/railway.managed.json",
+      "sha256": "ccd0296edec233ca5b5378cd96cd5a4981800a0ccc47fc29a540389e891eb8ab",
+      "bytes": 294
     },
     {
       "path": "deploy/sales-model-attestation.example.json",
@@ -985,6 +1010,21 @@
       "path": "deploy/sales.compose.yaml",
       "sha256": "6ee55316a498056a8ddabb98a4452076f397d095549ac230135e544ef0192604",
       "bytes": 988
+    },
+    {
+      "path": "deploy/zerogpu/README.md",
+      "sha256": "bef2e0cb30c2e167853a83d2ac608e68484bca5f22d19ae288f53b548a70d702",
+      "bytes": 735
+    },
+    {
+      "path": "deploy/zerogpu/app.py",
+      "sha256": "c86e4c95fdd26d317fe6c8cc0dfb7aecb3f22d9ee8503fb467fbaea818421df0",
+      "bytes": 3394
+    },
+    {
+      "path": "deploy/zerogpu/requirements.txt",
+      "sha256": "b132b512fe2a2e584a7b47d8949ebb110bc4ed14691c5bc90644c7d0a819ecf0",
+      "bytes": 85
     },
     {
       "path": "evaluation/__init__.py",
@@ -4333,8 +4373,8 @@
     },
     {
       "path": "railway.json",
-      "sha256": "295550e1c5b8b97e1c3fc34494a3c1d5a0ead63854b124c316f5ce28ad9bf233",
-      "bytes": 314
+      "sha256": "636a1f604b67c85377b8168a692f98e9c137ff811b4f2255ca7a69c4083c0d88",
+      "bytes": 340
     },
     {
       "path": "render.yaml",
@@ -4388,8 +4428,8 @@
     },
     {
       "path": "scripts/check_cloud_deployment.py",
-      "sha256": "b790fed71d0f78dd3e2b9c0ff8bc30c8e718817adc4d0a0884da7afeb45f0e8a",
-      "bytes": 4139
+      "sha256": "c528afb49b199267f5cf692bbd5920a23b14cc40b49e8fc699e13a0acb541fc6",
+      "bytes": 4426
     },
     {
       "path": "scripts/check_demo_bootstrap.cjs",
@@ -4438,8 +4478,8 @@
     },
     {
       "path": "scripts/check_managed_workflow.py",
-      "sha256": "a728191c2450b338aabb00ee88f088b63e309ac9ee437a0c246bceaeeb760968",
-      "bytes": 2775
+      "sha256": "9830b5b78dd825933272df3cc5380a731deb68026074896f2f9472c9c6825093",
+      "bytes": 2909
     },
     {
       "path": "scripts/check_milestones.py",
@@ -4633,8 +4673,8 @@
     },
     {
       "path": "scripts/prepare_current_submission.py",
-      "sha256": "abf4d70d7d16579cf23feb4a183948f9c573f116a7ebb3a19f91e7eefdd2ec81",
-      "bytes": 25858
+      "sha256": "97b22ceec96f950c90e9249f4d3658856e01e0ed4a2267a9016920149ffba87a",
+      "bytes": 26305
     },
     {
       "path": "scripts/prepare_demo_ai.py",
@@ -4690,6 +4730,11 @@
       "path": "scripts/replay_bundle.py",
       "sha256": "2c0098a93b95324163b8d323236775dfab9a32bd76e3e12b4c925842d141e4cd",
       "bytes": 720
+    },
+    {
+      "path": "scripts/run_free_host.py",
+      "sha256": "a868360e35f81b0e6b3de55b3bb1f581424f1d61d73b979948f6371fd586db83",
+      "bytes": 948
     },
     {
       "path": "scripts/run_managed_host.py",
@@ -5125,6 +5170,11 @@
       "path": "tests/test_sales_recovery.py",
       "sha256": "c2ed452f6751eee858cbe216f21f541a362afe7c6e6f6a73c1edc86690400425",
       "bytes": 4555
+    },
+    {
+      "path": "tests/test_sales_remote_ai.py",
+      "sha256": "9dfcd297a01d4debe6a15e93418429d6be8a5d2e115bd3096c38c9a78759bbb2",
+      "bytes": 4909
     },
     {
       "path": "tests/test_sales_s6.py",

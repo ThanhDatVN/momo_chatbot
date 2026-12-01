@@ -1,0 +1,19 @@
+name: momo-free-smoke
+services:
+  app:
+    image: momo-free:contest
+    build:
+      context: ..
+      dockerfile: Dockerfile.free
+    init: true
+    restart: unless-stopped
+    env_file: ../.runtime/cloud-check/free.env
+    ports: ["127.0.0.1:62302:8000"]
+    volumes: [state:/state]
+    mem_limit: 512m
+    cpus: 1
+    stop_grace_period: 60s
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+volumes:
+  state:

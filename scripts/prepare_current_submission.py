@@ -182,7 +182,9 @@ Digest trên là model đã kiểm tại máy đội; chỉ dùng khi khớp mod
 
 ## Triển khai từ GitHub
 
-Đọc `deploy/cloud/GIT-DEPLOY.md` để triển khai từ repo lên Railway, Fly.io hoặc Render. `Dockerfile.managed` chạy FastAPI và Ollama trên cùng instance với volume `/state`; cần khoảng 8 GB RAM và 4 vCPU, một replica. Các file `railway.json`, `fly.toml`, `render.yaml` là cấu hình chuẩn bị, chưa phải bằng chứng đã deploy. Không tạo tài nguyên tính tiền trước khi chốt chi phí. Bản VPS Compose nằm tại `deploy/cloud.compose.yaml`.
+Đội chọn chỉ dùng miễn phí: đọc `deploy/cloud/FREE-DEPLOY.md`. `railway.json` dùng `Dockerfile.free` cho web 512 MB / 1 vCPU và SQLite trên volume `/state`; model 4B chạy tại Space ZeroGPU của đội. Khóa giữa web và AI đặt trong secret manager, không đưa vào mã nguồn. Hạn mức miễn phí và thời gian khởi động áp dụng; còn workflow bằng quy tắc khi AI chưa sẵn sàng. Model cloud BF16 và model video local GGUF có fingerprint riêng.
+
+`Dockerfile.managed`, `fly.toml`, `render.yaml` và `deploy/railway.managed.json` giữ phương án một instance khoảng 8 GB / 4 vCPU để tham khảo, chưa được chọn khi chỉ dùng miễn phí. Bản VPS Compose nằm tại `deploy/cloud.compose.yaml`.
 
 Image managed đã build và kiểm tại Docker máy đội: AI thật, quyền truy cập, restart/recreate giữ dữ liệu, workflow bán hàng và bàn giao. Xem `evaluation/results/cloud-container-2026-12-01.json`. Kiểm local này chưa xác minh HTTPS, tốc độ, durability hoặc vận hành của host bên ngoài.
 
@@ -232,13 +234,15 @@ def source():
             if p.suffix not in allowed and not p.name.endswith('.example') and p.name not in ('Caddyfile','Dockerfile'):continue
             if p.name.startswith('.env') and p.name not in ('.env.production.example','.env.sales.example'):continue
             items.append(p)
-    for n in ('requirements.lock','requirements-artifacts.lock','package.json','package-lock.json','Dockerfile','Dockerfile.managed','railway.json','render.yaml','fly.toml','.dockerignore','.gitignore','.gitattributes','THIRD_PARTY_NOTICES.md'):
+    for n in ('requirements.lock','requirements-artifacts.lock','package.json','package-lock.json','Dockerfile','Dockerfile.managed','Dockerfile.free','railway.json','render.yaml','fly.toml','.dockerignore','.gitignore','.gitattributes','THIRD_PARTY_NOTICES.md'):
         p=ROOT/n
         if p.exists():items.append(p)
     payload={p.relative_to(ROOT).as_posix():p.read_bytes() for p in sorted(set(items))}
     payload['README.md']=(SOURCE_README.strip()+'\n').encode();payload['KHAI-BAO.md']=(DISCLOSURES.strip()+'\n').encode()
     private=read(RUN.parent/'private-cases.json');secrets=[r['session']['token'].encode() for r in private['cases']]
     secrets += [os.environ[k].encode() for k in ('OPENAI_API_KEY','AWS_SECRET_ACCESS_KEY') if os.getenv(k)]
+    service_secret=ROOT/'.runtime/cloud-check/model-service-token.txt'
+    if service_secret.exists():secrets.append(service_secret.read_bytes().strip())
     manifest=[]
     with zipfile.ZipFile(FILES/'04-ma-nguon.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for name,content in sorted(payload.items()):

@@ -34,6 +34,7 @@ from app.access_api import router as access_router
 from app.sales.history_api import router as history_router
 from app.revision_history import HistoryError
 from app.sales.local_ai import configured_local_backend
+from app.sales.remote_ai import configured_remote_backend
 from app.sales.ai_service import SalesAIService
 from app.sales.ai_api import router as ai_router
 from fastapi.responses import JSONResponse
@@ -71,7 +72,7 @@ def create_app(*, store=None, provider=_DEFAULT_PROVIDER, sales_backend=_DEFAULT
     app.include_router(router(app.state.projects))
     app.state.sales = SalesService(store,getattr(provider,"backend",None) if sales_backend is _DEFAULT_PROVIDER else sales_backend)
     if local_ai_backend is _DEFAULT_PROVIDER:
-        try:local_ai_backend=configured_local_backend() if auto_local_ai else None
+        try:local_ai_backend=(configured_remote_backend() or configured_local_backend()) if auto_local_ai else None
         except ValueError:local_ai_backend=None
     app.state.sales_ai=SalesAIService(store,local_ai_backend)
     app.include_router(ai_router(app.state.sales_ai))

@@ -28,7 +28,9 @@ Digest trên là model đã kiểm tại máy đội; chỉ dùng khi khớp mod
 
 ## Triển khai từ GitHub
 
-Đọc `deploy/cloud/GIT-DEPLOY.md` để triển khai từ repo lên Railway, Fly.io hoặc Render. `Dockerfile.managed` chạy FastAPI và Ollama trên cùng instance với volume `/state`; cần khoảng 8 GB RAM và 4 vCPU, một replica. Các file `railway.json`, `fly.toml`, `render.yaml` là cấu hình chuẩn bị, chưa phải bằng chứng đã deploy. Không tạo tài nguyên tính tiền trước khi chốt chi phí. Bản VPS Compose nằm tại `deploy/cloud.compose.yaml`.
+Đội chọn chỉ dùng miễn phí: đọc `deploy/cloud/FREE-DEPLOY.md`. `railway.json` dùng `Dockerfile.free` cho web 512 MB / 1 vCPU và SQLite trên volume `/state`; model 4B chạy tại Space ZeroGPU của đội. Khóa giữa web và AI đặt trong secret manager, không đưa vào mã nguồn. Hạn mức miễn phí và thời gian khởi động áp dụng; còn workflow bằng quy tắc khi AI chưa sẵn sàng. Model cloud BF16 và model video local GGUF có fingerprint riêng.
+
+`Dockerfile.managed`, `fly.toml`, `render.yaml` và `deploy/railway.managed.json` giữ phương án một instance khoảng 8 GB / 4 vCPU để tham khảo, chưa được chọn khi chỉ dùng miễn phí. Bản VPS Compose nằm tại `deploy/cloud.compose.yaml`.
 
 Image managed đã build và kiểm tại Docker máy đội: AI thật, quyền truy cập, restart/recreate giữ dữ liệu, workflow bán hàng và bàn giao. Xem `evaluation/results/cloud-container-2026-12-01.json`. Kiểm local này chưa xác minh HTTPS, tốc độ, durability hoặc vận hành của host bên ngoài.
 

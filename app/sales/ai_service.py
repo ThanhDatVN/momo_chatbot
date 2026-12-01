@@ -10,6 +10,7 @@ from app.extraction.models import ExtractionError
 from app.operations import recovery_hold_active
 from app.sales.ai_context import AIError,build_context,signature,validate_answer
 from app.sales.workflow import digest
+from app.sales.remote_ai import ZeroGPUBackend
 
 
 def utc():return datetime.now(timezone.utc)
@@ -52,7 +53,7 @@ def verify_ai_requests(db):
 
 class SalesAIService:
     def __init__(self,store,backend=None):
-        if backend is not None and not getattr(backend,'local_only',False):raise ValueError('local_only_ai_backend_required')
+        if backend is not None and not getattr(backend,'local_only',False) and not isinstance(backend,ZeroGPUBackend):raise ValueError('local_only_ai_backend_required')
         self.store,self.backend=store,backend
         with store.connect() as db:initialize(db)
 

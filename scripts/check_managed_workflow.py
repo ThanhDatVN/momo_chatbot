@@ -3,10 +3,12 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import secrets
+import sys
 import time
 import urllib.request
 
-ORIGIN = "http://127.0.0.1:62301"
+FREE = "--free" in sys.argv
+ORIGIN = "http://127.0.0.1:62302" if FREE else "http://127.0.0.1:62301"
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -45,7 +47,7 @@ def main():
               "human_review_required": True, "outbound_sent": False, "charge_microusd": 0,
               "business_workspace_unchanged_by_ai": True, "latency_s": round(time.monotonic() - started, 3),
               "before_sha256": sha256(json.dumps(before, ensure_ascii=False, sort_keys=True).encode()).hexdigest()}
-    output = ROOT / ".runtime/cloud-check/managed-workflow.json"
+    output = ROOT / (".runtime/cloud-check/free-workflow.json" if FREE else ".runtime/cloud-check/managed-workflow.json")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report))

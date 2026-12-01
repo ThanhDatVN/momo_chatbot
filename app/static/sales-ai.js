@@ -6,6 +6,11 @@ window.SalesAI=(()=>{
  errors.ai_money_requires_quote_workflow="AI không tự viết giá vào nháp giới thiệu hàng. Dùng thẻ nguồn và phần Báo giá để kiểm tra tiền.";
  errors.ai_numbers_require_quote_workflow="Nháp giới thiệu AI cần để số tiền và thông số tại thẻ nguồn. Kiểm tra nguồn và phần Báo giá trước khi dùng.";
  errors.ai_policy_suggestion_not_allowed="Câu hỏi chính sách cần đối chiếu nguồn và điều kiện; nháp có đề xuất nhu cầu ngoài phạm vi đã bị chặn.";
+ errors.remote_model_unavailable="Dịch vụ AI đang khởi động hoặc chưa kết nối được. Bạn có thể tiếp tục bằng quy tắc rồi thử lại.";
+ errors.remote_model_quota="AI đã chạm hạn mức miễn phí. Dữ liệu được giữ; bạn vẫn có thể tiếp tục ca bằng quy tắc.";
+ errors.remote_model_failed="AI chưa hoàn tất lần xử lý này; có thể do hàng đợi hoặc hạn mức miễn phí. Bạn có thể thử lại sau.";
+ errors.remote_model_timeout="AI đang chờ quá lâu. Dữ liệu ca được giữ; tiếp tục bằng quy tắc hoặc thử nháp mới sau.";
+ errors.remote_model_changed="Phiên bản mô hình chưa khớp cấu hình. Người vận hành cần kiểm tra trước khi tiếp tục.";
  const alive=()=>typeof document!=="undefined"&&!!document?.getElementById("ai-status");
  const tell=text=>{if(alive())el("ai-status").textContent=text;};
  const route=(s,cid)=>"/api/sales/"+s.id+"/ai/assist/"+cid;
@@ -24,7 +29,7 @@ window.SalesAI=(()=>{
   SalesWorkspace.applyAccess();
  }
  async function modelStatus(){
-  try{availability=await request("/api/sales-ai/status");if(!alive())return;el("ai-model-status").textContent=availability.ready?(availability.model_result===false?"Test double · kiểm thử giao diện, không phải AI thật":availability.model+" · AI local sẵn sàng · nháp cần người bán kiểm tra"):errors[availability.reason]||"AI chưa sẵn sàng. Bạn vẫn có thể dùng quy tắc.";}
+  try{availability=await request("/api/sales-ai/status");if(!alive())return;el("ai-model-status").textContent=availability.ready?(availability.model_result===false?"Test double · kiểm thử giao diện, không phải AI thật":availability.model+" · AI sẵn sàng · nháp cần người bán kiểm tra"):errors[availability.reason]||"AI chưa sẵn sàng. Bạn vẫn có thể dùng quy tắc.";}
   catch{availability={ready:false};if(alive())el("ai-model-status").textContent="Server này chưa có trạng thái AI. Mở demo AI mới để kiểm tra.";}controls();
  }
  function sourceText(card){
