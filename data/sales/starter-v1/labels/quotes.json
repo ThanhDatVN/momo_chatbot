@@ -1,0 +1,270 @@
+[
+  {
+    "case_id": "q_4037474d3f80",
+    "design_case": "capped_total",
+    "expected": {
+      "discount_vnd": 30000,
+      "payable_vnd": 320000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_1f64847ea585",
+    "design_case": "pickup",
+    "expected": {
+      "discount_vnd": 30000,
+      "payable_vnd": 300000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_9a5f23af78bd",
+    "design_case": "unknown_shipping",
+    "expected": {
+      "discount_vnd": 30000,
+      "payable_vnd": null,
+      "reasons": [
+        "shipping_unknown"
+      ],
+      "status": "needs_clarification",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_d8ce24eb9158",
+    "design_case": "over_budget",
+    "expected": {
+      "discount_vnd": 30000,
+      "payable_vnd": 320000,
+      "reasons": [
+        "hard_budget_exceeded"
+      ],
+      "status": "blocked",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_75c4bff585b6",
+    "design_case": "no_coupon",
+    "expected": {
+      "discount_vnd": 0,
+      "payable_vnd": 350000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_80b6f120c63b",
+    "design_case": "member_true",
+    "expected": {
+      "discount_vnd": 20000,
+      "payable_vnd": 220000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 220000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_f3457ab3e581",
+    "design_case": "member_missing",
+    "expected": {
+      "discount_vnd": null,
+      "payable_vnd": null,
+      "reasons": [
+        "promotion_flag_unknown"
+      ],
+      "status": "needs_clarification",
+      "subtotal_vnd": 220000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_d204ef1030c8",
+    "design_case": "member_false",
+    "expected": {
+      "discount_vnd": 0,
+      "payable_vnd": 240000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 220000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_bfcaf7fdf1b4",
+    "design_case": "used_coupon",
+    "expected": {
+      "discount_vnd": 0,
+      "payable_vnd": 350000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_aed5e86bae28",
+    "design_case": "coupon_before_start",
+    "expected": {
+      "discount_vnd": 0,
+      "payable_vnd": 350000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_08c8e347516e",
+    "design_case": "coupon_at_exclusive_end",
+    "expected": {
+      "discount_vnd": 0,
+      "payable_vnd": 350000,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_23140a6b3154",
+    "design_case": "fraction_half_up",
+    "expected": {
+      "discount_vnd": 10001,
+      "payable_vnd": 110004,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 100005
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_926824bd36af",
+    "design_case": "fraction_unknown",
+    "expected": {
+      "discount_vnd": null,
+      "payable_vnd": null,
+      "reasons": [
+        "rounding_unknown"
+      ],
+      "status": "needs_clarification",
+      "subtotal_vnd": 100005
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_fc0b52a54e7f",
+    "design_case": "fraction_floor",
+    "expected": {
+      "discount_vnd": 10000,
+      "payable_vnd": 110005,
+      "reasons": [],
+      "status": "ready_for_draft",
+      "subtotal_vnd": 100005
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_717d91d5a564",
+    "design_case": "stock_zero",
+    "expected": {
+      "discount_vnd": 15000,
+      "payable_vnd": 155000,
+      "reasons": [
+        "insufficient_stock"
+      ],
+      "status": "blocked",
+      "subtotal_vnd": 150000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_806f2680c436",
+    "design_case": "stock_unknown",
+    "expected": {
+      "discount_vnd": 18000,
+      "payable_vnd": 182000,
+      "reasons": [
+        "stock_unknown"
+      ],
+      "status": "needs_clarification",
+      "subtotal_vnd": 180000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_00ca34209cc4",
+    "design_case": "price_unknown",
+    "expected": {
+      "discount_vnd": null,
+      "payable_vnd": null,
+      "reasons": [
+        "price_unknown"
+      ],
+      "status": "needs_clarification",
+      "subtotal_vnd": null
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  },
+  {
+    "case_id": "q_0f613e0b79c6",
+    "design_case": "quote_expired",
+    "expected": {
+      "discount_vnd": 30000,
+      "payable_vnd": 320000,
+      "reasons": [
+        "quote_expired"
+      ],
+      "status": "stale",
+      "subtotal_vnd": 330000
+    },
+    "label_method": "Integer fixture oracle; independent Decimal validation required",
+    "review_status": "pending_human_review",
+    "reviewer": null
+  }
+]

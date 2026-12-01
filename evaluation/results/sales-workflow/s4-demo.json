@@ -1,0 +1,15 @@
+{
+  "database": ".runtime/sales-s4-demo.sqlite3",
+  "workspace_id": "sales_import_be9a19ea83c39319cb596716aca97c03",
+  "case_id": "case_671efa8d276d4674b2afec159c33001e",
+  "status": "assigned",
+  "history_events": 7,
+  "readback_same_stored_case_and_packet_context": true,
+  "purchase_policy": "historical_interval",
+  "manual_task_count": 1,
+  "proposed_gap_count": 1,
+  "origin": "synthetic_native_manual_no_human_approval",
+  "f10_extraction": false,
+  "real_model_calls": 0,
+  "actual_api_charge_microusd": 0
+}

@@ -1,0 +1,11 @@
+{
+  "origin": "http://127.0.0.1:54463",
+  "ready": true,
+  "html": true,
+  "served_js_matches": true,
+  "unauthorized_404": true,
+  "normal_demo_not_recovery_held": true,
+  "verify_cli_passed": true,
+  "verify_cli_read_only": true,
+  "passed": true
+}

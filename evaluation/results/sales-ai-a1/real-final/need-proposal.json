@@ -1,0 +1,179 @@
+{
+  "http_status": 200,
+  "body": {
+    "workspace_id": "sales_import_dd8a369f0442dc771c3bb4348518be4d",
+    "version": 3,
+    "conversation": {
+      "id": "conv_1d705a3e61894e789e3ab9441319eb6a",
+      "shop_id": "shop_demo",
+      "origin": "synthetic",
+      "source_ids": [
+        "source_a51580a199054363981b4d5c004bd07e"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "customer_id": "customer_demo_1",
+      "order_id": null,
+      "messages": [
+        {
+          "id": "needs_probe",
+          "role": "customer",
+          "at": "2026-11-29T15:38:08.448127Z",
+          "text": "Mình dùng thiết bị mẫu C.",
+          "source_id": "source_a51580a199054363981b4d5c004bd07e",
+          "received_at": "2026-11-29T15:38:08.448127Z",
+          "request_hash": "f53bd9ab97069190bf2677ec353dcfe3e8a7a4b44248302bff1b67a0b078b3cc",
+          "confirmed_updates": {},
+          "proposal_updates": null
+        }
+      ]
+    },
+    "profile": {
+      "id": "profile_48fea49c82e64c03a90f18145e3495e2",
+      "shop_id": "shop_demo",
+      "origin": "synthetic",
+      "source_ids": [
+        "source_a51580a199054363981b4d5c004bd07e"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "conversation_id": "conv_1d705a3e61894e789e3ab9441319eb6a",
+      "customer_id": "customer_demo_1",
+      "revision": 1,
+      "slots": {
+        "device_id": {
+          "value": "device_c",
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "needs_probe",
+              "start": 0,
+              "end": 25
+            }
+          ],
+          "supersedes_revision": null,
+          "alternatives": []
+        }
+      },
+      "previous_profile_id": null,
+      "invalidated_quote_ids": [],
+      "revised_at": "2026-11-29T15:38:14.633530Z",
+      "changed_fields": [
+        "device_id"
+      ],
+      "through_message_id": "needs_probe"
+    },
+    "profile_history": [
+      {
+        "id": "profile_48fea49c82e64c03a90f18145e3495e2",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "source_a51580a199054363981b4d5c004bd07e"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "conversation_id": "conv_1d705a3e61894e789e3ab9441319eb6a",
+        "customer_id": "customer_demo_1",
+        "revision": 1,
+        "slots": {
+          "device_id": {
+            "value": "device_c",
+            "status": "known",
+            "constraint": "hard",
+            "evidence": [
+              {
+                "message_id": "needs_probe",
+                "start": 0,
+                "end": 25
+              }
+            ],
+            "supersedes_revision": null,
+            "alternatives": []
+          }
+        },
+        "previous_profile_id": null,
+        "invalidated_quote_ids": [],
+        "revised_at": "2026-11-29T15:38:14.633530Z",
+        "changed_fields": [
+          "device_id"
+        ],
+        "through_message_id": "needs_probe"
+      }
+    ],
+    "recommendation": {
+      "id": "recommendation_40974cb3bade48cf9beb4da8a26a0aeb",
+      "shop_id": "shop_demo",
+      "origin": "synthetic",
+      "source_ids": [
+        "source_a51580a199054363981b4d5c004bd07e"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "conversation_id": "conv_1d705a3e61894e789e3ab9441319eb6a",
+      "customer_id": "customer_demo_1",
+      "profile_id": "profile_48fea49c82e64c03a90f18145e3495e2",
+      "profile_revision": 1,
+      "trigger_message_id": "needs_probe",
+      "created_at": "2026-11-29T15:38:14.633530Z",
+      "data_fingerprint": "6c661cdf4763ef4d968db6fadb8f5a7ab9ffffad00984232e07acafa737b3f2d",
+      "mode": "fallback",
+      "model_error": "proposal_requires_review",
+      "calls": [
+        {
+          "id": "call_f7a84da7b3c54742b276c7aba402d1a2",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "43bbde903269be11020449c54acad4de19793024b0da9537c9abbe21936bdca9",
+          "status": "success",
+          "latency_ms": 6123,
+          "input_tokens": 360,
+          "output_tokens": 88,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "pending_fields": [
+        "device_id"
+      ],
+      "changed_fields": [
+        "device_id"
+      ],
+      "state": "needs_information",
+      "question": {
+        "field": "product_type",
+        "text": "Bạn đang cần sạc, cáp, ốp hay pin dự phòng?",
+        "reason": "Cần loại hàng để giới hạn catalog phù hợp."
+      },
+      "choices": [],
+      "rejected": [],
+      "no_match_reasons": [
+        "Catalog đã xét chưa có đủ dữ kiện hoặc loại hàng được yêu cầu."
+      ],
+      "warnings": [
+        "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+        "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán.",
+        "Một số đề xuất chưa đủ bằng chứng ngữ nghĩa; người bán cần kiểm tra và xác nhận thủ công."
+      ],
+      "stale": false
+    },
+    "ai_configured": true,
+    "quote_service_ready": true,
+    "analysis_pending": false,
+    "pending_message_ids": []
+  }
+}

@@ -1,0 +1,12 @@
+{$PROMOTION_DOMAIN} {
+    request_body {
+        max_size 2MB
+    }
+    header X-Content-Type-Options nosniff
+    reverse_proxy ollama:8000 {
+        transport http {
+            response_header_timeout 120s
+        }
+    }
+    # No access logs: workspace capability links must not enter logs.
+}

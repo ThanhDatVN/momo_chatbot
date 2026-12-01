@@ -1,0 +1,41 @@
+{
+  "error": "invalid_evidence_locator",
+  "calls": [
+    {
+      "id": "call_a9dbfbfae4064012b0b4b720a8a7c5bd",
+      "provider": "test_double",
+      "model": "scripted-integration-fixture",
+      "model_result": false,
+      "prompt_hash": "54bbc561b764002b7c9b14ff7e80cd0ad40ea736b6231b2bc830526b73aa986a",
+      "status": "invalid_evidence_locator",
+      "latency_ms": 0,
+      "input_tokens": 50,
+      "output_tokens": 100,
+      "charge_microusd": 0,
+      "usage_known": true
+    },
+    {
+      "id": "call_adadf91a29b943588935266defeaa2ee",
+      "provider": "test_double",
+      "model": "scripted-integration-fixture",
+      "model_result": false,
+      "prompt_hash": "37cf286626563fa8eef87c5fcfdcf5822dbc86029c3c04857397135f39d5803d",
+      "status": "invalid_evidence_locator",
+      "latency_ms": 0,
+      "input_tokens": 50,
+      "output_tokens": 100,
+      "charge_microusd": 0,
+      "usage_known": true
+    }
+  ],
+  "project_state_preserved": true,
+  "kind": "test_double_integration_not_model_result",
+  "model_result": false,
+  "measured_latency_ms": 33,
+  "token_counts_note": "Scripted fixture counts, not actual model usage",
+  "simulated_ledger": {
+    "limit_microusd": 5000000,
+    "charged_or_reserved_microusd": 0,
+    "calls": 2
+  }
+}

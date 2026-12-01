@@ -1,0 +1,68 @@
+{
+  "case": "stopped",
+  "text": "Mình chỉ xem, dừng tư vấn, đừng liên hệ thêm.",
+  "expected_slots": {
+    "stopped": true,
+    "can_contact": false
+  },
+  "expected_slots_correct": true,
+  "extraction_mode": "fallback",
+  "model_error": "local_model_missing",
+  "extraction_required": true,
+  "extraction_passed": false,
+  "slots": {
+    "stopped": {
+      "value": true,
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_stopped",
+          "start": 0,
+          "end": 45
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "can_contact": {
+      "value": false,
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_stopped",
+          "start": 0,
+          "end": 45
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [
+    {
+      "id": "call_2e4417c45854452bacfdda7e24fb28ca",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "997199efec21546ad1f6a9a89db6b9cd347759c48ce203734d8cff3ae9fe2c6d",
+      "status": "local_model_missing",
+      "latency_ms": 421,
+      "input_tokens": null,
+      "output_tokens": null,
+      "charge_microusd": 0,
+      "usage_known": false
+    }
+  ],
+  "draft_complete": false,
+  "business_unchanged": true,
+  "question_contract_correct": false,
+  "result": {
+    "state": "failed",
+    "error": "local_model_missing",
+    "replayed": false
+  },
+  "draft_passed": false,
+  "passed": false
+}

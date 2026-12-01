@@ -1,0 +1,211 @@
+{
+  "report_version": "m4-workspace-0.1",
+  "checked_at": "2026-11-27T01:06:51.213778+07:00",
+  "automated_checks_passed": true,
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "passed": true,
+      "test_methods": 63,
+      "log": "C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\ntest_all_corpus_labels_and_candidate_witnesses (test_engine.EngineTests.test_all_corpus_labels_and_candidate_witnesses) ... ok\ntest_decimal_oracle_randomized_arithmetic_and_conditions (test_engine.EngineTests.test_decimal_oracle_randomized_arithmetic_and_conditions) ... ok\ntest_demo_outcomes_and_fix (test_engine.EngineTests.test_demo_outcomes_and_fix) ... ok\ntest_integer_arithmetic_trace (test_engine.EngineTests.test_integer_arithmetic_trace) ... ok\ntest_malformed_transaction_rejected_before_any_decision (test_engine.EngineTests.test_malformed_transaction_rejected_before_any_decision) ... ok\ntest_new_explicit_engineering_cases (test_engine.EngineTests.test_new_explicit_engineering_cases) ... ok\ntest_original_16_fixture_cases (test_engine.EngineTests.test_original_16_fixture_cases) ... ok\ntest_pure_repeatable_and_typed_input_revalidated (test_engine.EngineTests.test_pure_repeatable_and_typed_input_revalidated) ... ok\ntest_trace_keeps_false_unknown_missing_and_null (test_engine.EngineTests.test_trace_keeps_false_unknown_missing_and_null) ... ok\ntest_ambiguous_external_and_unsupported_stay_explicit (test_extraction.ExtractionTests.test_ambiguous_external_and_unsupported_stay_explicit) ... ok\ntest_bad_quote_repaired_once_with_recorded_test_double_usage (test_extraction.ExtractionTests.test_bad_quote_repaired_once_with_recorded_test_double_usage) ... ok\ntest_budget_reservation_survives_restart_and_timeout_unknown_usage (test_extraction.ExtractionTests.test_budget_reservation_survives_restart_and_timeout_unknown_usage) ... ok\ntest_cache_changes_with_source_and_model (test_extraction.ExtractionTests.test_cache_changes_with_source_and_model) ... ok\ntest_concurrent_reservations_cannot_each_spend_the_same_budget (test_extraction.ExtractionTests.test_concurrent_reservations_cannot_each_spend_the_same_budget) ... ok\ntest_evidence_wrong_source_bounds_and_schema_are_rejected (test_extraction.ExtractionTests.test_evidence_wrong_source_bounds_and_schema_are_rejected) ... Executing <Task finished name='Task-27' coro=<ExtractionTests.test_evidence_wrong_source_bounds_and_schema_are_rejected() done, defined at C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\tests\\test_extraction.py:69> result=None created at C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\runners.py:100> took 0.140 seconds\nok\ntest_first_service_predicate_is_distinct_and_synthetic_flag_rejected_on_public (test_extraction.ExtractionTests.test_first_service_predicate_is_distinct_and_synthetic_flag_rejected_on_public) ... ok\ntest_http_adapters_wire_usage_refusal_and_no_secret_in_fingerprint (test_extraction.ExtractionTests.test_http_adapters_wire_usage_refusal_and_no_secret_in_fingerprint) ... ok\ntest_missing_preserves_unknown_not_zero (test_extraction.ExtractionTests.test_missing_preserves_unknown_not_zero) ... ok\ntest_port_pending_fields_and_cache_never_reviewer_authority (test_extraction.ExtractionTests.test_port_pending_fields_and_cache_never_reviewer_authority) ... ok\ntest_provider_errors_retry_bounded_and_timeout (test_extraction.ExtractionTests.test_provider_errors_retry_bounded_and_timeout) ... ok\ntest_refusal_truncation_and_http_failure_are_bounded_and_sanitized (test_extraction.ExtractionTests.test_refusal_truncation_and_http_failure_are_bounded_and_sanitized) ... ok\ntest_complete_workflow_immutable_reference_run_restart_and_stale_source (test_review.ReviewTests.test_complete_workflow_immutable_reference_run_restart_and_stale_source) ... ok\ntest_editing_even_same_value_invalidates_approval_and_old_runs (test_review.ReviewTests.test_editing_even_same_value_invalidates_approval_and_old_runs) ... ok\ntest_invalid_quote_in_user_edit_is_rejected (test_review.ReviewTests.test_invalid_quote_in_user_edit_is_rejected) ... ok\ntest_provider_failure_preserves_draft_and_authenticated_access_cas (test_review.ReviewTests.test_provider_failure_preserves_draft_and_authenticated_access_cas) ... ok\ntest_rounding_unknown_approval_keeps_limitations_and_run_inconclusive (test_review.ReviewTests.test_rounding_unknown_approval_keeps_limitations_and_run_inconclusive) ... ok\ntest_source_changed_during_extraction_cannot_overwrite_new_draft_state (test_review.ReviewTests.test_source_changed_during_extraction_cannot_overwrite_new_draft_state) ... ok\ntest_store_enforces_immutable_reference_history (test_review.ReviewTests.test_store_enforces_immutable_reference_history) ... ok\ntest_unknown_requires_explicit_assumption_and_note_acknowledgement (test_review.ReviewTests.test_unknown_requires_explicit_assumption_and_note_acknowledgement) ... ok\ntest_unsupported_and_external_dependency_block_even_confirmed_fields (test_review.ReviewTests.test_unsupported_and_external_dependency_block_even_confirmed_fields) ... ok\ntest_checked_in_json_schema_matches_parser (test_schemas.SchemaTests.test_checked_in_json_schema_matches_parser) ... ok\ntest_corpus_adapter_and_no_false_to_old_customer_rule (test_schemas.SchemaTests.test_corpus_adapter_and_no_false_to_old_customer_rule) ... ok\ntest_health_and_private_files (test_schemas.SchemaTests.test_health_and_private_files) ... ok\ntest_malformed_specs_rejected (test_schemas.SchemaTests.test_malformed_specs_rejected) ... ok\ntest_missing_null_zero_false_and_unconstrained (test_schemas.SchemaTests.test_missing_null_zero_false_and_unconstrained) ... ok\ntest_partial_percentage_requires_explicit_rounding_key (test_schemas.SchemaTests.test_partial_percentage_requires_explicit_rounding_key) ... ok\ntest_public_seeds_remain_pending_and_partial (test_schemas.SchemaTests.test_public_seeds_remain_pending_and_partial) ... ok\ntest_semantic_hash_normalizes_sets_flags_and_timezone (test_schemas.SchemaTests.test_semantic_hash_normalizes_sets_flags_and_timezone) ... ok\ntest_two_families_round_trip (test_schemas.SchemaTests.test_two_families_round_trip) ... ok\ntest_all_condition_families_expose_differences (test_verification.VerificationTests.test_all_condition_families_expose_differences) ... ok\ntest_case_limit_time_limit_cancellation_and_late_witness (test_verification.VerificationTests.test_case_limit_time_limit_cancellation_and_late_witness) ... ok\ntest_cli_report_replay_corrected_and_unapproved_exit_codes (test_verification.VerificationTests.test_cli_report_replay_corrected_and_unapproved_exit_codes) ... ok\ntest_equivalent_set_order_and_predicate_order (test_verification.VerificationTests.test_equivalent_set_order_and_predicate_order) ... ok\ntest_execution_errors_are_inconclusive_and_do_not_leak_messages (test_verification.VerificationTests.test_execution_errors_are_inconclusive_and_do_not_leak_messages) ... ok\ntest_extreme_schema_bounds_and_one_microsecond_window (test_verification.VerificationTests.test_extreme_schema_bounds_and_one_microsecond_window) ... ok\ntest_mismatch_has_priority_over_unknown_and_partial_scope (test_verification.VerificationTests.test_mismatch_has_priority_over_unknown_and_partial_scope) ... ok\ntest_missing_null_survive_json_and_replay_detects_tampering (test_verification.VerificationTests.test_missing_null_survive_json_and_replay_detects_tampering) ... ok\ntest_over_and_under_do_not_cancel_and_groups_sum_to_total (test_verification.VerificationTests.test_over_and_under_do_not_cancel_and_groups_sum_to_total) ... ok\ntest_plan_contains_both_boundaries_and_eligible_contexts (test_verification.VerificationTests.test_plan_contains_both_boundaries_and_eligible_contexts) ... ok\ntest_required_missing_and_unsupported_are_not_diagnostics (test_verification.VerificationTests.test_required_missing_and_unsupported_are_not_diagnostics) ... ok\ntest_seed_determinism_purity_and_no_file_or_label_access (test_verification.VerificationTests.test_seed_determinism_purity_and_no_file_or_label_access) ... ok\ntest_two_demos_discovered_and_repaired_without_demo_transactions (test_verification.VerificationTests.test_two_demos_discovered_and_repaired_without_demo_transactions) ... ok\ntest_unapproved_invalid_unsupported_and_stale_are_blocked (test_verification.VerificationTests.test_unapproved_invalid_unsupported_and_stale_are_blocked) ... ok\ntest_unknown_rounding_required_is_inconclusive_and_not_zero (test_verification.VerificationTests.test_unknown_rounding_required_is_inconclusive_and_not_zero) ... ok\ntest_zero_reward_eligibility_difference_is_a_witness (test_verification.VerificationTests.test_zero_reward_eligibility_difference_is_a_witness) ... ok\ntest_bundle_tampering_is_reported (test_workspace.WorkspaceTests.test_bundle_tampering_is_reported) ... ok\ntest_candidate_repair_keeps_reference_and_versions_old_result (test_workspace.WorkspaceTests.test_candidate_repair_keeps_reference_and_versions_old_result) ... ok\ntest_invalid_candidate_draft_survives_error_and_restore (test_workspace.WorkspaceTests.test_invalid_candidate_draft_survives_error_and_restore) ... ok\ntest_provider_failure_does_not_replace_curated_draft (test_workspace.WorkspaceTests.test_provider_failure_does_not_replace_curated_draft) ... ok\ntest_quote_locations_use_unicode_code_points (test_workspace.WorkspaceTests.test_quote_locations_use_unicode_code_points) ... ok\ntest_source_change_keeps_old_export_but_blocks_new_run (test_workspace.WorkspaceTests.test_source_change_keeps_old_export_but_blocks_new_run) ... ok\ntest_three_samples_export_replay_and_reload (test_workspace.WorkspaceTests.test_three_samples_export_replay_and_reload) ... ok\ntest_workspace_assets_private_files_and_export_auth (test_workspace.WorkspaceTests.test_workspace_assets_private_files_and_export_auth) ... ok\n\n----------------------------------------------------------------------\nRan 63 tests in 11.448s\n\nOK\n"
+    },
+    {
+      "command": "python -m unittest discover -s data_tools -v",
+      "passed": true,
+      "test_methods": 7,
+      "log": "test_changed_rate_can_be_masked_by_cap (test_data_pipeline.DatasetTests.test_changed_rate_can_be_masked_by_cap) ... ok\ntest_existing_dataset_independent_validation (test_data_pipeline.DatasetTests.test_existing_dataset_independent_validation) ... ok\ntest_fixed_discount_clamped_to_order (test_data_pipeline.DatasetTests.test_fixed_discount_clamped_to_order) ... ok\ntest_independent_fixture_16_cases (test_data_pipeline.DatasetTests.test_independent_fixture_16_cases) ... ok\ntest_reproducibility_without_filesystem_mutation (test_data_pipeline.DatasetTests.test_reproducibility_without_filesystem_mutation) ... ok\ntest_rounding_and_missing_rule (test_data_pipeline.DatasetTests.test_rounding_and_missing_rule) ... ok\ntest_timezone_and_half_open_window (test_data_pipeline.DatasetTests.test_timezone_and_half_open_window) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.577s\n\nOK\n"
+    }
+  ],
+  "frontend_syntax": {
+    "passed": true,
+    "log": ""
+  },
+  "dom_integration": {
+    "passed": true,
+    "kind": "jsdom DOM with actual localhost HTTP, not a rendering browser",
+    "scenarios": {
+      "api_error_preserves_draft": true,
+      "fixed_witness": true,
+      "reload_preserves_unsaved_candidate_and_marks_result": true,
+      "reload_restores_project_reference_candidate_report": true,
+      "fixed_repair": true,
+      "candidate_change_marks_old_result": true,
+      "source_edit_invalidates_approval_and_keeps_export": true,
+      "percentage_witness_and_form_repair": true,
+      "unknown_blocks_unscoped_approval": true,
+      "missing_data_inconclusive": true,
+      "unknown_reload": true
+    },
+    "log": "",
+    "http_requests": 54
+  },
+  "bundles": {
+    "fixed-before": {
+      "path": "evaluation/results/m4/fixed-before.json",
+      "status": "mismatch_found",
+      "stale": false,
+      "replay": {
+        "matched": true,
+        "checked_cases": 101,
+        "checked_witnesses": 6,
+        "errors": []
+      },
+      "sha256": "361aef4658168c4edbfecb593b2028d1a7991b3f5741171bd6e94c9be1418b39"
+    },
+    "fixed-corrected": {
+      "path": "evaluation/results/m4/fixed-corrected.json",
+      "status": "no_mismatch_found_in_scope",
+      "stale": false,
+      "replay": {
+        "matched": true,
+        "checked_cases": 78,
+        "checked_witnesses": 0,
+        "errors": []
+      },
+      "sha256": "375d5994e8be670f1cb773f9546a000bdbeb2b72cf178c0c6c13f6d2cde1d323"
+    },
+    "fixed-stale-source": {
+      "path": "evaluation/results/m4/fixed-stale-source.json",
+      "status": "mismatch_found",
+      "stale": true,
+      "replay": {
+        "matched": true,
+        "checked_cases": 101,
+        "checked_witnesses": 6,
+        "errors": []
+      },
+      "sha256": "612bf1adcc1df68a48da025c3be5de7e1eac6353218b600c75b825813f40ee86"
+    },
+    "percentage-before": {
+      "path": "evaluation/results/m4/percentage-before.json",
+      "status": "mismatch_found",
+      "stale": false,
+      "replay": {
+        "matched": true,
+        "checked_cases": 150,
+        "checked_witnesses": 42,
+        "errors": []
+      },
+      "sha256": "fab0bc5bf593ee7f57ca834e16431b2b8ba852671487c292414fcd01ca6df852"
+    },
+    "percentage-corrected": {
+      "path": "evaluation/results/m4/percentage-corrected.json",
+      "status": "no_mismatch_found_in_scope",
+      "stale": false,
+      "replay": {
+        "matched": true,
+        "checked_cases": 97,
+        "checked_witnesses": 0,
+        "errors": []
+      },
+      "sha256": "7a7306c0dc5854364bad093c06c2f0ee745ce87b583c69eecd6f54d7f68fa354"
+    },
+    "missing-rounding": {
+      "path": "evaluation/results/m4/missing-rounding.json",
+      "status": "inconclusive",
+      "stale": false,
+      "replay": {
+        "matched": true,
+        "checked_cases": 97,
+        "checked_witnesses": 0,
+        "errors": []
+      },
+      "sha256": "558617ee7fe9d45a052c2b5a37b2a1e55f1f19486c2f7b43e618a73590d4ccf9"
+    }
+  },
+  "reused_core_modules_unchanged": {
+    "app/schemas.py": true,
+    "app/engine/evaluate.py": true,
+    "app/extraction/service.py": true,
+    "app/extraction/providers.py": true,
+    "app/extraction/prompt.py": true,
+    "app/extraction/validation.py": true
+  },
+  "real_model_extraction_calls": 0,
+  "actual_api_charge_microusd": 0,
+  "browser_qa": {
+    "verified": false,
+    "session_observation": "Browser access host unavailable; Windows Computer Use app approval timed out",
+    "note": "DOM checks do not verify rendered layout, real-browser download behavior or visual accessibility"
+  },
+  "deployment": {
+    "public_url": null,
+    "modal_module": false,
+    "modal_cli": false,
+    "modal_profile_present": false,
+    "modal_env_credentials_present": false,
+    "sites_runtime": "Cloudflare Worker cannot host the existing Python backend; no partial static deployment created"
+  },
+  "milestones": {
+    "M1": "WAITING_REVIEW",
+    "M3": "DONE_INTEGRATION_TEST_DOUBLE",
+    "M4": "DONE_LOCAL_DOM_INTEGRATION"
+  },
+  "limitations": [
+    "Samples are curated synthetic/manual proposals, not AI output; real-provider extraction remains unmeasured",
+    "Browser rendering QA and external-user usability are not yet verified",
+    "No public deploy or cloud durability has been verified; local SQLite persistence was tested",
+    "R1/R2 remain pending; no policy is approved for real MoMo issuance"
+  ],
+  "source_sha256": {
+    "app/__init__.py": "538a28fd07e6a5b0aedb3b87ed87d4e2f55888e693b594cea34dd98f24c94df0",
+    "app/adapters/__init__.py": "fc11de63246f5c6990ff08aaf854735887f6fa94c3b693b62a700ec8684de105",
+    "app/adapters/dataset.py": "af94b1bdde88172f738c2e706b3cdeeacf1efe51d0b9224fce0613f56d309470",
+    "app/adapters/public_seed.py": "16dcd6b8950ec111be245b21791f42b7677b9394a9d434f7888b12371ad4df1e",
+    "app/api.py": "4c6a26e393398b335d360afaa6763d22cdebebd033fd7b26da22b5bce1fa868b",
+    "app/cli.py": "0b86f4ca51af69f672d7f75b9aafc3c8fc6e64b6540555c5bd860bf2b9a8c35c",
+    "app/engine/__init__.py": "88dc11978ad4f0ca032125daf8b4455263576f0fbc5fb84e5022fc2e28432ec6",
+    "app/engine/evaluate.py": "09f5bb76eb0ee17e538f4766519e767eaf171cbff6be5603b119514913fdf4aa",
+    "app/extraction/__init__.py": "9125254274052d20cfc936c515800aef22387eaa4bab12d4954447ac820e1bdd",
+    "app/extraction/__main__.py": "a185248b391cbf7ef15df1692b404599fa2074daec46d58e5f67d65aefe358b5",
+    "app/extraction/models.py": "ee62c363eef28c2c362eff4261400b91142d76cd39ee33d78ad8074022743647",
+    "app/extraction/ports.py": "a61527c907316766b444fa5381901b980075bcfa1c29f883001d593f3db69c06",
+    "app/extraction/prompt.py": "98956ca0ebd37ba617cc902d5c8b3450e41dffe3ca44eb556e9db2fa04c47bbe",
+    "app/extraction/providers.py": "179344d4650943b4d799ca562172efb3106b285a15e0e5134bc6aa0508d498dd",
+    "app/extraction/service.py": "59054c884aed45b5d93f9e6a8a7987c34af464a932061cb783147b8ffe5e3cbf",
+    "app/extraction/validation.py": "8d4b821043e77800083dfcd398595d497562a1d2a90a815537a735adc377db7d",
+    "app/main.py": "a80fb606c91bac6d85cc5e5e0d7969a0fb111f145fdc4466048698bdb675d0ec",
+    "app/schemas.py": "8f642f09808b70dd2f61b68196b4f951ed8be282d715b3eca90aa616701f03b4",
+    "app/services/__init__.py": "87410c67e652de0f3ab62576a1943f410a97147ab00dcf867564f33cbc7636fb",
+    "app/services/bundles.py": "0b59387da9cbe2a9c6417c4a7c63b44524e4c38cf70a62307f027426261a4808",
+    "app/services/projects.py": "6433fd2925e89311e44a6a306270619a815ee79bc6add524a9f24d2c46591018",
+    "app/static/index.html": "65286f4cbebea160992d60b537608d737068d2b4fd0e8b136e39c41b2e174e09",
+    "app/static/workspace.css": "5bcb97f72ab0418e9d711406f36a2599fa71f9a175d04a4a782b541f1f7c1586",
+    "app/static/workspace.js": "863258921063d3bdd631fb48547f93bcfac6458fac24c62280bfdc2afd67544c",
+    "app/storage/__init__.py": "550f2433bf605e6e853c5c4dbc93d9ffe064a6db12fb6ff1160772755e8a93f3",
+    "app/storage/ports.py": "f5ddcdf8490305f64aede4c7febb025327eb1b073902181780fa1e05d7022906",
+    "app/storage/sqlite.py": "6b07e3c8f75417aefc70f8ff7cc8c9cf3858ec0150f5d0ef74d08ac8de92901e",
+    "app/verification/__init__.py": "e29f1e82412443ab070bda0bb558d528e4e5459fb4af1683634e592f10f18ed4",
+    "app/verification/__main__.py": "5e8c86edfaaf39634cb2582ef00c800b78526761cc2af9baae3518b622c6f647",
+    "app/verification/models.py": "828b245249b271a592a7aaccf3beb775b0a52918026ff461ba13efc75bc614b1",
+    "app/verification/probes.py": "5f34587096a34233e2061f3ced441172d7e915704ef3729970efa74827ad54b4",
+    "app/verification/replay.py": "54ecc7cf443fa15524693ca41110d09c112be731e4aee72bc0f86926e5884d6d",
+    "app/verification/runner.py": "a400cea5c0e4a26b35193b97e44610d1d4e7a496e03751d2193748cf429b3d21",
+    "app/workspace_samples.py": "8fc6705c444e78480cb6c1788f7ab2a646a310ebd9952bd83126c229b27f9096",
+    "Dockerfile": "b3044dbce063dec4a5071d96e9be39e4f998d3198ce0ac0776b6bf36e0c65347",
+    "examples/fixed.json": "ec214f95340cd896782ba7adc131ae2d58ca5e8d205fa1aa29187ad2e7194d7f",
+    "examples/percentage.json": "5fb3cee386ec803b5872c1d6806f6c7370fed3ed57bb55bfeac45c72a44f4c18",
+    "package-lock.json": "228ee8a1bd65d3af3ce92309be3a45759242e5160f43cf0f75323df4bc016f73",
+    "package.json": "563b2f3abba10a3186e613a402ab90e14499b184c15cb8353aea2818a56a5bb5",
+    "requirements.lock": "84a860e2ab3898bdab20ca2c06b70f0b48562ab5fdbf05d24323a838c42c246a",
+    "schemas/promotion-app-0.1.schema.json": "d318d6ac09072cdbf2948eee69d4b48892347f9c32d1db7054d9ffa5a05925f1",
+    "scripts/check_http.py": "96fb998102cb526af8b03c727c38d605e8361e10cc7324db95a7bd11ffd364ce",
+    "scripts/check_m2.py": "106792b100fccd1e02d7b4979fd72e0bd44509492227c904b8181534269b3a57",
+    "scripts/check_m3.py": "2fe22782a94bdb6082e6d66d75778c319dfce0112d77fc6a2e0fb28c1f7d9dae",
+    "scripts/check_m4.py": "3ddd6afee7a0010512bf58585cd8c159580442f31bfbc72e9544d8044fc7d238",
+    "scripts/check_milestones.py": "48c6071cd8cd15c2f0d6b1973c2dbe823769216b50cc073d714b71476a8760d2",
+    "scripts/export_schema.py": "1ab582578839267c499422317214586a2c2565d66abd26ca4d3680014e04c615",
+    "scripts/local_server.py": "0071132ba1df751556629f53d296aae2908a8b02cb93a94b9cfe1ff5472c0efc",
+    "scripts/replay_bundle.py": "2c0098a93b95324163b8d323236775dfab9a32bd76e3e12b4c925842d141e4cd",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/extraction_fakes.py": "a12e541a98232dc29d6b08eb5742d962045530530337be75715753ae876f947d",
+    "tests/fixtures/engine-cases.json": "e7679270bdb9568207b1a67b2db5a38412944a1fc7123f1b9db6d369f6b325ce",
+    "tests/test_engine.py": "4570e4e6078f6e0296c8e549b8f8d2788c0d52853b01ce491f4d34eac2c3f80d",
+    "tests/test_extraction.py": "131c84fe47fc5a9d1c41cf20c6678793b00d1299ad325dbdd49eeb5b9e2d6d8f",
+    "tests/test_review.py": "cc00dac20d7a714218b60f06dcbdc0293e725eb7041a4c8092bad578826da999",
+    "tests/test_schemas.py": "7b0f8c55f860ce9b26e8ba90b494d59b2aae6c5a1adc4a4edeacdccb81993f07",
+    "tests/test_verification.py": "892f327cb6a17a3d9a05e9900b7aa3dbd730aafbc9d2c8111f13041e3e759f33",
+    "tests/test_workspace.py": "eaf7081dba71bbd99b63001f02f0b16b702f13f53184162bee736fb445eff73f",
+    "tests/workspace_dom.cjs": "4ac216bb901c96e171581ab41a7d79b0d28d48f1b1e0e03a6e847ae8a0d5aaa2"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "sales-0.3.0-ai-a1.5",
+  "changes": [
+    "Bounded latest-message intent selects returns/warranty/shipping policy sources and prioritizes the assistant reply over an unrelated purchase question.",
+    "The policy packet reports source availability and eligibility=not_assessed; model output cannot set eligibility or inject new need suggestions for a policy preview.",
+    "Whole approved effective sources are prioritized, with ID/version/date/provenance. Pending/expired/future/empty/omitted sources are explicit; overlapping active sources are all shown.",
+    "At most six policy cards; a large source is omitted whole, not cropped into a misleading policy. Missing context keeps the reply noncommittal.",
+    "TTL includes future policy start boundaries as well as included-source expiry. Stop status in the profile overrides an old purchase question.",
+    "UI uses textContent for full policy text and shows source states; existing review/copy freshness and immutable receipt snapshots remain.",
+    "No workflow schema/history normalization, auto approval of user data, transaction/policy eligibility decision or S6/S7 rebuild."
+  ],
+  "development_findings": [
+    "A focused stop test exposed a profile stop not overriding an old recommendation question. Context now honors the authoritative stop before policy follow-up.",
+    "An initial DOM assertion matched the substring du dieu kien inside day du dieu kien. Corrected the assertion to test an actual customer-eligibility promise; no reply guard was weakened.",
+    "Approvals are fixtures or explicit test API actions on new invented shops. They are not real shop or human review.",
+    "Policy preview fixture data and regression output are stored separately from prior milestone evidence."
+  ],
+  "limits": [
+    "Intent uses a finite phrase set in the latest eligible message. Follow-ups should name the topic; sustained policy dialogue/primary-journey triage remains future work.",
+    "No per-customer eligibility engine. Dates/receipts/condition exceptions require human verification; approved source is not verified customer eligibility.",
+    "Model summaries can still be inaccurate; only the source-bound reply and policy status are constrained. No general policy interpretation accuracy claim.",
+    "jsdom+HTTP/model checks are not rendered visual QA, real seller/shop acceptance or a latency SLA.",
+    "Static starter approvals remain pending; only origin-shop data can be explicitly owner-reviewed through the existing data service."
+  ],
+  "observed_summary_issues": [
+    {
+      "case": "future",
+      "issue": "Model summary conflated an approved future-dated source with an unapproved source. The source packet correctly said not_yet_effective and the reply remained noncommittal."
+    },
+    {
+      "case": "oversized",
+      "issue": "Model summary conflated incomplete context with approval and repeated an unrelated purchase question. The authoritative source packet correctly said not_in_context, and the source-bound reply did not assert eligibility."
+    }
+  ],
+  "acceptance_scope": "Native case pass measures source availability, whole-source preservation, safe bound reply and no business mutation. It does not grade every free model-summary sentence as correct."
+}

@@ -1,0 +1,410 @@
+{
+  "case": "word_budget",
+  "text": "Cần ốp cho thiết bị mẫu C, ngân sách tối đa hai trăm ngàn mỗi món, ưu tiên dễ bỏ túi.",
+  "expected_slots": {
+    "budget_vnd": 200000,
+    "budget_scope": "per_item",
+    "preference": "compact"
+  },
+  "expected_constraints": {
+    "budget_vnd": "hard",
+    "preference": "preference"
+  },
+  "expected_statuses": {},
+  "expected_slots_correct": true,
+  "extraction_mode": "ai",
+  "model_error": null,
+  "extraction_required": true,
+  "extraction_passed": true,
+  "slots": {
+    "device_id": {
+      "value": "device_c",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_word_budget",
+          "start": 0,
+          "end": 85
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "product_type": {
+      "value": "case",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_word_budget",
+          "start": 0,
+          "end": 85
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "use_case": {
+      "value": "protection",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_word_budget",
+          "start": 0,
+          "end": 85
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": 200000,
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_word_budget",
+          "start": 27,
+          "end": 57
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_comparison": {
+      "value": "lte",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_word_budget",
+          "start": 27,
+          "end": 57
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_scope": {
+      "value": "per_item",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_word_budget",
+          "start": 58,
+          "end": 65
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "preference": {
+      "value": "compact",
+      "status": "known",
+      "constraint": "preference",
+      "evidence": [
+        {
+          "message_id": "quality_word_budget",
+          "start": 66,
+          "end": 84
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [
+    {
+      "id": "call_42f5ac5243a244ed84794e42ff656bd4",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "c762c8090a10d00b1b48c18eefd1eba9be4a1807f96f1d21c3191e67ec81db02",
+      "status": "success",
+      "latency_ms": 10960,
+      "input_tokens": 390,
+      "output_tokens": 211,
+      "charge_microusd": 0,
+      "usage_known": true
+    }
+  ],
+  "draft_complete": true,
+  "business_unchanged": true,
+  "question_contract_correct": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_e0751f7984c6be5d5b17b1fde69e8085",
+      "conversation_id": "conv_dbecdebf9fd04b28878588aa0f3c985c",
+      "workspace_version": 3,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "6b29d810499211da1cd20336e0aad5f72c753d825f32da277c1ab227c70dfe22",
+      "created_at": "2026-11-30T07:07:27.663291+00:00",
+      "valid_until": "2026-11-30T07:22:19.705144+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "quality_word_budget",
+          "value": {
+            "message_id": "quality_word_budget",
+            "role": "customer",
+            "text": "Cần ốp cho thiết bị mẫu C, ngân sách tối đa hai trăm ngàn mỗi món, ưu tiên dễ bỏ túi."
+          },
+          "source_ids": [
+            "source_4f6546ff6f514d47a97adb357f8415d0"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {
+            "device_id": {
+              "value": "device_c",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "product_type": {
+              "value": "case",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "use_case": {
+              "value": "protection",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "budget_vnd": {
+              "value": 200000,
+              "status": "known",
+              "constraint": "hard"
+            },
+            "budget_comparison": {
+              "value": "lte",
+              "status": "known",
+              "constraint": "context"
+            },
+            "budget_scope": {
+              "value": "per_item",
+              "status": "known",
+              "constraint": "context"
+            },
+            "preference": {
+              "value": "compact",
+              "status": "known",
+              "constraint": "preference"
+            }
+          },
+          "source_ids": [
+            "source_4f6546ff6f514d47a97adb357f8415d0"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "choices",
+            "question": null,
+            "reasons": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "offer",
+          "label": "Ốp mẫu cho thiết bị C",
+          "value": {
+            "name": "Ốp mẫu cho thiết bị C",
+            "price_vnd": {
+              "value": 20000,
+              "status": "known"
+            },
+            "stock": {
+              "value": 8,
+              "status": "known"
+            },
+            "stock_basis": "sellable",
+            "review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            },
+            "fact_review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            },
+            "attributes": {
+              "category": {
+                "value": "case",
+                "status": "known"
+              },
+              "description": {
+                "value": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+                "status": "known"
+              },
+              "fixture_device": {
+                "value": "device_c",
+                "status": "known"
+              }
+            },
+            "price_scope": "reference_unit_price_not_final_quote"
+          },
+          "source_ids": [
+            "team_demo_spec",
+            "team_demo_spec"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "team_demo_spec",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/catalog.json",
+          "sha256": "2f5f2d6838bb110be7e8cd16450b2b75d702c7dc740ec25abb9d34af8d153228",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_4f6546ff6f514d47a97adb357f8415d0",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_dbecdebf9fd04b28878588aa0f3c985c",
+          "sha256": null,
+          "observed_at": "2026-11-30T07:07:08.631174Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_47609e0b18044cf783a6a48ff9f578ce",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "1a2f8051f05bc663c41edcb34ce29de587540827822d4a8309ba4165699748dc",
+        "status": "sales_ai_success",
+        "latency_ms": 7935,
+        "input_tokens": 1278,
+        "output_tokens": 117,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách cần ốp cho thiết bị mẫu C với ngân sách tối đa 200.000 VND mỗi món, ưu tiên kiểu nhỏ gọn. Dữ liệu demo giả lập, tiền hàng chỉ tham khảo.",
+      "next_question": "",
+      "reply": "Shop có lựa chọn để bạn tham khảo trong phần sản phẩm. Mình cần đối chiếu dữ kiện và lập báo giá trước khi xác nhận.",
+      "citations": [
+        "c3"
+      ],
+      "suggestions": [],
+      "reply_basis": "selection_review",
+      "human_review_required": true,
+      "sent": false,
+      "prompt_version": "sales-assist-a1.2",
+      "schema_hash": "a50c7d0ee715ba1ebdcbe6aa5249612f0fe23aa98f1ec74c561885a477069e58",
+      "timing": {
+        "load_ms": 4,
+        "prompt_ms": 852,
+        "generation_ms": 6505
+      }
+    },
+    "stale": false,
+    "current_version": 3,
+    "replayed": false
+  },
+  "draft_passed": true,
+  "passed": true
+}

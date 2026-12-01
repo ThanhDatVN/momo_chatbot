@@ -1,0 +1,39 @@
+{
+  "version": "sales-0.3.0-ai-a1.3",
+  "scope": [
+    "Bounded Vietnamese word amounts with explicit units, maximum word coefficients of 999 per million/thousand group, no implied thousands or slang.",
+    "Full-message budget binding, maximum/around/scope/comparison, source Unicode offsets and quotation/negation/range guards remain authoritative.",
+    "Explicit pocket/compact preferences are soft. Declines remove the old preference; questions/quotations stay unresolved.",
+    "Arbitrary seller-confirmed preferences do not pass compactness checks merely because an offer has compact=true.",
+    "AI demo now records a natural-language turn in AI mode then asks for a read-only assistant preview. UI shows the real processing mode and original preference evidence."
+  ],
+  "development_findings": [
+    "Initial single-word muoi coefficient returned None. Corrected the coefficient grammar and added a malformed empty-group case.",
+    "Initial preference DOM assertion found no inline quote: the UI previously exposed adjacent evidence only for budget/use case. Extended it to preferences.",
+    "The old unparsed one-tram-nghin test now uses unsupported slang instead; new independent expected-value cases explicitly cover the newly supported amount and invalid/quoted/range counterexamples.",
+    "Real-first passed before the final foreign-currency and quoted/questioned-preference safeguards. Final real suite reruns on frozen source.",
+    "No paid provider, model installation, old-store migration/reset, S6/S7 archive rebuild or external message."
+  ],
+  "limits": [
+    "A deterministic grammar grounds accepted local slots; these results are not general model language accuracy.",
+    "Unclear/slang/missing-unit/unsupported group structures need clarification. Currency is not converted.",
+    "The model extraction success count includes correct unknown/conflict outputs, not just known values.",
+    "Assistant summaries and policy conditions need seller review. Replies and quote amounts remain source-bound.",
+    "jsdom and real HTTP/model tests are not rendered browser QA, human/shop acceptance or a latency SLA."
+  ],
+  "final_model_quality": {
+    "strict_target_met": false,
+    "fallback_cases": [
+      {
+        "case": "budget_negation",
+        "mode": "fallback",
+        "error": "proposal_requires_review"
+      }
+    ],
+    "first_run_extraction": "10/10",
+    "final_run_extraction": "9/10",
+    "new_cases": "6/6",
+    "native_previews": "12/12",
+    "interpretation": "Two observed runs differ; no general reliability claim. The failed extraction case kept correct parser budget/negation and used explicit rules fallback. No validator relaxed or model rerun selected to hide the final failure."
+  }
+}

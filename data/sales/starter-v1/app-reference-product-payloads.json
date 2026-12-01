@@ -1,0 +1,72 @@
+[
+  {
+    "client_key": "ref_apple_20w",
+    "human_review_status": "pending",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Facts nháp từ nguồn hãng, chưa human review. {\"category\": \"charger\", \"output_connector\": \"usb_c\", \"max_output_w\": 20, \"cable_included\": false}",
+      "name": "Apple 20W USB-C Power Adapter",
+      "price_vnd": null,
+      "source_note": "Nguồn hãng: apple_adapter20; chưa có giá/tồn shop, chưa duyệt facts.",
+      "stock": null
+    },
+    "source_id": "apple_adapter20"
+  },
+  {
+    "client_key": "ref_apple_c60_1m",
+    "human_review_status": "pending",
+    "product": {
+      "active": true,
+      "category": "cable",
+      "description": "Facts nháp từ nguồn hãng, chưa human review. {\"category\": \"cable\", \"connector_a\": \"usb_c\", \"connector_b\": \"usb_c\", \"length_cm\": 100, \"max_charging_w\": 60, \"data_class\": \"usb_2\"}",
+      "name": "Apple 60W USB-C Charge Cable (1 m)",
+      "price_vnd": null,
+      "source_note": "Nguồn hãng: apple_cable60; chưa có giá/tồn shop, chưa duyệt facts.",
+      "stock": null
+    },
+    "source_id": "apple_cable60"
+  },
+  {
+    "client_key": "ref_apple_cl_1m",
+    "human_review_status": "pending",
+    "product": {
+      "active": true,
+      "category": "cable",
+      "description": "Facts nháp từ nguồn hãng, chưa human review. {\"category\": \"cable\", \"connector_a\": \"usb_c\", \"connector_b\": \"lightning\", \"length_cm\": 100}",
+      "name": "Apple USB-C to Lightning Cable (1 m)",
+      "price_vnd": null,
+      "source_note": "Nguồn hãng: apple_cable_lightning; chưa có giá/tồn shop, chưa duyệt facts.",
+      "stock": null
+    },
+    "source_id": "apple_cable_lightning"
+  },
+  {
+    "client_key": "ref_anker_a2637_eu",
+    "human_review_status": "pending",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Facts nháp từ nguồn hãng, chưa human review. {\"category\": \"charger\", \"output_connector\": \"usb_c\", \"max_output_w\": 20}",
+      "name": "Anker 511 Charger Nano Pro A2637 (EU source)",
+      "price_vnd": null,
+      "source_note": "Nguồn hãng: anker_a2637_eu; chưa có giá/tồn shop, chưa duyệt facts.",
+      "stock": null
+    },
+    "source_id": "anker_a2637_eu"
+  },
+  {
+    "client_key": "ref_anker_a2147",
+    "human_review_status": "pending",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Facts nháp từ nguồn hãng, chưa human review. {\"category\": \"charger\", \"output_connector\": \"usb_c\", \"output_port_count\": 1, \"max_output_w\": 30}",
+      "name": "Anker Nano Charger A2147 (30W, US source)",
+      "price_vnd": null,
+      "source_note": "Nguồn hãng: anker_a2147_us; chưa có giá/tồn shop, chưa duyệt facts.",
+      "stock": null
+    },
+    "source_id": "anker_a2147_us"
+  }
+]

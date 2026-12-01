@@ -1,0 +1,948 @@
+{
+  "folder": "tests",
+  "passed": true,
+  "tests_run": 188,
+  "observations": [
+    {
+      "test": "tests.test_care.CareTests.test_bad_spans_cross_customer_snapshot_and_nonstaff_agreements_fail_validation",
+      "status": "passed",
+      "machine_ms": 336.6519
+    },
+    {
+      "test": "tests.test_care.CareTests.test_event_future_rejected_and_only_real_provider_origins_can_verify",
+      "status": "passed",
+      "machine_ms": 278.5542
+    },
+    {
+      "test": "tests.test_care.CareTests.test_gaps_dedupe_observations_require_review_and_never_change_policy",
+      "status": "passed",
+      "machine_ms": 449.9397
+    },
+    {
+      "test": "tests.test_care.CareTests.test_import_rejects_care_derived_records_and_replays_pre_s4_receipt",
+      "status": "passed",
+      "machine_ms": 386.1828
+    },
+    {
+      "test": "tests.test_care.CareTests.test_lifecycle_requires_owner_and_explicit_resolution_reopen_keeps_context",
+      "status": "passed",
+      "machine_ms": 607.4475
+    },
+    {
+      "test": "tests.test_care.CareTests.test_manual_task_requires_owner_due_and_does_not_grant_contact_or_extract_promises",
+      "status": "passed",
+      "machine_ms": 486.0778
+    },
+    {
+      "test": "tests.test_care.CareTests.test_missing_carrier_and_manual_events_never_become_shipping_or_payment_truth",
+      "status": "passed",
+      "machine_ms": 297.6057
+    },
+    {
+      "test": "tests.test_care.CareTests.test_missing_purchase_policy_undated_policy_or_exception_requires_human",
+      "status": "passed",
+      "machine_ms": 381.9081
+    },
+    {
+      "test": "tests.test_care.CareTests.test_policy_at_purchase_differs_from_current_and_snapshot_survives_changes",
+      "status": "passed",
+      "machine_ms": 294.1031
+    },
+    {
+      "test": "tests.test_care.CareTests.test_quote_draft_is_not_purchase_and_receipt_replay_is_immutable_after_care_event",
+      "status": "passed",
+      "machine_ms": 295.3088
+    },
+    {
+      "test": "tests.test_care.CareTests.test_refund_handoff_has_context_and_separates_request_agreement_and_draft",
+      "status": "passed",
+      "machine_ms": 386.9794
+    },
+    {
+      "test": "tests.test_care.CareTests.test_repeated_stale_concurrent_requests_and_reload_keep_one_case_and_history",
+      "status": "passed",
+      "machine_ms": 334.7383
+    },
+    {
+      "test": "tests.test_care.CareTests.test_sql_fault_rolls_back_case_receipt_and_audit_together",
+      "status": "passed",
+      "machine_ms": 207.9615
+    },
+    {
+      "test": "tests.test_care.CareTests.test_workspace_customer_order_conversation_case_and_gap_isolation",
+      "status": "passed",
+      "machine_ms": 428.0995
+    },
+    {
+      "test": "tests.test_care.CareTests.test_wrong_order_and_missing_order_do_not_invent_or_leak",
+      "status": "passed",
+      "machine_ms": 420.1256
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_bad_evidence_retries_bounded_and_fallback_does_not_accept_invented_value",
+      "status": "passed",
+      "machine_ms": 357.6366
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_budget_zero_soft_preference_and_unspecified_scope_are_not_coerced",
+      "status": "passed",
+      "machine_ms": 299.5228
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_concurrent_provider_result_cannot_overwrite_newer_state",
+      "status": "passed",
+      "machine_ms": 285.5242
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_conflict_unknown_answer_and_manual_correction_are_sourced",
+      "status": "passed",
+      "machine_ms": 686.1346
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_customer_workspace_isolation_reload_message_source_time_and_retry",
+      "status": "passed",
+      "machine_ms": 381.4361
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_existing_charger_does_not_trigger_extra_charger_and_no_cable_is_not_ownership",
+      "status": "passed",
+      "machine_ms": 434.8177
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_injected_customer_instructions_cannot_change_policy_paid_or_profile",
+      "status": "passed",
+      "machine_ms": 252.1171
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_live_message_on_seed_conversation_has_its_own_source",
+      "status": "passed",
+      "machine_ms": 252.3944
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_model_cannot_replay_old_evidence_to_undo_new_correction",
+      "status": "passed",
+      "machine_ms": 290.7741
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_model_structured_proposal_test_double_and_prompt_isolation",
+      "status": "passed",
+      "machine_ms": 281.4202
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_pre_s2_import_receipt_replays_after_additive_defaults_without_reimport",
+      "status": "passed",
+      "machine_ms": 516.4778
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_proposal_calls_use_injected_shared_ledger_not_new_workspace_budget",
+      "status": "passed",
+      "machine_ms": 320.7185
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_quote_fixture_invalidated_by_model_change_but_unrelated_contact_does_not",
+      "status": "passed",
+      "machine_ms": 461.5069
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again",
+      "status": "passed",
+      "machine_ms": 459.7913
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf03_correction_keeps_history_and_invalidates_dependencies",
+      "status": "passed",
+      "machine_ms": 364.1582
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf04_budget_scopes_never_turn_unit_price_into_known_total",
+      "status": "passed",
+      "machine_ms": 608.9068
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf05_assistant_draft_cannot_become_customer_fact",
+      "status": "passed",
+      "machine_ms": 526.4862
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf06_stop_preserves_opt_out_and_does_not_ask_or_recommend",
+      "status": "passed",
+      "machine_ms": 244.8049
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf07_hard_fail_case_model_is_excluded_with_evidence",
+      "status": "passed",
+      "machine_ms": 250.1229
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready",
+      "status": "passed",
+      "machine_ms": 581.1902
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf09_has_cable_prevents_unnecessary_bundle",
+      "status": "passed",
+      "machine_ms": 265.8228
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint",
+      "status": "passed",
+      "machine_ms": 260.6891
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_timeout_quota_and_unconfigured_fallback_keep_messages_and_shared_ledger",
+      "status": "passed",
+      "machine_ms": 401.6593
+    },
+    {
+      "test": "tests.test_consultation.ConsultationTests.test_vietnamese_money_separators_are_not_decimal_vnd_or_float",
+      "status": "passed",
+      "machine_ms": 399.4826
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_all_corpus_labels_and_candidate_witnesses",
+      "status": "passed",
+      "machine_ms": 3281.4625
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_decimal_oracle_randomized_arithmetic_and_conditions",
+      "status": "passed",
+      "machine_ms": 668.9481
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_demo_outcomes_and_fix",
+      "status": "passed",
+      "machine_ms": 10.787
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_integer_arithmetic_trace",
+      "status": "passed",
+      "machine_ms": 0.8555
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_malformed_transaction_rejected_before_any_decision",
+      "status": "passed",
+      "machine_ms": 10.0438
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_new_explicit_engineering_cases",
+      "status": "passed",
+      "machine_ms": 19.6343
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_original_16_fixture_cases",
+      "status": "passed",
+      "machine_ms": 7.6824
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_pure_repeatable_and_typed_input_revalidated",
+      "status": "passed",
+      "machine_ms": 1.259
+    },
+    {
+      "test": "tests.test_engine.EngineTests.test_trace_keeps_false_unknown_missing_and_null",
+      "status": "passed",
+      "machine_ms": 0.8305
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_baseline_metadata_pairing_and_duplicate_rejection",
+      "status": "passed",
+      "machine_ms": 38.5805
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_baseline_packets_are_identical_answer_free_inputs",
+      "status": "passed",
+      "machine_ms": 31.7678
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_blank_workflow_sessions_are_not_real_timing_measurements",
+      "status": "passed",
+      "machine_ms": 0.071
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_duplicate_extractions_do_not_inflate_denominator",
+      "status": "passed",
+      "machine_ms": 12.3516
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_failed_documents_and_missing_fields_stay_in_denominator",
+      "status": "passed",
+      "machine_ms": 3.8623
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_field_and_unknown_scorer_and_double_exclusion",
+      "status": "passed",
+      "machine_ms": 9.4447
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_missing_measurements_are_not_zero_accuracy",
+      "status": "passed",
+      "machine_ms": 0.0357
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_model_runner_cannot_relabel_a_double_as_real",
+      "status": "passed",
+      "machine_ms": 2.1255
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_reuse_evidence_identity_tracks_actual_input_files",
+      "status": "passed",
+      "machine_ms": 10.8703
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_review_packet_does_not_create_review_or_gold",
+      "status": "passed",
+      "machine_ms": 9.1012
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_scoped_false_pass_distinct_from_global_search_miss",
+      "status": "passed",
+      "machine_ms": 0.0296
+    },
+    {
+      "test": "tests.test_evaluation.EvaluationTests.test_wrong_citation_and_boolean_zero_not_conflated",
+      "status": "passed",
+      "machine_ms": 9.4962
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_ambiguous_external_and_unsupported_stay_explicit",
+      "status": "passed",
+      "machine_ms": 88.7159
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_bad_quote_repaired_once_with_recorded_test_double_usage",
+      "status": "passed",
+      "machine_ms": 99.574
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_budget_reservation_survives_restart_and_timeout_unknown_usage",
+      "status": "passed",
+      "machine_ms": 110.381
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_cache_changes_with_source_and_model",
+      "status": "passed",
+      "machine_ms": 155.8442
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_concurrent_reservations_cannot_each_spend_the_same_budget",
+      "status": "passed",
+      "machine_ms": 57.3969
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_evidence_wrong_source_bounds_and_schema_are_rejected",
+      "status": "passed",
+      "machine_ms": 218.9277
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_first_service_predicate_is_distinct_and_synthetic_flag_rejected_on_public",
+      "status": "passed",
+      "machine_ms": 125.3102
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_http_adapters_wire_usage_refusal_and_no_secret_in_fingerprint",
+      "status": "passed",
+      "machine_ms": 43.588
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_missing_preserves_unknown_not_zero",
+      "status": "passed",
+      "machine_ms": 82.4475
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_port_pending_fields_and_cache_never_reviewer_authority",
+      "status": "passed",
+      "machine_ms": 91.2864
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_provider_errors_retry_bounded_and_timeout",
+      "status": "passed",
+      "machine_ms": 174.9244
+    },
+    {
+      "test": "tests.test_extraction.ExtractionTests.test_refusal_truncation_and_http_failure_are_bounded_and_sanitized",
+      "status": "passed",
+      "machine_ms": 113.3688
+    },
+    {
+      "test": "tests.test_operations.OperationsTests.test_backup_restore_preserves_access_and_global_budget_and_never_overwrites",
+      "status": "passed",
+      "machine_ms": 87.2588
+    },
+    {
+      "test": "tests.test_operations.OperationsTests.test_logs_and_unhandled_errors_never_echo_secrets",
+      "status": "passed",
+      "machine_ms": 435.3912
+    },
+    {
+      "test": "tests.test_operations.OperationsTests.test_ready_and_project_route_log_templates",
+      "status": "passed",
+      "machine_ms": 204.7351
+    },
+    {
+      "test": "tests.test_operations.OperationsTests.test_restore_cli_blocks_paid_calls_until_billing_is_reconciled",
+      "status": "passed",
+      "machine_ms": 474.8848
+    },
+    {
+      "test": "tests.test_probe_regression.ProbeRegressionTests.test_published_v01_reports_remain_replayable",
+      "status": "passed",
+      "machine_ms": 280.0092
+    },
+    {
+      "test": "tests.test_probe_regression.ProbeRegressionTests.test_unknown_rounding_does_not_mask_other_differences",
+      "status": "passed",
+      "machine_ms": 583.7748
+    },
+    {
+      "test": "tests.test_probe_regression.ProbeRegressionTests.test_zero_minimum_rate_difference_has_nonzero_exact_amount",
+      "status": "passed",
+      "machine_ms": 38.6074
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_ack_mismatch_tax_excluded_and_hard_compatibility_constraints",
+      "status": "passed",
+      "machine_ms": 391.6417
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_all_18_cases_at_service_and_api_match_independent_decimal",
+      "status": "passed",
+      "machine_ms": 2149.8622
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_auth_before_replay_and_replay_keeps_original_order_after_later_events",
+      "status": "passed",
+      "machine_ms": 333.7704
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_concurrent_same_key_returns_same_order_and_two_keys_cannot_double_confirm",
+      "status": "passed",
+      "machine_ms": 494.1999
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry",
+      "status": "passed",
+      "machine_ms": 311.7331
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_context_version_tax_fee_unknown_quantity_overflow_and_client_money_rejected",
+      "status": "passed",
+      "machine_ms": 535.2681
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_explicit_voucher_removal_creates_reviewable_version_not_unknown_zero",
+      "status": "passed",
+      "machine_ms": 943.4142
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_f07_finite_comparison_uses_payable_and_reports_addon_as_increase",
+      "status": "passed",
+      "machine_ms": 391.0384
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_failed_commit_leaves_no_order_confirmation_receipt_or_audit_fragment",
+      "status": "passed",
+      "machine_ms": 335.5088
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_fixed_threshold_below_and_exact_have_independent_decimal_totals",
+      "status": "passed",
+      "machine_ms": 365.5568
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_input_versions_expired_shipping_policy_and_consumed_series",
+      "status": "passed",
+      "machine_ms": 525.7546
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_known_delivery_need_cannot_be_bypassed_by_selecting_cheaper_zone",
+      "status": "passed",
+      "machine_ms": 314.8103
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_legacy_orders_are_explicitly_items_only_and_cannot_be_confirmed_as_quote",
+      "status": "passed",
+      "machine_ms": 221.382
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_native_consultation_quote_and_unrelated_contact_preserve_business_validity",
+      "status": "passed",
+      "machine_ms": 1154.67
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_needs_correction_after_quote_blocks_old_selection_and_over_budget",
+      "status": "passed",
+      "machine_ms": 381.2335
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_price_change_at_confirm_creates_new_quote_diff_and_requires_new_ack",
+      "status": "passed",
+      "machine_ms": 351.9627
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_refresh_reuses_latest_version_and_consumed_series_cannot_be_reopened",
+      "status": "passed",
+      "machine_ms": 457.69
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_request_quantities_auth_and_native_legacy_bypass",
+      "status": "passed",
+      "machine_ms": 290.5247
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_restart_replay_and_cross_customer_workspace_access",
+      "status": "passed",
+      "machine_ms": 733.648
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_same_key_other_payload_and_two_keys_same_quote_conflict",
+      "status": "passed",
+      "machine_ms": 342.1294
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_stock_policy_expiry_context_and_missing_inputs_are_revalidated",
+      "status": "passed",
+      "machine_ms": 729.916
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_unknown_hard_need_and_equal_money_context_changes_still_require_review",
+      "status": "passed",
+      "machine_ms": 448.7252
+    },
+    {
+      "test": "tests.test_quotes.QuoteTests.test_unknown_shipping_predicate_and_pending_policy_never_confirm",
+      "status": "passed",
+      "machine_ms": 474.4179
+    },
+    {
+      "test": "tests.test_required_cases.RequiredCaseTests.test_invalid_duplicates_limit_auth_and_conflicts_do_not_mutate_cases",
+      "status": "passed",
+      "machine_ms": 257.0289
+    },
+    {
+      "test": "tests.test_required_cases.RequiredCaseTests.test_required_unknown_preserves_missing_zero_false_and_does_not_pass",
+      "status": "passed",
+      "machine_ms": 470.9356
+    },
+    {
+      "test": "tests.test_required_cases.RequiredCaseTests.test_suite_changes_make_old_report_stale_and_snapshots_survive_reload",
+      "status": "passed",
+      "machine_ms": 1471.8422
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_complete_workflow_immutable_reference_run_restart_and_stale_source",
+      "status": "passed",
+      "machine_ms": 635.7069
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_editing_even_same_value_invalidates_approval_and_old_runs",
+      "status": "passed",
+      "machine_ms": 440.7614
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_invalid_quote_in_user_edit_is_rejected",
+      "status": "passed",
+      "machine_ms": 223.4096
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_provider_failure_preserves_draft_and_authenticated_access_cas",
+      "status": "passed",
+      "machine_ms": 336.5864
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_rounding_unknown_approval_keeps_limitations_and_run_inconclusive",
+      "status": "passed",
+      "machine_ms": 861.5672
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_source_changed_during_extraction_cannot_overwrite_new_draft_state",
+      "status": "passed",
+      "machine_ms": 260.0138
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_store_enforces_immutable_reference_history",
+      "status": "passed",
+      "machine_ms": 278.6302
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_unknown_requires_explicit_assumption_and_note_acknowledgement",
+      "status": "passed",
+      "machine_ms": 325.8222
+    },
+    {
+      "test": "tests.test_review.ReviewTests.test_unsupported_and_external_dependency_block_even_confirmed_fields",
+      "status": "passed",
+      "machine_ms": 374.5561
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_auth_and_conflict_and_no_real_provider",
+      "status": "passed",
+      "machine_ms": 337.5799
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_customer_contacts_excluded_from_model_prompt_and_double_label_retained",
+      "status": "passed",
+      "machine_ms": 254.5852
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_followup_policy_stale_recovery_and_private_export",
+      "status": "passed",
+      "machine_ms": 455.6202
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_human_reply_preserves_original_and_stale_catalog_blocks_edit",
+      "status": "passed",
+      "machine_ms": 635.7252
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_invalid_model_product_ids_retry_bounded_and_leave_prior_drafts",
+      "status": "passed",
+      "machine_ms": 252.819
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_order_money_snapshot_and_stock_validation",
+      "status": "passed",
+      "machine_ms": 242.5994
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_rules_are_labelled_and_catalog_unknowns_are_not_zero",
+      "status": "passed",
+      "machine_ms": 192.1603
+    },
+    {
+      "test": "tests.test_sales.SalesTests.test_timeout_and_shared_budget_do_not_create_draft_or_send",
+      "status": "passed",
+      "machine_ms": 289.2615
+    },
+    {
+      "test": "tests.test_sales_desk.DeskTests.test_concurrent_create_and_event_retry_have_one_effect",
+      "status": "passed",
+      "machine_ms": 321.3645
+    },
+    {
+      "test": "tests.test_sales_desk.DeskTests.test_import_rejects_mutation_receipts_and_replays_s4_shape",
+      "status": "passed",
+      "machine_ms": 809.5937
+    },
+    {
+      "test": "tests.test_sales_desk.DeskTests.test_queue_detects_expiry_without_mutating_quote",
+      "status": "passed",
+      "machine_ms": 306.7929
+    },
+    {
+      "test": "tests.test_sales_desk.DeskTests.test_queue_is_authorized_read_only_and_has_concrete_next_step",
+      "status": "passed",
+      "machine_ms": 341.2779
+    },
+    {
+      "test": "tests.test_sales_desk.DeskTests.test_queue_waiting_shop_overdue_and_completed_tasks",
+      "status": "passed",
+      "machine_ms": 474.7098
+    },
+    {
+      "test": "tests.test_sales_desk.DeskTests.test_quote_create_replays_before_version_and_after_restart",
+      "status": "passed",
+      "machine_ms": 265.4803
+    },
+    {
+      "test": "tests.test_sales_desk.DeskTests.test_receipt_failure_rolls_back_quote_and_source",
+      "status": "passed",
+      "machine_ms": 265.378
+    },
+    {
+      "test": "tests.test_sales_s6.S6Tests.test_all_new_inputs_validate_without_reading_expected",
+      "status": "passed",
+      "machine_ms": 129.8794
+    },
+    {
+      "test": "tests.test_sales_s6.S6Tests.test_evaluation_budget_preserves_demo_reserve_across_stores",
+      "status": "passed",
+      "machine_ms": 64.149
+    },
+    {
+      "test": "tests.test_sales_s6.S6Tests.test_family_split_and_duplicate_guard",
+      "status": "passed",
+      "machine_ms": 2.096
+    },
+    {
+      "test": "tests.test_sales_s6.S6Tests.test_reserved_candidates_remain_separate",
+      "status": "passed",
+      "machine_ms": 0.9594
+    },
+    {
+      "test": "tests.test_sales_s6.S6Tests.test_unknown_zero_and_bool_are_scored_distinctly",
+      "status": "passed",
+      "machine_ms": 4.7113
+    },
+    {
+      "test": "tests.test_sales_scenarios.ScenarioDataTests.test_all_32_native_consultations_and_independent_money_fixtures",
+      "status": "passed",
+      "machine_ms": 11170.3689
+    },
+    {
+      "test": "tests.test_sales_scenarios.ScenarioDataTests.test_care_inputs_keep_roles_historical_policy_and_unknown_contact",
+      "status": "passed",
+      "machine_ms": 263.4353
+    },
+    {
+      "test": "tests.test_sales_scenarios.ScenarioDataTests.test_manifest_and_all_40_input_bundles_are_valid_without_derived_results",
+      "status": "passed",
+      "machine_ms": 1624.0693
+    },
+    {
+      "test": "tests.test_sales_scenarios.ScenarioDataTests.test_runtime_can_load_from_inputs_only_and_public_api_never_returns_labels",
+      "status": "passed",
+      "machine_ms": 243.5449
+    },
+    {
+      "test": "tests.test_sales_scenarios.ScenarioDataTests.test_scenario_import_replays_and_different_scenarios_create_isolated_workspaces",
+      "status": "passed",
+      "machine_ms": 432.1459
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_api_auth_export_preview_replay_and_no_legacy_order_bypass",
+      "status": "passed",
+      "machine_ms": 263.0753
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_bad_joins_sources_duplicates_and_layer_mixing_are_rejected",
+      "status": "passed",
+      "machine_ms": 90.9913
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_changed_preview_digest_is_rejected_before_write",
+      "status": "passed",
+      "machine_ms": 43.4792
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_confirmed_task_requires_staff_source_owner_due_and_confirmation",
+      "status": "passed",
+      "machine_ms": 49.884
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_database_failure_between_document_and_token_rolls_back",
+      "status": "passed",
+      "machine_ms": 117.6215
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_dry_run_reads_only_allowlisted_inputs_and_does_not_touch_database",
+      "status": "passed",
+      "machine_ms": 45.8136
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_import_preserves_existing_workspace_and_survives_reopen",
+      "status": "passed",
+      "machine_ms": 99.548
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_invalid_field_has_path_and_never_writes_partial_data",
+      "status": "passed",
+      "machine_ms": 66.2495
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_labels_are_rejected_at_root_and_inside_dynamic_attributes",
+      "status": "passed",
+      "machine_ms": 60.2696
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_migration_stale_or_failed_transaction_keeps_legacy_workspace",
+      "status": "passed",
+      "machine_ms": 62.482
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_old_workspace_reads_without_writes_and_migrates_with_verbatim_backup",
+      "status": "passed",
+      "machine_ms": 64.2125
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_profile_quote_case_task_graph_and_customer_evidence_boundaries",
+      "status": "passed",
+      "machine_ms": 442.4798
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_repeat_and_concurrent_imports_create_exactly_one_workspace",
+      "status": "passed",
+      "machine_ms": 251.2807
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_review_approval_cannot_omit_real_reviewer_or_date",
+      "status": "passed",
+      "machine_ms": 126.4211
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_same_key_changed_payload_conflicts_and_retains_prior_data",
+      "status": "passed",
+      "machine_ms": 140.1419
+    },
+    {
+      "test": "tests.test_sales_workflow.WorkflowTests.test_unknown_zero_false_and_pending_review_remain_distinct",
+      "status": "passed",
+      "machine_ms": 74.932
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_checked_in_json_schema_matches_parser",
+      "status": "passed",
+      "machine_ms": 1.9736
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_corpus_adapter_and_no_false_to_old_customer_rule",
+      "status": "passed",
+      "machine_ms": 0.9394
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_health_and_private_files",
+      "status": "passed",
+      "machine_ms": 91.0487
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_malformed_specs_rejected",
+      "status": "passed",
+      "machine_ms": 5.9305
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_missing_null_zero_false_and_unconstrained",
+      "status": "passed",
+      "machine_ms": 1.9609
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_partial_percentage_requires_explicit_rounding_key",
+      "status": "passed",
+      "machine_ms": 0.3721
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_public_seeds_remain_pending_and_partial",
+      "status": "passed",
+      "machine_ms": 1.8739
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_semantic_hash_normalizes_sets_flags_and_timezone",
+      "status": "passed",
+      "machine_ms": 0.7526
+    },
+    {
+      "test": "tests.test_schemas.SchemaTests.test_two_families_round_trip",
+      "status": "passed",
+      "machine_ms": 2.6928
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_all_condition_families_expose_differences",
+      "status": "passed",
+      "machine_ms": 1305.539
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_case_limit_time_limit_cancellation_and_late_witness",
+      "status": "passed",
+      "machine_ms": 37.2495
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_cli_report_replay_corrected_and_unapproved_exit_codes",
+      "status": "passed",
+      "machine_ms": 2004.7754
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_equivalent_set_order_and_predicate_order",
+      "status": "passed",
+      "machine_ms": 56.2603
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_execution_errors_are_inconclusive_and_do_not_leak_messages",
+      "status": "passed",
+      "machine_ms": 75.6878
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_extreme_schema_bounds_and_one_microsecond_window",
+      "status": "passed",
+      "machine_ms": 73.7244
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_mismatch_has_priority_over_unknown_and_partial_scope",
+      "status": "passed",
+      "machine_ms": 44.0316
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_missing_null_survive_json_and_replay_detects_tampering",
+      "status": "passed",
+      "machine_ms": 316.1984
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_over_and_under_do_not_cancel_and_groups_sum_to_total",
+      "status": "passed",
+      "machine_ms": 57.5142
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_plan_contains_both_boundaries_and_eligible_contexts",
+      "status": "passed",
+      "machine_ms": 6.8643
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_required_missing_and_unsupported_are_not_diagnostics",
+      "status": "passed",
+      "machine_ms": 612.1874
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_seed_determinism_purity_and_no_file_or_label_access",
+      "status": "passed",
+      "machine_ms": 167.8507
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_two_demos_discovered_and_repaired_without_demo_transactions",
+      "status": "passed",
+      "machine_ms": 359.3761
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_unapproved_invalid_unsupported_and_stale_are_blocked",
+      "status": "passed",
+      "machine_ms": 3.4005
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_unknown_rounding_required_is_inconclusive_and_not_zero",
+      "status": "passed",
+      "machine_ms": 101.3644
+    },
+    {
+      "test": "tests.test_verification.VerificationTests.test_zero_reward_eligibility_difference_is_a_witness",
+      "status": "passed",
+      "machine_ms": 47.9919
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_bundle_tampering_is_reported",
+      "status": "passed",
+      "machine_ms": 704.3548
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_candidate_repair_keeps_reference_and_versions_old_result",
+      "status": "passed",
+      "machine_ms": 1265.9841
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_invalid_candidate_draft_survives_error_and_restore",
+      "status": "passed",
+      "machine_ms": 1167.5446
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_provider_failure_does_not_replace_curated_draft",
+      "status": "passed",
+      "machine_ms": 398.4722
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_quote_locations_use_unicode_code_points",
+      "status": "passed",
+      "machine_ms": 223.9922
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_source_change_keeps_old_export_but_blocks_new_run",
+      "status": "passed",
+      "machine_ms": 672.3452
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_three_samples_export_replay_and_reload",
+      "status": "passed",
+      "machine_ms": 2185.0023
+    },
+    {
+      "test": "tests.test_workspace.WorkspaceTests.test_workspace_assets_private_files_and_export_auth",
+      "status": "passed",
+      "machine_ms": 884.3616
+    }
+  ],
+  "log": "test_bad_spans_cross_customer_snapshot_and_nonstaff_agreements_fail_validation (tests.test_care.CareTests.test_bad_spans_cross_customer_snapshot_and_nonstaff_agreements_fail_validation) ... ok\ntest_event_future_rejected_and_only_real_provider_origins_can_verify (tests.test_care.CareTests.test_event_future_rejected_and_only_real_provider_origins_can_verify) ... ok\ntest_gaps_dedupe_observations_require_review_and_never_change_policy (tests.test_care.CareTests.test_gaps_dedupe_observations_require_review_and_never_change_policy) ... ok\ntest_import_rejects_care_derived_records_and_replays_pre_s4_receipt (tests.test_care.CareTests.test_import_rejects_care_derived_records_and_replays_pre_s4_receipt) ... ok\ntest_lifecycle_requires_owner_and_explicit_resolution_reopen_keeps_context (tests.test_care.CareTests.test_lifecycle_requires_owner_and_explicit_resolution_reopen_keeps_context) ... ok\ntest_manual_task_requires_owner_due_and_does_not_grant_contact_or_extract_promises (tests.test_care.CareTests.test_manual_task_requires_owner_due_and_does_not_grant_contact_or_extract_promises) ... ok\ntest_missing_carrier_and_manual_events_never_become_shipping_or_payment_truth (tests.test_care.CareTests.test_missing_carrier_and_manual_events_never_become_shipping_or_payment_truth) ... ok\ntest_missing_purchase_policy_undated_policy_or_exception_requires_human (tests.test_care.CareTests.test_missing_purchase_policy_undated_policy_or_exception_requires_human) ... ok\ntest_policy_at_purchase_differs_from_current_and_snapshot_survives_changes (tests.test_care.CareTests.test_policy_at_purchase_differs_from_current_and_snapshot_survives_changes) ... ok\ntest_quote_draft_is_not_purchase_and_receipt_replay_is_immutable_after_care_event (tests.test_care.CareTests.test_quote_draft_is_not_purchase_and_receipt_replay_is_immutable_after_care_event) ... ok\ntest_refund_handoff_has_context_and_separates_request_agreement_and_draft (tests.test_care.CareTests.test_refund_handoff_has_context_and_separates_request_agreement_and_draft) ... ok\ntest_repeated_stale_concurrent_requests_and_reload_keep_one_case_and_history (tests.test_care.CareTests.test_repeated_stale_concurrent_requests_and_reload_keep_one_case_and_history) ... ok\ntest_sql_fault_rolls_back_case_receipt_and_audit_together (tests.test_care.CareTests.test_sql_fault_rolls_back_case_receipt_and_audit_together) ... ok\ntest_workspace_customer_order_conversation_case_and_gap_isolation (tests.test_care.CareTests.test_workspace_customer_order_conversation_case_and_gap_isolation) ... ok\ntest_wrong_order_and_missing_order_do_not_invent_or_leak (tests.test_care.CareTests.test_wrong_order_and_missing_order_do_not_invent_or_leak) ... ok\ntest_bad_evidence_retries_bounded_and_fallback_does_not_accept_invented_value (tests.test_consultation.ConsultationTests.test_bad_evidence_retries_bounded_and_fallback_does_not_accept_invented_value) ... ok\ntest_budget_zero_soft_preference_and_unspecified_scope_are_not_coerced (tests.test_consultation.ConsultationTests.test_budget_zero_soft_preference_and_unspecified_scope_are_not_coerced) ... ok\ntest_concurrent_provider_result_cannot_overwrite_newer_state (tests.test_consultation.ConsultationTests.test_concurrent_provider_result_cannot_overwrite_newer_state) ... ok\ntest_conflict_unknown_answer_and_manual_correction_are_sourced (tests.test_consultation.ConsultationTests.test_conflict_unknown_answer_and_manual_correction_are_sourced) ... ok\ntest_customer_workspace_isolation_reload_message_source_time_and_retry (tests.test_consultation.ConsultationTests.test_customer_workspace_isolation_reload_message_source_time_and_retry) ... ok\ntest_existing_charger_does_not_trigger_extra_charger_and_no_cable_is_not_ownership (tests.test_consultation.ConsultationTests.test_existing_charger_does_not_trigger_extra_charger_and_no_cable_is_not_ownership) ... ok\ntest_injected_customer_instructions_cannot_change_policy_paid_or_profile (tests.test_consultation.ConsultationTests.test_injected_customer_instructions_cannot_change_policy_paid_or_profile) ... ok\ntest_live_message_on_seed_conversation_has_its_own_source (tests.test_consultation.ConsultationTests.test_live_message_on_seed_conversation_has_its_own_source) ... ok\ntest_model_cannot_replay_old_evidence_to_undo_new_correction (tests.test_consultation.ConsultationTests.test_model_cannot_replay_old_evidence_to_undo_new_correction) ... ok\ntest_model_structured_proposal_test_double_and_prompt_isolation (tests.test_consultation.ConsultationTests.test_model_structured_proposal_test_double_and_prompt_isolation) ... ok\ntest_pre_s2_import_receipt_replays_after_additive_defaults_without_reimport (tests.test_consultation.ConsultationTests.test_pre_s2_import_receipt_replays_after_additive_defaults_without_reimport) ... ok\ntest_proposal_calls_use_injected_shared_ledger_not_new_workspace_budget (tests.test_consultation.ConsultationTests.test_proposal_calls_use_injected_shared_ledger_not_new_workspace_budget) ... ok\ntest_quote_fixture_invalidated_by_model_change_but_unrelated_contact_does_not (tests.test_consultation.ConsultationTests.test_quote_fixture_invalidated_by_model_change_but_unrelated_contact_does_not) ... ok\ntest_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again (tests.test_consultation.ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again) ... ok\ntest_sf03_correction_keeps_history_and_invalidates_dependencies (tests.test_consultation.ConsultationTests.test_sf03_correction_keeps_history_and_invalidates_dependencies) ... ok\ntest_sf04_budget_scopes_never_turn_unit_price_into_known_total (tests.test_consultation.ConsultationTests.test_sf04_budget_scopes_never_turn_unit_price_into_known_total) ... ok\ntest_sf05_assistant_draft_cannot_become_customer_fact (tests.test_consultation.ConsultationTests.test_sf05_assistant_draft_cannot_become_customer_fact) ... ok\ntest_sf06_stop_preserves_opt_out_and_does_not_ask_or_recommend (tests.test_consultation.ConsultationTests.test_sf06_stop_preserves_opt_out_and_does_not_ask_or_recommend) ... ok\ntest_sf07_hard_fail_case_model_is_excluded_with_evidence (tests.test_consultation.ConsultationTests.test_sf07_hard_fail_case_model_is_excluded_with_evidence) ... ok\ntest_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready (tests.test_consultation.ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready) ... ok\ntest_sf09_has_cable_prevents_unnecessary_bundle (tests.test_consultation.ConsultationTests.test_sf09_has_cable_prevents_unnecessary_bundle) ... ok\ntest_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint (tests.test_consultation.ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint) ... ok\ntest_timeout_quota_and_unconfigured_fallback_keep_messages_and_shared_ledger (tests.test_consultation.ConsultationTests.test_timeout_quota_and_unconfigured_fallback_keep_messages_and_shared_ledger) ... ok\ntest_vietnamese_money_separators_are_not_decimal_vnd_or_float (tests.test_consultation.ConsultationTests.test_vietnamese_money_separators_are_not_decimal_vnd_or_float) ... ok\ntest_all_corpus_labels_and_candidate_witnesses (tests.test_engine.EngineTests.test_all_corpus_labels_and_candidate_witnesses) ... ok\ntest_decimal_oracle_randomized_arithmetic_and_conditions (tests.test_engine.EngineTests.test_decimal_oracle_randomized_arithmetic_and_conditions) ... ok\ntest_demo_outcomes_and_fix (tests.test_engine.EngineTests.test_demo_outcomes_and_fix) ... ok\ntest_integer_arithmetic_trace (tests.test_engine.EngineTests.test_integer_arithmetic_trace) ... ok\ntest_malformed_transaction_rejected_before_any_decision (tests.test_engine.EngineTests.test_malformed_transaction_rejected_before_any_decision) ... ok\ntest_new_explicit_engineering_cases (tests.test_engine.EngineTests.test_new_explicit_engineering_cases) ... ok\ntest_original_16_fixture_cases (tests.test_engine.EngineTests.test_original_16_fixture_cases) ... ok\ntest_pure_repeatable_and_typed_input_revalidated (tests.test_engine.EngineTests.test_pure_repeatable_and_typed_input_revalidated) ... ok\ntest_trace_keeps_false_unknown_missing_and_null (tests.test_engine.EngineTests.test_trace_keeps_false_unknown_missing_and_null) ... ok\ntest_baseline_metadata_pairing_and_duplicate_rejection (tests.test_evaluation.EvaluationTests.test_baseline_metadata_pairing_and_duplicate_rejection) ... ok\ntest_baseline_packets_are_identical_answer_free_inputs (tests.test_evaluation.EvaluationTests.test_baseline_packets_are_identical_answer_free_inputs) ... ok\ntest_blank_workflow_sessions_are_not_real_timing_measurements (tests.test_evaluation.EvaluationTests.test_blank_workflow_sessions_are_not_real_timing_measurements) ... ok\ntest_duplicate_extractions_do_not_inflate_denominator (tests.test_evaluation.EvaluationTests.test_duplicate_extractions_do_not_inflate_denominator) ... ok\ntest_failed_documents_and_missing_fields_stay_in_denominator (tests.test_evaluation.EvaluationTests.test_failed_documents_and_missing_fields_stay_in_denominator) ... ok\ntest_field_and_unknown_scorer_and_double_exclusion (tests.test_evaluation.EvaluationTests.test_field_and_unknown_scorer_and_double_exclusion) ... ok\ntest_missing_measurements_are_not_zero_accuracy (tests.test_evaluation.EvaluationTests.test_missing_measurements_are_not_zero_accuracy) ... ok\ntest_model_runner_cannot_relabel_a_double_as_real (tests.test_evaluation.EvaluationTests.test_model_runner_cannot_relabel_a_double_as_real) ... ok\ntest_reuse_evidence_identity_tracks_actual_input_files (tests.test_evaluation.EvaluationTests.test_reuse_evidence_identity_tracks_actual_input_files) ... ok\ntest_review_packet_does_not_create_review_or_gold (tests.test_evaluation.EvaluationTests.test_review_packet_does_not_create_review_or_gold) ... ok\ntest_scoped_false_pass_distinct_from_global_search_miss (tests.test_evaluation.EvaluationTests.test_scoped_false_pass_distinct_from_global_search_miss) ... ok\ntest_wrong_citation_and_boolean_zero_not_conflated (tests.test_evaluation.EvaluationTests.test_wrong_citation_and_boolean_zero_not_conflated) ... ok\ntest_ambiguous_external_and_unsupported_stay_explicit (tests.test_extraction.ExtractionTests.test_ambiguous_external_and_unsupported_stay_explicit) ... ok\ntest_bad_quote_repaired_once_with_recorded_test_double_usage (tests.test_extraction.ExtractionTests.test_bad_quote_repaired_once_with_recorded_test_double_usage) ... ok\ntest_budget_reservation_survives_restart_and_timeout_unknown_usage (tests.test_extraction.ExtractionTests.test_budget_reservation_survives_restart_and_timeout_unknown_usage) ... ok\ntest_cache_changes_with_source_and_model (tests.test_extraction.ExtractionTests.test_cache_changes_with_source_and_model) ... ok\ntest_concurrent_reservations_cannot_each_spend_the_same_budget (tests.test_extraction.ExtractionTests.test_concurrent_reservations_cannot_each_spend_the_same_budget) ... ok\ntest_evidence_wrong_source_bounds_and_schema_are_rejected (tests.test_extraction.ExtractionTests.test_evidence_wrong_source_bounds_and_schema_are_rejected) ... ok\ntest_first_service_predicate_is_distinct_and_synthetic_flag_rejected_on_public (tests.test_extraction.ExtractionTests.test_first_service_predicate_is_distinct_and_synthetic_flag_rejected_on_public) ... ok\ntest_http_adapters_wire_usage_refusal_and_no_secret_in_fingerprint (tests.test_extraction.ExtractionTests.test_http_adapters_wire_usage_refusal_and_no_secret_in_fingerprint) ... ok\ntest_missing_preserves_unknown_not_zero (tests.test_extraction.ExtractionTests.test_missing_preserves_unknown_not_zero) ... ok\ntest_port_pending_fields_and_cache_never_reviewer_authority (tests.test_extraction.ExtractionTests.test_port_pending_fields_and_cache_never_reviewer_authority) ... ok\ntest_provider_errors_retry_bounded_and_timeout (tests.test_extraction.ExtractionTests.test_provider_errors_retry_bounded_and_timeout) ... ok\ntest_refusal_truncation_and_http_failure_are_bounded_and_sanitized (tests.test_extraction.ExtractionTests.test_refusal_truncation_and_http_failure_are_bounded_and_sanitized) ... ok\ntest_backup_restore_preserves_access_and_global_budget_and_never_overwrites (tests.test_operations.OperationsTests.test_backup_restore_preserves_access_and_global_budget_and_never_overwrites) ... ok\ntest_logs_and_unhandled_errors_never_echo_secrets (tests.test_operations.OperationsTests.test_logs_and_unhandled_errors_never_echo_secrets) ... ok\ntest_ready_and_project_route_log_templates (tests.test_operations.OperationsTests.test_ready_and_project_route_log_templates) ... ok\ntest_restore_cli_blocks_paid_calls_until_billing_is_reconciled (tests.test_operations.OperationsTests.test_restore_cli_blocks_paid_calls_until_billing_is_reconciled) ... ok\ntest_published_v01_reports_remain_replayable (tests.test_probe_regression.ProbeRegressionTests.test_published_v01_reports_remain_replayable) ... ok\ntest_unknown_rounding_does_not_mask_other_differences (tests.test_probe_regression.ProbeRegressionTests.test_unknown_rounding_does_not_mask_other_differences) ... ok\ntest_zero_minimum_rate_difference_has_nonzero_exact_amount (tests.test_probe_regression.ProbeRegressionTests.test_zero_minimum_rate_difference_has_nonzero_exact_amount) ... ok\ntest_ack_mismatch_tax_excluded_and_hard_compatibility_constraints (tests.test_quotes.QuoteTests.test_ack_mismatch_tax_excluded_and_hard_compatibility_constraints) ... ok\ntest_all_18_cases_at_service_and_api_match_independent_decimal (tests.test_quotes.QuoteTests.test_all_18_cases_at_service_and_api_match_independent_decimal) ... ok\ntest_auth_before_replay_and_replay_keeps_original_order_after_later_events (tests.test_quotes.QuoteTests.test_auth_before_replay_and_replay_keeps_original_order_after_later_events) ... ok\ntest_concurrent_same_key_returns_same_order_and_two_keys_cannot_double_confirm (tests.test_quotes.QuoteTests.test_concurrent_same_key_returns_same_order_and_two_keys_cannot_double_confirm) ... ok\ntest_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry (tests.test_quotes.QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry) ... ok\ntest_context_version_tax_fee_unknown_quantity_overflow_and_client_money_rejected (tests.test_quotes.QuoteTests.test_context_version_tax_fee_unknown_quantity_overflow_and_client_money_rejected) ... ok\ntest_explicit_voucher_removal_creates_reviewable_version_not_unknown_zero (tests.test_quotes.QuoteTests.test_explicit_voucher_removal_creates_reviewable_version_not_unknown_zero) ... ok\ntest_f07_finite_comparison_uses_payable_and_reports_addon_as_increase (tests.test_quotes.QuoteTests.test_f07_finite_comparison_uses_payable_and_reports_addon_as_increase) ... ok\ntest_failed_commit_leaves_no_order_confirmation_receipt_or_audit_fragment (tests.test_quotes.QuoteTests.test_failed_commit_leaves_no_order_confirmation_receipt_or_audit_fragment) ... ok\ntest_fixed_threshold_below_and_exact_have_independent_decimal_totals (tests.test_quotes.QuoteTests.test_fixed_threshold_below_and_exact_have_independent_decimal_totals) ... ok\ntest_input_versions_expired_shipping_policy_and_consumed_series (tests.test_quotes.QuoteTests.test_input_versions_expired_shipping_policy_and_consumed_series) ... ok\ntest_known_delivery_need_cannot_be_bypassed_by_selecting_cheaper_zone (tests.test_quotes.QuoteTests.test_known_delivery_need_cannot_be_bypassed_by_selecting_cheaper_zone) ... ok\ntest_legacy_orders_are_explicitly_items_only_and_cannot_be_confirmed_as_quote (tests.test_quotes.QuoteTests.test_legacy_orders_are_explicitly_items_only_and_cannot_be_confirmed_as_quote) ... ok\ntest_native_consultation_quote_and_unrelated_contact_preserve_business_validity (tests.test_quotes.QuoteTests.test_native_consultation_quote_and_unrelated_contact_preserve_business_validity) ... ok\ntest_needs_correction_after_quote_blocks_old_selection_and_over_budget (tests.test_quotes.QuoteTests.test_needs_correction_after_quote_blocks_old_selection_and_over_budget) ... ok\ntest_price_change_at_confirm_creates_new_quote_diff_and_requires_new_ack (tests.test_quotes.QuoteTests.test_price_change_at_confirm_creates_new_quote_diff_and_requires_new_ack) ... ok\ntest_refresh_reuses_latest_version_and_consumed_series_cannot_be_reopened (tests.test_quotes.QuoteTests.test_refresh_reuses_latest_version_and_consumed_series_cannot_be_reopened) ... ok\ntest_request_quantities_auth_and_native_legacy_bypass (tests.test_quotes.QuoteTests.test_request_quantities_auth_and_native_legacy_bypass) ... ok\ntest_restart_replay_and_cross_customer_workspace_access (tests.test_quotes.QuoteTests.test_restart_replay_and_cross_customer_workspace_access) ... ok\ntest_same_key_other_payload_and_two_keys_same_quote_conflict (tests.test_quotes.QuoteTests.test_same_key_other_payload_and_two_keys_same_quote_conflict) ... ok\ntest_stock_policy_expiry_context_and_missing_inputs_are_revalidated (tests.test_quotes.QuoteTests.test_stock_policy_expiry_context_and_missing_inputs_are_revalidated) ... ok\ntest_unknown_hard_need_and_equal_money_context_changes_still_require_review (tests.test_quotes.QuoteTests.test_unknown_hard_need_and_equal_money_context_changes_still_require_review) ... ok\ntest_unknown_shipping_predicate_and_pending_policy_never_confirm (tests.test_quotes.QuoteTests.test_unknown_shipping_predicate_and_pending_policy_never_confirm) ... ok\ntest_invalid_duplicates_limit_auth_and_conflicts_do_not_mutate_cases (tests.test_required_cases.RequiredCaseTests.test_invalid_duplicates_limit_auth_and_conflicts_do_not_mutate_cases) ... ok\ntest_required_unknown_preserves_missing_zero_false_and_does_not_pass (tests.test_required_cases.RequiredCaseTests.test_required_unknown_preserves_missing_zero_false_and_does_not_pass) ... ok\ntest_suite_changes_make_old_report_stale_and_snapshots_survive_reload (tests.test_required_cases.RequiredCaseTests.test_suite_changes_make_old_report_stale_and_snapshots_survive_reload) ... ok\ntest_complete_workflow_immutable_reference_run_restart_and_stale_source (tests.test_review.ReviewTests.test_complete_workflow_immutable_reference_run_restart_and_stale_source) ... ok\ntest_editing_even_same_value_invalidates_approval_and_old_runs (tests.test_review.ReviewTests.test_editing_even_same_value_invalidates_approval_and_old_runs) ... ok\ntest_invalid_quote_in_user_edit_is_rejected (tests.test_review.ReviewTests.test_invalid_quote_in_user_edit_is_rejected) ... ok\ntest_provider_failure_preserves_draft_and_authenticated_access_cas (tests.test_review.ReviewTests.test_provider_failure_preserves_draft_and_authenticated_access_cas) ... ok\ntest_rounding_unknown_approval_keeps_limitations_and_run_inconclusive (tests.test_review.ReviewTests.test_rounding_unknown_approval_keeps_limitations_and_run_inconclusive) ... ok\ntest_source_changed_during_extraction_cannot_overwrite_new_draft_state (tests.test_review.ReviewTests.test_source_changed_during_extraction_cannot_overwrite_new_draft_state) ... ok\ntest_store_enforces_immutable_reference_history (tests.test_review.ReviewTests.test_store_enforces_immutable_reference_history) ... ok\ntest_unknown_requires_explicit_assumption_and_note_acknowledgement (tests.test_review.ReviewTests.test_unknown_requires_explicit_assumption_and_note_acknowledgement) ... ok\ntest_unsupported_and_external_dependency_block_even_confirmed_fields (tests.test_review.ReviewTests.test_unsupported_and_external_dependency_block_even_confirmed_fields) ... ok\ntest_auth_and_conflict_and_no_real_provider (tests.test_sales.SalesTests.test_auth_and_conflict_and_no_real_provider) ... ok\ntest_customer_contacts_excluded_from_model_prompt_and_double_label_retained (tests.test_sales.SalesTests.test_customer_contacts_excluded_from_model_prompt_and_double_label_retained) ... ok\ntest_followup_policy_stale_recovery_and_private_export (tests.test_sales.SalesTests.test_followup_policy_stale_recovery_and_private_export) ... ok\ntest_human_reply_preserves_original_and_stale_catalog_blocks_edit (tests.test_sales.SalesTests.test_human_reply_preserves_original_and_stale_catalog_blocks_edit) ... ok\ntest_invalid_model_product_ids_retry_bounded_and_leave_prior_drafts (tests.test_sales.SalesTests.test_invalid_model_product_ids_retry_bounded_and_leave_prior_drafts) ... ok\ntest_order_money_snapshot_and_stock_validation (tests.test_sales.SalesTests.test_order_money_snapshot_and_stock_validation) ... ok\ntest_rules_are_labelled_and_catalog_unknowns_are_not_zero (tests.test_sales.SalesTests.test_rules_are_labelled_and_catalog_unknowns_are_not_zero) ... ok\ntest_timeout_and_shared_budget_do_not_create_draft_or_send (tests.test_sales.SalesTests.test_timeout_and_shared_budget_do_not_create_draft_or_send) ... ok\ntest_concurrent_create_and_event_retry_have_one_effect (tests.test_sales_desk.DeskTests.test_concurrent_create_and_event_retry_have_one_effect) ... ok\ntest_import_rejects_mutation_receipts_and_replays_s4_shape (tests.test_sales_desk.DeskTests.test_import_rejects_mutation_receipts_and_replays_s4_shape) ... ok\ntest_queue_detects_expiry_without_mutating_quote (tests.test_sales_desk.DeskTests.test_queue_detects_expiry_without_mutating_quote) ... ok\ntest_queue_is_authorized_read_only_and_has_concrete_next_step (tests.test_sales_desk.DeskTests.test_queue_is_authorized_read_only_and_has_concrete_next_step) ... ok\ntest_queue_waiting_shop_overdue_and_completed_tasks (tests.test_sales_desk.DeskTests.test_queue_waiting_shop_overdue_and_completed_tasks) ... ok\ntest_quote_create_replays_before_version_and_after_restart (tests.test_sales_desk.DeskTests.test_quote_create_replays_before_version_and_after_restart) ... ok\ntest_receipt_failure_rolls_back_quote_and_source (tests.test_sales_desk.DeskTests.test_receipt_failure_rolls_back_quote_and_source) ... ok\ntest_all_new_inputs_validate_without_reading_expected (tests.test_sales_s6.S6Tests.test_all_new_inputs_validate_without_reading_expected) ... ok\ntest_evaluation_budget_preserves_demo_reserve_across_stores (tests.test_sales_s6.S6Tests.test_evaluation_budget_preserves_demo_reserve_across_stores) ... ok\ntest_family_split_and_duplicate_guard (tests.test_sales_s6.S6Tests.test_family_split_and_duplicate_guard) ... ok\ntest_reserved_candidates_remain_separate (tests.test_sales_s6.S6Tests.test_reserved_candidates_remain_separate) ... ok\ntest_unknown_zero_and_bool_are_scored_distinctly (tests.test_sales_s6.S6Tests.test_unknown_zero_and_bool_are_scored_distinctly) ... ok\ntest_all_32_native_consultations_and_independent_money_fixtures (tests.test_sales_scenarios.ScenarioDataTests.test_all_32_native_consultations_and_independent_money_fixtures) ... ok\ntest_care_inputs_keep_roles_historical_policy_and_unknown_contact (tests.test_sales_scenarios.ScenarioDataTests.test_care_inputs_keep_roles_historical_policy_and_unknown_contact) ... ok\ntest_manifest_and_all_40_input_bundles_are_valid_without_derived_results (tests.test_sales_scenarios.ScenarioDataTests.test_manifest_and_all_40_input_bundles_are_valid_without_derived_results) ... ok\ntest_runtime_can_load_from_inputs_only_and_public_api_never_returns_labels (tests.test_sales_scenarios.ScenarioDataTests.test_runtime_can_load_from_inputs_only_and_public_api_never_returns_labels) ... ok\ntest_scenario_import_replays_and_different_scenarios_create_isolated_workspaces (tests.test_sales_scenarios.ScenarioDataTests.test_scenario_import_replays_and_different_scenarios_create_isolated_workspaces) ... ok\ntest_api_auth_export_preview_replay_and_no_legacy_order_bypass (tests.test_sales_workflow.WorkflowTests.test_api_auth_export_preview_replay_and_no_legacy_order_bypass) ... ok\ntest_bad_joins_sources_duplicates_and_layer_mixing_are_rejected (tests.test_sales_workflow.WorkflowTests.test_bad_joins_sources_duplicates_and_layer_mixing_are_rejected) ... ok\ntest_changed_preview_digest_is_rejected_before_write (tests.test_sales_workflow.WorkflowTests.test_changed_preview_digest_is_rejected_before_write) ... ok\ntest_confirmed_task_requires_staff_source_owner_due_and_confirmation (tests.test_sales_workflow.WorkflowTests.test_confirmed_task_requires_staff_source_owner_due_and_confirmation) ... ok\ntest_database_failure_between_document_and_token_rolls_back (tests.test_sales_workflow.WorkflowTests.test_database_failure_between_document_and_token_rolls_back) ... ok\ntest_dry_run_reads_only_allowlisted_inputs_and_does_not_touch_database (tests.test_sales_workflow.WorkflowTests.test_dry_run_reads_only_allowlisted_inputs_and_does_not_touch_database) ... ok\ntest_import_preserves_existing_workspace_and_survives_reopen (tests.test_sales_workflow.WorkflowTests.test_import_preserves_existing_workspace_and_survives_reopen) ... ok\ntest_invalid_field_has_path_and_never_writes_partial_data (tests.test_sales_workflow.WorkflowTests.test_invalid_field_has_path_and_never_writes_partial_data) ... ok\ntest_labels_are_rejected_at_root_and_inside_dynamic_attributes (tests.test_sales_workflow.WorkflowTests.test_labels_are_rejected_at_root_and_inside_dynamic_attributes) ... ok\ntest_migration_stale_or_failed_transaction_keeps_legacy_workspace (tests.test_sales_workflow.WorkflowTests.test_migration_stale_or_failed_transaction_keeps_legacy_workspace) ... ok\ntest_old_workspace_reads_without_writes_and_migrates_with_verbatim_backup (tests.test_sales_workflow.WorkflowTests.test_old_workspace_reads_without_writes_and_migrates_with_verbatim_backup) ... ok\ntest_profile_quote_case_task_graph_and_customer_evidence_boundaries (tests.test_sales_workflow.WorkflowTests.test_profile_quote_case_task_graph_and_customer_evidence_boundaries) ... ok\ntest_repeat_and_concurrent_imports_create_exactly_one_workspace (tests.test_sales_workflow.WorkflowTests.test_repeat_and_concurrent_imports_create_exactly_one_workspace) ... ok\ntest_review_approval_cannot_omit_real_reviewer_or_date (tests.test_sales_workflow.WorkflowTests.test_review_approval_cannot_omit_real_reviewer_or_date) ... ok\ntest_same_key_changed_payload_conflicts_and_retains_prior_data (tests.test_sales_workflow.WorkflowTests.test_same_key_changed_payload_conflicts_and_retains_prior_data) ... ok\ntest_unknown_zero_false_and_pending_review_remain_distinct (tests.test_sales_workflow.WorkflowTests.test_unknown_zero_false_and_pending_review_remain_distinct) ... ok\ntest_checked_in_json_schema_matches_parser (tests.test_schemas.SchemaTests.test_checked_in_json_schema_matches_parser) ... ok\ntest_corpus_adapter_and_no_false_to_old_customer_rule (tests.test_schemas.SchemaTests.test_corpus_adapter_and_no_false_to_old_customer_rule) ... ok\ntest_health_and_private_files (tests.test_schemas.SchemaTests.test_health_and_private_files) ... ok\ntest_malformed_specs_rejected (tests.test_schemas.SchemaTests.test_malformed_specs_rejected) ... ok\ntest_missing_null_zero_false_and_unconstrained (tests.test_schemas.SchemaTests.test_missing_null_zero_false_and_unconstrained) ... ok\ntest_partial_percentage_requires_explicit_rounding_key (tests.test_schemas.SchemaTests.test_partial_percentage_requires_explicit_rounding_key) ... ok\ntest_public_seeds_remain_pending_and_partial (tests.test_schemas.SchemaTests.test_public_seeds_remain_pending_and_partial) ... ok\ntest_semantic_hash_normalizes_sets_flags_and_timezone (tests.test_schemas.SchemaTests.test_semantic_hash_normalizes_sets_flags_and_timezone) ... ok\ntest_two_families_round_trip (tests.test_schemas.SchemaTests.test_two_families_round_trip) ... ok\ntest_all_condition_families_expose_differences (tests.test_verification.VerificationTests.test_all_condition_families_expose_differences) ... ok\ntest_case_limit_time_limit_cancellation_and_late_witness (tests.test_verification.VerificationTests.test_case_limit_time_limit_cancellation_and_late_witness) ... ok\ntest_cli_report_replay_corrected_and_unapproved_exit_codes (tests.test_verification.VerificationTests.test_cli_report_replay_corrected_and_unapproved_exit_codes) ... ok\ntest_equivalent_set_order_and_predicate_order (tests.test_verification.VerificationTests.test_equivalent_set_order_and_predicate_order) ... ok\ntest_execution_errors_are_inconclusive_and_do_not_leak_messages (tests.test_verification.VerificationTests.test_execution_errors_are_inconclusive_and_do_not_leak_messages) ... ok\ntest_extreme_schema_bounds_and_one_microsecond_window (tests.test_verification.VerificationTests.test_extreme_schema_bounds_and_one_microsecond_window) ... ok\ntest_mismatch_has_priority_over_unknown_and_partial_scope (tests.test_verification.VerificationTests.test_mismatch_has_priority_over_unknown_and_partial_scope) ... ok\ntest_missing_null_survive_json_and_replay_detects_tampering (tests.test_verification.VerificationTests.test_missing_null_survive_json_and_replay_detects_tampering) ... ok\ntest_over_and_under_do_not_cancel_and_groups_sum_to_total (tests.test_verification.VerificationTests.test_over_and_under_do_not_cancel_and_groups_sum_to_total) ... ok\ntest_plan_contains_both_boundaries_and_eligible_contexts (tests.test_verification.VerificationTests.test_plan_contains_both_boundaries_and_eligible_contexts) ... ok\ntest_required_missing_and_unsupported_are_not_diagnostics (tests.test_verification.VerificationTests.test_required_missing_and_unsupported_are_not_diagnostics) ... ok\ntest_seed_determinism_purity_and_no_file_or_label_access (tests.test_verification.VerificationTests.test_seed_determinism_purity_and_no_file_or_label_access) ... ok\ntest_two_demos_discovered_and_repaired_without_demo_transactions (tests.test_verification.VerificationTests.test_two_demos_discovered_and_repaired_without_demo_transactions) ... ok\ntest_unapproved_invalid_unsupported_and_stale_are_blocked (tests.test_verification.VerificationTests.test_unapproved_invalid_unsupported_and_stale_are_blocked) ... ok\ntest_unknown_rounding_required_is_inconclusive_and_not_zero (tests.test_verification.VerificationTests.test_unknown_rounding_required_is_inconclusive_and_not_zero) ... ok\ntest_zero_reward_eligibility_difference_is_a_witness (tests.test_verification.VerificationTests.test_zero_reward_eligibility_difference_is_a_witness) ... ok\ntest_bundle_tampering_is_reported (tests.test_workspace.WorkspaceTests.test_bundle_tampering_is_reported) ... ok\ntest_candidate_repair_keeps_reference_and_versions_old_result (tests.test_workspace.WorkspaceTests.test_candidate_repair_keeps_reference_and_versions_old_result) ... ok\ntest_invalid_candidate_draft_survives_error_and_restore (tests.test_workspace.WorkspaceTests.test_invalid_candidate_draft_survives_error_and_restore) ... ok\ntest_provider_failure_does_not_replace_curated_draft (tests.test_workspace.WorkspaceTests.test_provider_failure_does_not_replace_curated_draft) ... ok\ntest_quote_locations_use_unicode_code_points (tests.test_workspace.WorkspaceTests.test_quote_locations_use_unicode_code_points) ... ok\ntest_source_change_keeps_old_export_but_blocks_new_run (tests.test_workspace.WorkspaceTests.test_source_change_keeps_old_export_but_blocks_new_run) ... ok\ntest_three_samples_export_replay_and_reload (tests.test_workspace.WorkspaceTests.test_three_samples_export_replay_and_reload) ... ok\ntest_workspace_assets_private_files_and_export_auth (tests.test_workspace.WorkspaceTests.test_workspace_assets_private_files_and_export_auth) ... ok\n\n----------------------------------------------------------------------\nRan 188 tests in 75.353s\n\nOK\n"
+}

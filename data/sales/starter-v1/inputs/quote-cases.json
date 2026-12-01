@@ -1,0 +1,876 @@
+[
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_4037474d3f80",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_1f64847ea585",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 0
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_9a5f23af78bd",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": null
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 310000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_d8ce24eb9158",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_75c4bff585b6",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": null,
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {
+        "shop_member": true
+      },
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_80b6f120c63b",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": null,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": 20000,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 200000,
+      "min_comparison": "gte",
+      "rate_bps": null,
+      "required_flags": [
+        {
+          "description": "Hội viên shop giả lập",
+          "key": "shop_member",
+          "scope": "synthetic_shop"
+        }
+      ],
+      "reward_application": "discount",
+      "reward_kind": "fixed",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_f3457ab3e581",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": null,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": 20000,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 200000,
+      "min_comparison": "gte",
+      "rate_bps": null,
+      "required_flags": [
+        {
+          "description": "Hội viên shop giả lập",
+          "key": "shop_member",
+          "scope": "synthetic_shop"
+        }
+      ],
+      "reward_application": "discount",
+      "reward_kind": "fixed",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {
+        "shop_member": false
+      },
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_d204ef1030c8",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": null,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": 20000,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 200000,
+      "min_comparison": "gte",
+      "rate_bps": null,
+      "required_flags": [
+        {
+          "description": "Hội viên shop giả lập",
+          "key": "shop_member",
+          "scope": "synthetic_shop"
+        }
+      ],
+      "reward_application": "discount",
+      "reward_kind": "fixed",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 1
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_bfcaf7fdf1b4",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_aed5e86bae28",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-28T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_08c8e347516e",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-11-27T10:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_23140a6b3154",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "cable_fraction",
+        "quantity": 1,
+        "stock": 7,
+        "unit_price_vnd": 100005
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_926824bd36af",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "cable_fraction",
+        "quantity": 1,
+        "stock": 7,
+        "unit_price_vnd": 100005
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_fc0b52a54e7f",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "cable_fraction",
+        "quantity": 1,
+        "stock": 7,
+        "unit_price_vnd": 100005
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "FLOOR",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_717d91d5a564",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_sold_out",
+        "quantity": 1,
+        "stock": 0,
+        "unit_price_vnd": 150000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_806f2680c436",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_stock_unknown",
+        "quantity": 1,
+        "stock": null,
+        "unit_price_vnd": 180000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:10:00+07:00",
+    "id": "q_00ca34209cc4",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_price_unknown",
+        "quantity": 1,
+        "stock": 2,
+        "unit_price_vnd": null
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  },
+  {
+    "at": "2026-11-27T10:00:00+07:00",
+    "budget_vnd": 350000,
+    "context": {
+      "channel": "web",
+      "currency": "VND",
+      "flags": {},
+      "funding_source": "wallet",
+      "uses_before": 0
+    },
+    "expires_at": "2026-11-27T10:00:00+07:00",
+    "id": "q_0f613e0b79c6",
+    "lines": [
+      {
+        "offer_version": 1,
+        "product_id": "charger_c20_a",
+        "quantity": 1,
+        "stock": 8,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_version": 1,
+        "product_id": "cable_cc",
+        "quantity": 1,
+        "stock": 10,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "promotion": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    },
+    "shipping_fee_vnd": 20000
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "command": "docker compose --env-file <temporary fake env> -f <candidate>/deploy/sales.compose.yaml config --quiet",
+  "stderr": "WARNING: Error loading config file: open C:\\Users\\thanh\\.docker\\config.json: Access is denied.\nWARNING: Error loading config file: open C:\\Users\\thanh\\.docker\\config.json: Access is denied.\n",
+  "container_built": false
+}

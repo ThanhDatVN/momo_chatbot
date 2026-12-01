@@ -1,0 +1,137 @@
+[
+  {
+    "id": "sample_charger_mini",
+    "name": "Sạc mẫu Mini C20",
+    "category": "charger",
+    "price_vnd": 210000,
+    "stock": 6,
+    "facts": {
+      "output_connector": "usb_c",
+      "max_w": 20,
+      "compact": true
+    }
+  },
+  {
+    "id": "sample_charger_budget",
+    "name": "Sạc mẫu Tiết kiệm C20",
+    "category": "charger",
+    "price_vnd": 149000,
+    "stock": 10,
+    "facts": {
+      "output_connector": "usb_c",
+      "max_w": 20
+    }
+  },
+  {
+    "id": "sample_charger_travel",
+    "name": "Sạc mẫu Du lịch C35",
+    "category": "charger",
+    "price_vnd": 390000,
+    "stock": 3,
+    "facts": {
+      "output_connector": "usb_c",
+      "max_w": 35,
+      "compact": true
+    }
+  },
+  {
+    "id": "sample_charger_unmanaged",
+    "name": "Sạc mẫu Chưa quản lý tồn",
+    "category": "charger",
+    "price_vnd": 195000,
+    "stock": null,
+    "facts": {
+      "output_connector": "usb_c",
+      "max_w": 20
+    }
+  },
+  {
+    "id": "sample_cable_cc_short",
+    "name": "Cáp mẫu C–C ngắn",
+    "category": "cable",
+    "price_vnd": 69000,
+    "stock": 12,
+    "facts": {
+      "connector_a": "usb_c",
+      "connector_b": "usb_c",
+      "length_cm": 50
+    }
+  },
+  {
+    "id": "sample_cable_cc_long",
+    "name": "Cáp mẫu C–C dài",
+    "category": "cable",
+    "price_vnd": 129000,
+    "stock": 7,
+    "facts": {
+      "connector_a": "usb_c",
+      "connector_b": "usb_c",
+      "length_cm": 200
+    }
+  },
+  {
+    "id": "sample_cable_cl_long",
+    "name": "Cáp mẫu C–Lightning dài",
+    "category": "cable",
+    "price_vnd": 139000,
+    "stock": 5,
+    "facts": {
+      "connector_a": "usb_c",
+      "connector_b": "lightning",
+      "length_cm": 200
+    }
+  },
+  {
+    "id": "sample_cable_clearance",
+    "name": "Cáp mẫu C–C giá 60k",
+    "category": "cable",
+    "price_vnd": 60000,
+    "stock": 20,
+    "facts": {
+      "connector_a": "usb_c",
+      "connector_b": "usb_c"
+    }
+  },
+  {
+    "id": "sample_case_c_soft",
+    "name": "Ốp mẫu mềm cho thiết bị C",
+    "category": "case",
+    "price_vnd": 79000,
+    "stock": 11,
+    "facts": {
+      "fixture_device": "device_c"
+    }
+  },
+  {
+    "id": "sample_case_l_soft",
+    "name": "Ốp mẫu mềm cho thiết bị L",
+    "category": "case",
+    "price_vnd": 69000,
+    "stock": 8,
+    "facts": {
+      "fixture_device": "device_l"
+    }
+  },
+  {
+    "id": "sample_battery_small",
+    "name": "Pin dự phòng mẫu Nhỏ",
+    "category": "battery",
+    "price_vnd": 250000,
+    "stock": 4,
+    "facts": {
+      "output_connector": "usb_c",
+      "max_w": null
+    }
+  },
+  {
+    "id": "sample_charger_free",
+    "name": "Sạc mẫu giá 0 theo fixture",
+    "category": "charger",
+    "price_vnd": 0,
+    "stock": 5,
+    "facts": {
+      "output_connector": "usb_c",
+      "max_w": 20
+    }
+  }
+]

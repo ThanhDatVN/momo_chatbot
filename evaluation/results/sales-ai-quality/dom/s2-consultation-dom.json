@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "kind": "jsdom_actual_HTTP_synthetic_not_visual_or_human_QA",
+  "scenarios": {
+    "new_demo_preserves_legacy_session": true,
+    "one_question_after_initial_message": true,
+    "no_duplicate_budget_question": true,
+    "sourced_choices_and_unknown_final_total": true,
+    "open_message_evidence": true,
+    "seller_correction_keeps_history": true,
+    "unsent_draft_not_customer_fact": true,
+    "customer_and_case_isolation": true,
+    "open_fact_source": true,
+    "reload_keeps_profile_and_local_draft": true,
+    "conflict_preserves_unsent_text": true,
+    "provider_unavailable_fallback_labeled": true,
+    "untrusted_instruction_is_data_not_action": true,
+    "stop_has_no_further_offer": true
+  },
+  "client_errors": [],
+  "real_model_calls": 0
+}

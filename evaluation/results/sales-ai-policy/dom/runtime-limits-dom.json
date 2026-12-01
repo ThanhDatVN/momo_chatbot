@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scenarios": {
+    "real_429_keeps_preview_fields_and_reports_retry_time": true,
+    "same_commit_resumes_after_window_without_duplicate_customer": true,
+    "creation_quota_retains_pending_key_and_current_shop_after_reload": true,
+    "pending_shop_creation_retries_successfully_after_window": true,
+    "real_413_retains_json_without_creating_records": true
+  },
+  "real_model_calls": 0,
+  "visual_browser_qa": false,
+  "clock": "test-only injectable clock; no real waiting"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "fee_vnd": 0,
+    "id": "pickup"
+  },
+  {
+    "fee_vnd": 20000,
+    "id": "zone_a"
+  },
+  {
+    "fee_vnd": 30000,
+    "id": "zone_b"
+  },
+  {
+    "fee_vnd": null,
+    "id": "unresolved_zone"
+  }
+]

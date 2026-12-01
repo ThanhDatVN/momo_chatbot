@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "origin": "http://127.0.0.1:59561",
+  "routes": {
+    "/": 200,
+    "/ready": 200,
+    "/sales-data": 200,
+    "/sales-access": 200,
+    "/sales-consult": 200,
+    "/sales-care": 200,
+    "/sales-legacy": 200
+  },
+  "assets": {
+    "/assets/sales-consult.css": 200,
+    "/assets/sales-data.css": 200,
+    "/assets/sales-shell.css": 200,
+    "/assets/sales-workspace.js": 200,
+    "/assets/sales-data.js": 200,
+    "/assets/sales-history.js": 200
+  },
+  "provider_configured": false,
+  "unauthorized_history": 404,
+  "real_model_calls": 0,
+  "visual_browser_qa": false,
+  "database_verification": {
+    "format": "sales-runtime-verification-1",
+    "integrity": "ok",
+    "projects": 0,
+    "sales_workspaces": 0,
+    "legacy_sales_workspaces": 0,
+    "other_projects": 0,
+    "authorization_joins": "ok",
+    "sales_graphs": "ok",
+    "http_quota_buckets": 2,
+    "charged_or_reserved_microusd": 0,
+    "managed_workspaces": 0,
+    "history_entries": 0,
+    "history_chains": 0
+  },
+  "served_assets_match_source": {
+    "/assets/sales-consult.css": true,
+    "/assets/sales-data.css": true,
+    "/assets/sales-shell.css": true,
+    "/assets/sales-workspace.js": true,
+    "/assets/sales-data.js": true,
+    "/assets/sales-history.js": true
+  }
+}

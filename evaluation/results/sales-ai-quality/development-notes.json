@@ -1,0 +1,27 @@
+{
+  "version": "sales-0.3.0-ai-a1.2",
+  "changes": [
+    "Local proposals use field/value/status and latest message ID. Evidence, constraints and correction come only from the full-message parser.",
+    "Schema bounds unique canonical values, including conflict/null. Conflicting candidates and unparsed semantic amounts do not gain automatic authority.",
+    "Clarification, stop, selection, data-review and checked-quote replies use source-bound templates. Real model produces summary and pending need suggestions.",
+    "Known repeated suggestions are hidden; confirmation still opens a seller form without submitting.",
+    "Conflict question no longer lists a function the customer may just have declined.",
+    "Separate quality demo and output directories preserve prior data/evidence."
+  ],
+  "observed_before_narrowing": [
+    "Ollama launched inside the sandbox could not read an installed model manifest. Verified the exact owned process/path/start time/listener before replacing the runtime.",
+    "One automatic approval rejected an unverified forced PID stop; no forced stop was executed. Read-only identity checks and a guarded CIM termination succeeded.",
+    "Free product prose invented or repeated unsupported amounts, asked about fast charging for a case, or described charging/video cases. Invalid monetary drafts remained blocked.",
+    "A regex/string grammar did not establish semantic correctness. Final replies are source-bound; failed probes remain separate.",
+    "First synthetic attempt overlapped development and failed a new UI-origin assertion before the final reply modes were added. It is preserved as synthetic-first-checks.json.",
+    "Initial delivery HTTP probe used /static/ paths, while HTML uses /assets/. Corrected the probe to follow actual HTML assets; no app source change."
+  ],
+  "primary_reference": "https://github.com/ollama/ollama/blob/main/docs/capabilities/structured-outputs.mdx",
+  "limits": [
+    "No human seller, rendered visual QA, external shop, cloud or public deployment acceptance.",
+    "Automatic needs remain parser-bounded. Natural semantic values can be suggested for manual confirmation, not silently applied.",
+    "Summaries and policy conditions still require seller review. Source-bound text is labeled separately from model-generated summary.",
+    "Timing reports were collected during local development/regression load; no controlled cold-load or latency SLA.",
+    "No paid inference. S6/S7 archives, original coverage and external review gates remain unchanged."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "sales-0.3.0-ai-a1.3",
+  "checked_at": "2026-11-30T07:09:50.957731+00:00",
+  "passed": false,
+  "technical_passed": true,
+  "model_quality_targets_met": false,
+  "usable_with_documented_fallback": true,
+  "model_expected_values_and_preview_safety_passed": true,
+  "new_real_cases_passed": 6,
+  "new_real_cases_total": 6,
+  "native_extraction_passed": 9,
+  "native_extraction_total": 10,
+  "fallback_cases": [
+    {
+      "case": "budget_negation",
+      "mode": "fallback",
+      "error": "proposal_requires_review"
+    }
+  ],
+  "native_preview_completed": 12,
+  "native_preview_total": 12,
+  "real_ui_passed": true,
+  "final_local_inference_calls": 24,
+  "paid_api_charge_microusd": 0,
+  "python_test_counts": [
+    329,
+    7
+  ],
+  "dom_scenario_count": 174,
+  "prior_protected_files": 995,
+  "prior_protected_unchanged": true,
+  "changed_prior_files": [],
+  "acceptance_protected_files": 997,
+  "acceptance_protected_unchanged": true,
+  "source_unchanged_during_acceptance": true,
+  "source_changes_after_acceptance": [],
+  "demo_passed": true,
+  "missing_current_doc_links": {},
+  "human_review_count": 0,
+  "visual_browser_qa": false,
+  "limit": "Strict full AI extraction target remains unmet: do not treat fallback as successful model extraction or claim all quality acceptance passed."
+}

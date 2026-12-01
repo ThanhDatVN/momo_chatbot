@@ -1,0 +1,245 @@
+{
+  "case": "unfamiliar_language",
+  "text": "Cái củ để nạp pin, càng bé càng dễ cất túi, máy iPhone 15, dây hai đầu C đã có, tầm hai trăm ngàn.",
+  "expected_slots": {},
+  "expected_slots_correct": true,
+  "extraction_mode": "rules",
+  "model_error": null,
+  "extraction_required": false,
+  "extraction_passed": true,
+  "slots": {
+    "device_id": {
+      "value": "ref_iphone15",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_unfamiliar_language",
+          "start": 0,
+          "end": 98
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": null,
+      "status": "conflict",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_unfamiliar_language",
+          "start": 79,
+          "end": 97
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [],
+  "draft_complete": true,
+  "business_unchanged": true,
+  "question_contract_correct": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_0a6a21db46c6827bd6a1a7a21bb38290",
+      "conversation_id": "conv_b131b8f74089453481290b3bfc8b28dc",
+      "workspace_version": 3,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "343d90d3cdf5d9bb3f2083754a188654579c32647aecba66bb6e64e9246dcc1a",
+      "created_at": "2026-11-30T05:09:17.991461+00:00",
+      "valid_until": "2026-11-30T05:24:08.510761+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "quality_unfamiliar_language",
+          "value": {
+            "message_id": "quality_unfamiliar_language",
+            "role": "customer",
+            "text": "Cái củ để nạp pin, càng bé càng dễ cất túi, máy iPhone 15, dây hai đầu C đã có, tầm hai trăm ngàn."
+          },
+          "source_ids": [
+            "source_fbe73ed23a2e49d3bc426829ed4411a5"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {
+            "device_id": {
+              "value": "ref_iphone15",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "budget_vnd": {
+              "value": null,
+              "status": "conflict",
+              "constraint": "hard"
+            }
+          },
+          "source_ids": [
+            "source_fbe73ed23a2e49d3bc426829ed4411a5"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "needs_information",
+            "question": {
+              "field": "budget_vnd",
+              "text": "Mức ngân sách bạn muốn áp dụng là bao nhiêu, cho mỗi món, cả giỏ hay gồm phí giao?",
+              "reason": "Chưa xác định chắc mức chi của khách từ câu gốc; không dùng giá sản phẩm thay ngân sách."
+            },
+            "reasons": [
+              "Catalog đã xét chưa có đủ dữ kiện hoặc loại hàng được yêu cầu."
+            ],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_fbe73ed23a2e49d3bc426829ed4411a5",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_b131b8f74089453481290b3bfc8b28dc",
+          "sha256": null,
+          "observed_at": "2026-11-30T05:09:08.363068Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_6a3a125d255a4d2abbcc6a5ac4e4dc13",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "3874bc15889ba8b20a64762582e4feb69c33f73dd415adb73812824d6c5bb30d",
+        "status": "sales_ai_success",
+        "latency_ms": 9451,
+        "input_tokens": 1123,
+        "output_tokens": 129,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách hàng yêu cầu củ sạc cho iPhone 15, dây hai đầu C đã có, ngân sách khoảng 200.000 VND nhưng chưa xác định rõ mức chi tiết.",
+      "next_question": "Mức ngân sách bạn muốn áp dụng là bao nhiêu, cho mỗi món, cả giỏ hay gồm phí giao?",
+      "reply": "Mức ngân sách bạn muốn áp dụng là bao nhiêu, cho mỗi món, cả giỏ hay gồm phí giao?",
+      "citations": [
+        "c3"
+      ],
+      "suggestions": [],
+      "reply_basis": "clarification",
+      "human_review_required": true,
+      "sent": false,
+      "prompt_version": "sales-assist-a1.2",
+      "schema_hash": "061ea4cb0838b899d2aaf48ff6d346c21b9e310b459a0f915fec750d3e00d27d",
+      "timing": {
+        "load_ms": 8,
+        "prompt_ms": 852,
+        "generation_ms": 7434
+      }
+    },
+    "stale": false,
+    "current_version": 3,
+    "replayed": false
+  },
+  "draft_passed": true,
+  "passed": true
+}

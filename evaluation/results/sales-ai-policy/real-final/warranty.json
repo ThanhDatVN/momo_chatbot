@@ -1,0 +1,236 @@
+{
+  "case": "warranty",
+  "topic": "warranty",
+  "passed": true,
+  "expected_reply_basis": "policy_review",
+  "business_unchanged": true,
+  "whole_source_preserved": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_f3662f7e3c8ce77cd4f0b1b843efeabb",
+      "conversation_id": "conv_68824b2541884a38aee89fd35d7d617f",
+      "workspace_version": 4,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "74e8b4760c27a1e93f498cc9f4cfb92c24037bdca1d6db3d6b98b757ac1e6dca",
+      "created_at": "2026-11-30T15:11:16.156768+00:00",
+      "valid_until": "2026-11-30T15:26:08.804289+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "policy_question",
+          "value": {
+            "message_id": "policy_question",
+            "role": "customer",
+            "text": "Mình đã làm rơi sản phẩm, chính sách bảo hành thế nào?"
+          },
+          "source_ids": [
+            "source_78b1148d1f504604bf3694de8586264c"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {},
+          "source_ids": [
+            "source_78b1148d1f504604bf3694de8586264c"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "needs_information",
+            "question": {
+              "field": "product_type",
+              "text": "Bạn đang cần sạc, cáp, ốp hay pin dự phòng?",
+              "reason": "Cần loại hàng để giới hạn catalog phù hợp."
+            },
+            "reasons": [
+              "Catalog đã xét chưa có đủ dữ kiện hoặc loại hàng được yêu cầu."
+            ],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "policy",
+          "label": "warranty",
+          "value": {
+            "policy_id": "warranty_v1",
+            "version": 1,
+            "topic": "warranty",
+            "text": "Bảo hành lỗi kỹ thuật trong 12 tháng khi có thông tin đơn mua. Không bảo hành rơi vỡ, vào nước hoặc tự sửa chữa.",
+            "review": {
+              "status": "approved",
+              "reviewer": "Synthetic fixture, not human review",
+              "reviewed_at": "2026-11-30T15:10:48.712629Z"
+            },
+            "effective_from": "2026-11-29T15:10:48.712629Z",
+            "effective_to": "2026-12-01T15:10:48.712629Z"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_78b1148d1f504604bf3694de8586264c",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_68824b2541884a38aee89fd35d7d617f",
+          "sha256": null,
+          "observed_at": "2026-11-30T15:10:48.733917Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_90ced810e08d4ddd8b5fef97033be62b",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "74f15d9eed16f282efe53ee545ee3bdb0efbf126fd8f548ad11c1552779e8329",
+        "status": "sales_ai_success",
+        "latency_ms": 7330,
+        "input_tokens": 1339,
+        "output_tokens": 88,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách hỏi chính sách bảo hành khi làm rơi sản phẩm",
+      "next_question": "",
+      "reply": "Shop có chính sách bảo hành để đối chiếu. Điều kiện áp dụng cho trường hợp này chưa được xác minh; shop cần kiểm tra đầy đủ điều kiện và ngoại lệ trước khi xác nhận.",
+      "citations": [
+        "c4"
+      ],
+      "suggestions": [],
+      "reply_basis": "policy_review",
+      "human_review_required": true,
+      "sent": false,
+      "policy_review": {
+        "eligibility": "not_assessed",
+        "requested_topics": [
+          "warranty"
+        ],
+        "items": [
+          {
+            "topic": "warranty",
+            "label": "bảo hành",
+            "source_cards": [
+              "c4"
+            ],
+            "availability": "available",
+            "reasons": [],
+            "multiple_active": false,
+            "omitted_count": 0
+          }
+        ]
+      },
+      "prompt_version": "sales-assist-a1.5",
+      "schema_hash": "b2d3a56a4a4dc1a566d46e455a86f6877276340ef75deb20052b0cf8d0b6a48f",
+      "timing": {
+        "load_ms": 6,
+        "prompt_ms": 954,
+        "generation_ms": 5327
+      }
+    },
+    "stale": false,
+    "current_version": 4,
+    "replayed": false
+  }
+}

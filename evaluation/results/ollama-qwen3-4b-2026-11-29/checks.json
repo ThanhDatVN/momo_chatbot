@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "model": "qwen3:4b",
+  "bytes": 2497293931,
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "native_sha256_verification_event": true,
+  "real_local_inference_calls": 5,
+  "paid_api_calls": 0,
+  "structured_vietnamese_smoke_passed": true,
+  "prior_free_text_smokes_truncated": 4,
+  "project_ai_configured": false,
+  "scope": "Model downloaded and runtime checked; application integration remains pending."
+}

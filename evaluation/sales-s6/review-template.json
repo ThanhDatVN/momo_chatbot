@@ -1,0 +1,17 @@
+{
+  "status": "EMPTY_TEMPLATE_NOT_HUMAN_REVIEW",
+  "case_id": null,
+  "family": null,
+  "input_sha256": null,
+  "expected_sha256": null,
+  "reviewer": null,
+  "role_or_expertise": null,
+  "reviewed_at": null,
+  "scope": null,
+  "expected_written_before_product_output": null,
+  "arithmetic_working": null,
+  "sources_checked": [],
+  "decision": null,
+  "notes": null,
+  "instruction": "For reserved cases, write independent expected before seeing output. Review only within actual expertise. No automated identity or approved status."
+}

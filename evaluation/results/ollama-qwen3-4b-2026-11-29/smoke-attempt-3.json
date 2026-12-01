@@ -1,0 +1,62 @@
+{
+  "checked_at": "2026-11-29T14:25:30.729790+00:00",
+  "passed": false,
+  "model": "qwen3:4b",
+  "ollama_version": "0.40.19",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "bytes": 2497293931,
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "4.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "thinking_control": {
+    "values": [
+      true
+    ],
+    "default": true
+  },
+  "smoke": {
+    "answer": "",
+    "done_reason": "length",
+    "elapsed_seconds": 31.437,
+    "think_parameter": true,
+    "qwen_prompt_control": null,
+    "thinking_characters": 4480,
+    "load_seconds": 0.007,
+    "prompt_tokens": 34,
+    "output_tokens": 1024,
+    "output_tokens_per_second": 34.13
+  },
+  "running_models": [
+    {
+      "name": "qwen3:4b",
+      "model": "qwen3:4b",
+      "size": 2813413292,
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-29T21:26:30.7276806+07:00",
+      "size_vram": 2411934514,
+      "context_length": 2048,
+      "runner": "llamacpp"
+    }
+  ],
+  "real_local_inference_calls": 3,
+  "paid_api_calls": 0,
+  "project_ai_configured": false,
+  "scope": "Runtime/model smoke only; not integrated UI or business quality acceptance."
+}

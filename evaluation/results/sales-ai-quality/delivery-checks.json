@@ -1,0 +1,26 @@
+{
+  "version": "sales-0.3.0-ai-a1.2",
+  "checked_at": "2026-11-30T05:30:03.673298+00:00",
+  "passed": true,
+  "synthetic_passed": true,
+  "python_test_counts": [
+    309,
+    7
+  ],
+  "dom_scenario_count": 171,
+  "real_model_passed": true,
+  "quote_preview_passed": true,
+  "final_local_inference_calls": 12,
+  "prior_protected_files": 830,
+  "prior_protected_unchanged": true,
+  "changed_prior_files": [],
+  "acceptance_protected_files": 833,
+  "acceptance_protected_unchanged": true,
+  "source_unchanged_during_acceptance": true,
+  "source_changes_after_acceptance": [],
+  "demo_passed": true,
+  "missing_current_doc_links": {},
+  "paid_api_charge_microusd": 0,
+  "human_review_count": 0,
+  "visual_browser_qa": false
+}

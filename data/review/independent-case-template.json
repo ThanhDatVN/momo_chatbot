@@ -1,0 +1,20 @@
+{
+  "format_version": "independent-review-0.1",
+  "review_status": "pending",
+  "reviewer": null,
+  "reviewed_at": null,
+  "origin": "human_authored_synthetic",
+  "review_scope": null,
+  "instructions": "Write a complete spec and 20-30 new cases independently before seeing engine/generator outputs. Never substitute zero for an unknown expected reward.",
+  "spec": null,
+  "assumptions": [],
+  "cases": [
+    {
+      "id": "replace-with-case-id",
+      "transaction": {},
+      "expected": {"decision": null, "reward_vnd": null},
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "task_count": 12,
+  "selection": "seeded input-only train sampling",
+  "methods": [
+    "product_engine",
+    "human_checklist",
+    "llm_free_reading"
+  ],
+  "fairness": "All three receive the identical comparison-inputs payload/hash including synthetic reference, candidate, semantics and transactions; no expected/kind/mutation/witness outcomes",
+  "limits": "This comparison isolates reasoning/search given a synthetic oracle spec. It does not establish end-to-end extraction advantage.",
+  "human_checklist": [
+    "Read source and both specs",
+    "Check threshold, time, funding, channel, audience, usage, amount/rate/cap/rounding",
+    "Use the supplied transactions and a basic calculator; no product report/engine or answer file",
+    "Supply verdict and a probe ID with manual calculation if a difference is found; log actual time/tools",
+    "Do not fill identity, elapsed time or answers until a real person performs the task"
+  ],
+  "workflow_comparison": "Source-only workflow tasks need fresh reviewed cases and real user sessions; keep reference gold out of extraction input"
+}

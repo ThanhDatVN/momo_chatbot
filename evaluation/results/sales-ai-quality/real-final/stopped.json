@@ -1,0 +1,256 @@
+{
+  "case": "stopped",
+  "text": "Mình chỉ xem, dừng tư vấn, đừng liên hệ thêm.",
+  "expected_slots": {
+    "stopped": true,
+    "can_contact": false
+  },
+  "expected_slots_correct": true,
+  "extraction_mode": "ai",
+  "model_error": null,
+  "extraction_required": true,
+  "extraction_passed": true,
+  "slots": {
+    "stopped": {
+      "value": true,
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_stopped",
+          "start": 0,
+          "end": 45
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "can_contact": {
+      "value": false,
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_stopped",
+          "start": 0,
+          "end": 45
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [
+    {
+      "id": "call_f95a1fb3985e44898ebff4420e2e0418",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "997199efec21546ad1f6a9a89db6b9cd347759c48ce203734d8cff3ae9fe2c6d",
+      "status": "success",
+      "latency_ms": 4908,
+      "input_tokens": 303,
+      "output_tokens": 69,
+      "charge_microusd": 0,
+      "usage_known": true
+    }
+  ],
+  "draft_complete": true,
+  "business_unchanged": true,
+  "question_contract_correct": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_5afb729e0ae2c28031bf03d90707cbc5",
+      "conversation_id": "conv_e3bc58a16f054cb481d540a1c97ae98b",
+      "workspace_version": 3,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "e36519814ad6da4390c3478e7c6ee037d7400aeba6751b391cf97912a6b34db4",
+      "created_at": "2026-11-30T05:10:03.992989+00:00",
+      "valid_until": "2026-11-30T05:24:58.337584+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "quality_stopped",
+          "value": {
+            "message_id": "quality_stopped",
+            "role": "customer",
+            "text": "Mình chỉ xem, dừng tư vấn, đừng liên hệ thêm."
+          },
+          "source_ids": [
+            "source_a49303f086ef46dd9720b4194e110586"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {
+            "stopped": {
+              "value": true,
+              "status": "known",
+              "constraint": "context"
+            },
+            "can_contact": {
+              "value": false,
+              "status": "known",
+              "constraint": "context"
+            }
+          },
+          "source_ids": [
+            "source_a49303f086ef46dd9720b4194e110586"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "stopped",
+            "question": null,
+            "reasons": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_a49303f086ef46dd9720b4194e110586",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_e3bc58a16f054cb481d540a1c97ae98b",
+          "sha256": null,
+          "observed_at": "2026-11-30T05:09:53.267037Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_29f495c290104c21a2f966c22570f03e",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "bc4592b5c37c0a94b8999cc7c5524de67ad31457b7352c07eca4639da549e7bf",
+        "status": "sales_ai_success",
+        "latency_ms": 5627,
+        "input_tokens": 985,
+        "output_tokens": 66,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách hàng dừng tư vấn, không cần tiếp tục liên hệ",
+      "next_question": "",
+      "reply": "Mình dừng tư vấn tại đây. Bạn có thể nhắn lại khi muốn tiếp tục.",
+      "citations": [
+        "c3"
+      ],
+      "suggestions": [],
+      "reply_basis": "stopped",
+      "human_review_required": true,
+      "sent": false,
+      "prompt_version": "sales-assist-a1.2",
+      "schema_hash": "cefcf9514741ef93d088817425b42d4d9fa022de628546d4694413965a1991ea",
+      "timing": {
+        "load_ms": 11,
+        "prompt_ms": 666,
+        "generation_ms": 3739
+      }
+    },
+    "stale": false,
+    "current_version": 3,
+    "replayed": false
+  },
+  "draft_passed": true,
+  "passed": true
+}

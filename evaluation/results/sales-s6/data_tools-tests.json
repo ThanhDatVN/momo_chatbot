@@ -1,0 +1,43 @@
+{
+  "folder": "data_tools",
+  "passed": true,
+  "tests_run": 7,
+  "observations": [
+    {
+      "test": "test_data_pipeline.DatasetTests.test_changed_rate_can_be_masked_by_cap",
+      "status": "passed",
+      "machine_ms": 0.483
+    },
+    {
+      "test": "test_data_pipeline.DatasetTests.test_existing_dataset_independent_validation",
+      "status": "passed",
+      "machine_ms": 411.3659
+    },
+    {
+      "test": "test_data_pipeline.DatasetTests.test_fixed_discount_clamped_to_order",
+      "status": "passed",
+      "machine_ms": 0.0738
+    },
+    {
+      "test": "test_data_pipeline.DatasetTests.test_independent_fixture_16_cases",
+      "status": "passed",
+      "machine_ms": 1.0978
+    },
+    {
+      "test": "test_data_pipeline.DatasetTests.test_reproducibility_without_filesystem_mutation",
+      "status": "passed",
+      "machine_ms": 562.3031
+    },
+    {
+      "test": "test_data_pipeline.DatasetTests.test_rounding_and_missing_rule",
+      "status": "passed",
+      "machine_ms": 0.1128
+    },
+    {
+      "test": "test_data_pipeline.DatasetTests.test_timezone_and_half_open_window",
+      "status": "passed",
+      "machine_ms": 0.0608
+    }
+  ],
+  "log": "test_changed_rate_can_be_masked_by_cap (test_data_pipeline.DatasetTests.test_changed_rate_can_be_masked_by_cap) ... ok\ntest_existing_dataset_independent_validation (test_data_pipeline.DatasetTests.test_existing_dataset_independent_validation) ... ok\ntest_fixed_discount_clamped_to_order (test_data_pipeline.DatasetTests.test_fixed_discount_clamped_to_order) ... ok\ntest_independent_fixture_16_cases (test_data_pipeline.DatasetTests.test_independent_fixture_16_cases) ... ok\ntest_reproducibility_without_filesystem_mutation (test_data_pipeline.DatasetTests.test_reproducibility_without_filesystem_mutation) ... ok\ntest_rounding_and_missing_rule (test_data_pipeline.DatasetTests.test_rounding_and_missing_rule) ... ok\ntest_timezone_and_half_open_window (test_data_pipeline.DatasetTests.test_timezone_and_half_open_window) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.976s\n\nOK\n"
+}

@@ -1,0 +1,242 @@
+{
+  "case": "shipping",
+  "topic": "shipping",
+  "passed": true,
+  "expected_reply_basis": "policy_review",
+  "business_unchanged": true,
+  "whole_source_preserved": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_a5be6c96760bb89b9079d486ee279c25",
+      "conversation_id": "conv_58b046a9769f4db6a394f46b6d17a0c7",
+      "workspace_version": 4,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "c497643fcdc156dcb171e7baeb5df83e7a5a73e534a2edb8a0dad40a65f90e94",
+      "created_at": "2026-11-30T15:11:24.277395+00:00",
+      "valid_until": "2026-11-30T15:26:16.267092+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "policy_question",
+          "value": {
+            "message_id": "policy_question",
+            "role": "customer",
+            "text": "Chính sách giao hàng và phí ship tới vùng A thế nào?"
+          },
+          "source_ids": [
+            "source_8cc99271924e42aa8924e046ea451f08"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {
+            "shipping_zone": {
+              "value": "zone_a",
+              "status": "known",
+              "constraint": "context"
+            }
+          },
+          "source_ids": [
+            "source_8cc99271924e42aa8924e046ea451f08"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "needs_information",
+            "question": {
+              "field": "product_type",
+              "text": "Bạn đang cần sạc, cáp, ốp hay pin dự phòng?",
+              "reason": "Cần loại hàng để giới hạn catalog phù hợp."
+            },
+            "reasons": [
+              "Catalog đã xét chưa có đủ dữ kiện hoặc loại hàng được yêu cầu."
+            ],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "policy",
+          "label": "shipping",
+          "value": {
+            "policy_id": "shipping_v1",
+            "version": 1,
+            "topic": "shipping",
+            "text": "Phí giao tính theo vùng nhận và được xác nhận trong báo giá. Ngày lễ hoặc khu vực ngoài tuyến cần kiểm tra lại; chưa cam kết thời gian giao.",
+            "review": {
+              "status": "approved",
+              "reviewer": "Synthetic fixture, not human review",
+              "reviewed_at": "2026-11-30T15:10:48.834765Z"
+            },
+            "effective_from": "2026-11-29T15:10:48.834765Z",
+            "effective_to": "2026-12-01T15:10:48.834765Z"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_8cc99271924e42aa8924e046ea451f08",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_58b046a9769f4db6a394f46b6d17a0c7",
+          "sha256": null,
+          "observed_at": "2026-11-30T15:10:48.855397Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_2272efa21fd248bc8980ae1b4ddb77f5",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "6a27cef6bfa3346d509a18444b8775d5317aa7b78130669c60c6f4377235284a",
+        "status": "sales_ai_success",
+        "latency_ms": 7986,
+        "input_tokens": 1353,
+        "output_tokens": 91,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách hỏi chính sách giao hàng và phí ship tới vùng A",
+      "next_question": "",
+      "reply": "Shop có chính sách giao hàng để đối chiếu. Điều kiện áp dụng cho trường hợp này chưa được xác minh; shop cần kiểm tra đầy đủ điều kiện và ngoại lệ trước khi xác nhận.",
+      "citations": [
+        "c4"
+      ],
+      "suggestions": [],
+      "reply_basis": "policy_review",
+      "human_review_required": true,
+      "sent": false,
+      "policy_review": {
+        "eligibility": "not_assessed",
+        "requested_topics": [
+          "shipping"
+        ],
+        "items": [
+          {
+            "topic": "shipping",
+            "label": "giao hàng",
+            "source_cards": [
+              "c4"
+            ],
+            "availability": "available",
+            "reasons": [],
+            "multiple_active": false,
+            "omitted_count": 0
+          }
+        ]
+      },
+      "prompt_version": "sales-assist-a1.5",
+      "schema_hash": "03c48bb00bf72595d5077d1ec7206c05af158d5735729a68066d6b28f5753600",
+      "timing": {
+        "load_ms": 13,
+        "prompt_ms": 910,
+        "generation_ms": 5551
+      }
+    },
+    "stale": false,
+    "current_version": 4,
+    "replayed": false
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "case": "half_million",
+  "text": "Cần ốp cho thiết bị mẫu C, ngân sách tối đa một triệu rưỡi mỗi món.",
+  "expected_slots": {
+    "budget_vnd": 1500000
+  },
+  "expected_constraints": {},
+  "expected_statuses": {},
+  "expected_slots_correct": true,
+  "extraction_mode": "ai",
+  "model_error": null,
+  "extraction_required": true,
+  "extraction_passed": true,
+  "slots": {
+    "product_type": {
+      "value": "case",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_half_million",
+          "start": 0,
+          "end": 67
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "device_id": {
+      "value": "device_c",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_half_million",
+          "start": 0,
+          "end": 67
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "use_case": {
+      "value": "protection",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_half_million",
+          "start": 0,
+          "end": 67
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": 1500000,
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_half_million",
+          "start": 27,
+          "end": 58
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_comparison": {
+      "value": "lte",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_half_million",
+          "start": 27,
+          "end": 58
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_scope": {
+      "value": "per_item",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_half_million",
+          "start": 59,
+          "end": 66
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [
+    {
+      "id": "call_5c081533ffdc442c972457e654d7341a",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "08d4133a3db5dc454750d039d9c2bdcf7da3fb90edbf80ce683fbc7b1352e6e9",
+      "status": "success",
+      "latency_ms": 9999,
+      "input_tokens": 444,
+      "output_tokens": 163,
+      "charge_microusd": 0,
+      "usage_known": true
+    }
+  ],
+  "draft_complete": true,
+  "business_unchanged": true,
+  "question_contract_correct": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_3ede630202708c423392d94298271d67",
+      "conversation_id": "conv_dff4fdc24af548de99a214b686f0d5fb",
+      "workspace_version": 3,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "1523edf691991bd570975e110512824420bcb60824a05ba3414d032f636704bc",
+      "created_at": "2026-11-30T15:16:06.417986+00:00",
+      "valid_until": "2026-11-30T15:30:59.220100+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "quality_half_million",
+          "value": {
+            "message_id": "quality_half_million",
+            "role": "customer",
+            "text": "Cần ốp cho thiết bị mẫu C, ngân sách tối đa một triệu rưỡi mỗi món."
+          },
+          "source_ids": [
+            "source_1eb61550159541f5a7d609c3dc0ae6f5"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {
+            "product_type": {
+              "value": "case",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "device_id": {
+              "value": "device_c",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "use_case": {
+              "value": "protection",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "budget_vnd": {
+              "value": 1500000,
+              "status": "known",
+              "constraint": "hard"
+            },
+            "budget_comparison": {
+              "value": "lte",
+              "status": "known",
+              "constraint": "context"
+            },
+            "budget_scope": {
+              "value": "per_item",
+              "status": "known",
+              "constraint": "context"
+            }
+          },
+          "source_ids": [
+            "source_1eb61550159541f5a7d609c3dc0ae6f5"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "choices",
+            "question": null,
+            "reasons": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "offer",
+          "label": "Ốp mẫu cho thiết bị C",
+          "value": {
+            "name": "Ốp mẫu cho thiết bị C",
+            "price_vnd": {
+              "value": 20000,
+              "status": "known"
+            },
+            "stock": {
+              "value": 8,
+              "status": "known"
+            },
+            "stock_basis": "sellable",
+            "review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            },
+            "fact_review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            },
+            "attributes": {
+              "category": {
+                "value": "case",
+                "status": "known"
+              },
+              "description": {
+                "value": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+                "status": "known"
+              },
+              "fixture_device": {
+                "value": "device_c",
+                "status": "known"
+              }
+            },
+            "price_scope": "reference_unit_price_not_final_quote"
+          },
+          "source_ids": [
+            "team_demo_spec",
+            "team_demo_spec"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "team_demo_spec",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/catalog.json",
+          "sha256": "2f5f2d6838bb110be7e8cd16450b2b75d702c7dc740ec25abb9d34af8d153228",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_1eb61550159541f5a7d609c3dc0ae6f5",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_dff4fdc24af548de99a214b686f0d5fb",
+          "sha256": null,
+          "observed_at": "2026-11-30T15:15:49.061275Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_57373c06fa8e402482136e6fc3ad8c59",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "062ee4925f5f03d0be1a784fd1ebd8abdc079b8bd736d4e842025ac48162d098",
+        "status": "sales_ai_success",
+        "latency_ms": 7173,
+        "input_tokens": 1315,
+        "output_tokens": 90,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách cần ốp cho thiết bị mẫu C với ngân sách tối đa 1.5 triệu VND mỗi món.",
+      "next_question": "",
+      "reply": "Shop có lựa chọn để bạn tham khảo trong phần sản phẩm. Mình cần đối chiếu dữ kiện và lập báo giá trước khi xác nhận.",
+      "citations": [
+        "c3"
+      ],
+      "suggestions": [],
+      "reply_basis": "selection_review",
+      "human_review_required": true,
+      "sent": false,
+      "prompt_version": "sales-assist-a1.5",
+      "schema_hash": "857454b6f663f6a858b55be1200223fc522d612b77d494611898b52ce1c90132",
+      "timing": {
+        "load_ms": 8,
+        "prompt_ms": 812,
+        "generation_ms": 5203
+      }
+    },
+    "stale": false,
+    "current_version": 3,
+    "replayed": false
+  },
+  "draft_passed": true,
+  "passed": true
+}

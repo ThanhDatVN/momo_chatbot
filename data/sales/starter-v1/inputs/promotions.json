@@ -1,0 +1,62 @@
+[
+  {
+    "human_review_status": "pending",
+    "id": "promo_percent",
+    "origin": "team_authored_synthetic",
+    "spec": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 30000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1000,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    }
+  },
+  {
+    "human_review_status": "pending",
+    "id": "promo_member",
+    "origin": "team_authored_synthetic",
+    "spec": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": null,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": 20000,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 200000,
+      "min_comparison": "gte",
+      "rate_bps": null,
+      "required_flags": [
+        {
+          "description": "Hội viên shop giả lập",
+          "key": "shop_member",
+          "scope": "synthetic_shop"
+        }
+      ],
+      "reward_application": "discount",
+      "reward_kind": "fixed",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    }
+  }
+]

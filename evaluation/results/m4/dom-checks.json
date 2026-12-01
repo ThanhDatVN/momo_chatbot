@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "kind": "jsdom_dom_with_real_local_http_not_visual_browser_qa",
+  "scenarios": {
+    "api_error_preserves_draft": true,
+    "fixed_witness": true,
+    "reload_preserves_unsaved_candidate_and_marks_result": true,
+    "reload_restores_project_reference_candidate_report": true,
+    "fixed_repair": true,
+    "candidate_change_marks_old_result": true,
+    "source_edit_invalidates_approval_and_keeps_export": true,
+    "percentage_witness_and_form_repair": true,
+    "unknown_blocks_unscoped_approval": true,
+    "missing_data_inconclusive": true,
+    "unknown_reload": true
+  },
+  "http_requests": 54,
+  "http_statuses": [
+    200,
+    503,
+    422
+  ],
+  "artifacts": [
+    {
+      "name": "fixed-before",
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\m4\\fixed-before.json",
+      "status": "mismatch_found",
+      "stale": false
+    },
+    {
+      "name": "fixed-corrected",
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\m4\\fixed-corrected.json",
+      "status": "no_mismatch_found_in_scope",
+      "stale": false
+    },
+    {
+      "name": "fixed-stale-source",
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\m4\\fixed-stale-source.json",
+      "status": "mismatch_found",
+      "stale": true
+    },
+    {
+      "name": "percentage-before",
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\m4\\percentage-before.json",
+      "status": "mismatch_found",
+      "stale": false
+    },
+    {
+      "name": "percentage-corrected",
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\m4\\percentage-corrected.json",
+      "status": "no_mismatch_found_in_scope",
+      "stale": false
+    },
+    {
+      "name": "missing-rounding",
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\m4\\missing-rounding.json",
+      "status": "inconclusive",
+      "stale": false
+    }
+  ],
+  "client_errors": [],
+  "actual_model_calls": 0
+}

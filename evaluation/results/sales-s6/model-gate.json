@@ -1,0 +1,10 @@
+{
+  "status": "NOT_RUN",
+  "reason": "ollama_model_not_configured",
+  "prompt_contract": "sales-need-0.2",
+  "prompt_source_sha256": "3952326f8cd0a78b1502baf1c6aa67d273749225a372b363ef2fef37b350b683",
+  "real_model_calls": 0,
+  "token_count": null,
+  "cost_microusd": 0,
+  "latency_ms": null
+}

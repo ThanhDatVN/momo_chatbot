@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-11-27T07:29:32.125487+07:00",
+  "dom_scenarios": {
+    "filtered_bulk_confirmation_does_not_confirm_hidden_fields": true,
+    "api_error_preserves_draft": true,
+    "candidate_diff_from_current_approved_reference": true,
+    "fixed_witness": true,
+    "pin_witness_persists_suite_and_marks_old_report": true,
+    "pinned_cases_survive_reload": true,
+    "reload_preserves_unsaved_candidate_and_marks_result": true,
+    "reload_restores_project_reference_candidate_report": true,
+    "pinned_cases_exported_and_reused_by_backend": true,
+    "fixed_repair": true,
+    "candidate_change_marks_old_result": true,
+    "source_edit_invalidates_approval_and_keeps_export": true,
+    "single_field_restore_is_user_initiated": true,
+    "percentage_witness_and_form_repair": true,
+    "unknown_blocks_unscoped_approval": true,
+    "unknown_review_filter": true,
+    "missing_data_inconclusive": true,
+    "unknown_reload": true
+  },
+  "bundle_replays": [
+    {
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\workspace-v2\\fixed-before.json",
+      "sha256": "637495a45941c95afcacf177fc880ca461009fd18a01a15d3ecee88e7ae4ad72",
+      "replay": {
+        "matched": true,
+        "checked_cases": 107,
+        "checked_witnesses": 6,
+        "errors": []
+      }
+    },
+    {
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\workspace-v2\\fixed-corrected.json",
+      "sha256": "d26bd37b2af43e9227a41014593a2e7cf5cae0fadb880515cba2999ceada7ad9",
+      "replay": {
+        "matched": true,
+        "checked_cases": 78,
+        "checked_witnesses": 0,
+        "errors": []
+      }
+    },
+    {
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\workspace-v2\\fixed-stale-source.json",
+      "sha256": "68f5449d103e15a998ac721e789b8c55d7506c8d252494e1ace80456cbc42cb7",
+      "replay": {
+        "matched": true,
+        "checked_cases": 107,
+        "checked_witnesses": 6,
+        "errors": []
+      }
+    },
+    {
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\workspace-v2\\percentage-before.json",
+      "sha256": "d1986343d7bc77ac253622e744b1507d6bb1478144622f1875bcedac851e7b23",
+      "replay": {
+        "matched": true,
+        "checked_cases": 152,
+        "checked_witnesses": 44,
+        "errors": []
+      }
+    },
+    {
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\workspace-v2\\percentage-corrected.json",
+      "sha256": "3d5f51ff2ca5f91af6fbb66558b1a3b5e812ab7f1eef990b8e5e1f7239e9cc52",
+      "replay": {
+        "matched": true,
+        "checked_cases": 103,
+        "checked_witnesses": 0,
+        "errors": []
+      }
+    },
+    {
+      "path": "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\workspace-v2\\missing-rounding.json",
+      "sha256": "30022c362208417e238f9f9cfabd7524e9751bc688409f1bfeaabda87a1bfb05",
+      "replay": {
+        "matched": true,
+        "checked_cases": 103,
+        "checked_witnesses": 0,
+        "errors": []
+      }
+    }
+  ],
+  "passed": true,
+  "note": "Synthetic DOM/HTTP regression of the retained promotion module, not browser rendering or real reviewer evidence"
+}

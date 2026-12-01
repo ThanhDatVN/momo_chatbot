@@ -1,0 +1,15 @@
+{
+  "documents": [
+    "README.md",
+    "HANDOFF.md",
+    "topic/sales-s7-submission.md",
+    "topic/submission-checklist.md",
+    "topic/sales-local-implementation.md",
+    "topic/sales-improvement-roadmap.md",
+    "topic/competition.md",
+    "output/sales-s7/README.md",
+    "output/sales-s7/RUNBOOK.md"
+  ],
+  "missing_local_targets": [],
+  "external_links": "official primary sources verified as documented; no public product URL/demo account available"
+}

@@ -1,0 +1,10 @@
+{
+  "url": "http://127.0.0.1:51900/sales-consult",
+  "ready": true,
+  "assets_match_source": {
+    "sales-consult.js": true,
+    "sales-care.js": true,
+    "sales-consult.css": true
+  },
+  "public_url": null
+}

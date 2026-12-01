@@ -1,0 +1,97 @@
+{
+  "report_version": "promotion-verification-0.1",
+  "status": "blocked",
+  "stop_reason": "blocked",
+  "engine_version": "promotion-engine-0.1.0",
+  "probe_version": "promotion-probes-0.1.0",
+  "schema_version": "promotion-app-0.1",
+  "options": {
+    "max_cases": 200,
+    "time_limit_ms": 2000,
+    "seed": 20261126
+  },
+  "scope": null,
+  "reference": {
+    "schema_version": "promotion-app-0.1",
+    "currency": "VND",
+    "reward_kind": "fixed",
+    "fixed_amount_vnd": 10000,
+    "rate_bps": null,
+    "cap_vnd": null,
+    "rounding": null,
+    "calculation_basis": "transaction_amount",
+    "reward_application": "discount",
+    "reward_never_exceeds_order": true,
+    "min_amount_vnd": 20000,
+    "min_comparison": "gte",
+    "channel": "app",
+    "funding_sources": [
+      "wallet"
+    ],
+    "required_flags": [],
+    "max_uses": 1,
+    "start_at": "2026-10-31T17:00:00Z",
+    "end_at_exclusive": "2026-11-30T17:00:00Z"
+  },
+  "candidate": {
+    "schema_version": "promotion-app-0.1",
+    "currency": "VND",
+    "reward_kind": "fixed",
+    "fixed_amount_vnd": 10000,
+    "rate_bps": null,
+    "cap_vnd": null,
+    "rounding": null,
+    "calculation_basis": "transaction_amount",
+    "reward_application": "discount",
+    "reward_never_exceeds_order": true,
+    "min_amount_vnd": 20000,
+    "min_comparison": "gte",
+    "channel": "app",
+    "funding_sources": [
+      "wallet"
+    ],
+    "required_flags": [],
+    "max_uses": 1,
+    "start_at": "2026-10-31T17:00:00Z",
+    "end_at_exclusive": "2026-11-30T17:00:00Z"
+  },
+  "reference_hash": "5cd11f5ef8b9bf83a1c34ff964d4c812b62bf210b03074c11c99ca0542da2d19",
+  "candidate_hash": "5cd11f5ef8b9bf83a1c34ff964d4c812b62bf210b03074c11c99ca0542da2d19",
+  "plan": null,
+  "plan_hash": null,
+  "cases": [],
+  "witness_ids": [],
+  "coverage": {
+    "planned_required": 0,
+    "planned_diagnostics": 0,
+    "attempted_required": 0,
+    "attempted_diagnostics": 0,
+    "comparable_required": 0,
+    "comparable_diagnostics": 0,
+    "excluded_required": 0,
+    "excluded_diagnostics": 0,
+    "unexecuted_required": 0,
+    "unexecuted_diagnostics": 0,
+    "eligibility_mismatches": 0,
+    "amount_mismatches": 0,
+    "diagnostic_eligibility_mismatches": 0,
+    "diagnostic_amount_mismatches": 0,
+    "over_vnd": 0,
+    "under_vnd": 0,
+    "required_over_vnd": 0,
+    "required_under_vnd": 0,
+    "diagnostic_over_vnd": 0,
+    "diagnostic_under_vnd": 0
+  },
+  "errors": [
+    "reference_not_approved_or_explicitly_scoped_as_synthetic"
+  ],
+  "elapsed_ms": 0,
+  "limitations": [
+    "Synthetic sandbox scope only; no human business approval is created by this run",
+    "No-mismatch means only no mismatch found in the declared finite probe plan, never universal equivalence or production safety",
+    "Over/under totals cover all comparable scenarios, with required/diagnostic subtotals reported separately",
+    "Scenario totals are not projected MoMo losses or savings",
+    "Time limit is cooperative: checked after bounded planning and before/after each engine pair; not a process-kill deadline"
+  ]
+}

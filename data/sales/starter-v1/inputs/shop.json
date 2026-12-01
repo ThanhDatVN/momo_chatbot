@@ -1,0 +1,59 @@
+{
+  "all_prices_include_tax": true,
+  "currency": "VND",
+  "devices": [
+    {
+      "connector": "usb_c",
+      "id": "device_c"
+    },
+    {
+      "connector": "lightning",
+      "id": "device_l"
+    }
+  ],
+  "human_review_status": "pending",
+  "id": "shop_demo",
+  "name": "Cửa hàng giả lập kiểm thử Sales",
+  "origin": "team_authored_synthetic",
+  "other_charges_vnd": 0,
+  "outbound_connected": false,
+  "payments_connected": false,
+  "policies": [
+    {
+      "id": "shipping_v1",
+      "text": "Phí theo vùng đã chọn; chưa xác định vùng thì phí chưa biết. Nhận tại shop bằng 0 theo fixture."
+    },
+    {
+      "effective_from": "2026-11-01T00:00:00+07:00",
+      "effective_to": "2026-11-28T00:00:00+07:00",
+      "id": "returns_v1",
+      "text": "Fixture: xem xét đổi trong 7 ngày; cần kiểm tra đơn, tình trạng và người phụ trách duyệt."
+    },
+    {
+      "effective_from": "2026-11-28T00:00:00+07:00",
+      "id": "returns_v2",
+      "text": "Fixture: điều kiện đổi khác bản trước; không tự áp bản này cho đơn cũ."
+    },
+    {
+      "id": "warranty_v1",
+      "text": "Chưa có điều kiện bảo hành cụ thể; tạo case để người bán xác minh."
+    },
+    {
+      "id": "stock_v1",
+      "text": "Đơn nháp không giữ tồn; chưa kết nối kho/carrier thật."
+    },
+    {
+      "id": "payment_v1",
+      "text": "Chưa tích hợp thanh toán. Lời khách hoặc ảnh không chứng minh đơn đã trả tiền."
+    },
+    {
+      "id": "tax_v1",
+      "text": "Giá fixture đã gồm thuế; không có phí khác ngoài ship đã khai báo."
+    },
+    {
+      "id": "contact_v1",
+      "text": "Chỉ tạo task nội bộ; chưa gửi tin hoặc gọi khách."
+    }
+  ],
+  "stock_reserved": false
+}

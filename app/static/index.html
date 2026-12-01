@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ưu đãi · Kiểm chứng cấu hình</title>
+    <link rel="stylesheet" href="/assets/workspace.css" />
+    <link rel="stylesheet" href="/assets/refresh.css" />
+    <script src="/assets/workspace.js" defer></script>
+  </head>
+  <body>
+    <aside class="rail">
+      <a class="brand" href="/" aria-label="Ưu đãi Lab · trang workspace"
+        ><span>mo</span><span>mo</span></a
+      >
+      <div class="rail-title">
+        ƯU ĐÃI LAB<br /><b>Kiểm tra trước<br />mỗi lần phát hành</b>
+      </div>
+      <nav aria-label="Các bước">
+        <a href="#source-section" data-nav-step="0"><i>1</i>Nguồn thể lệ</a
+        ><a href="#review-section" data-nav-step="1"><i>2</i>Duyệt điều kiện</a
+        ><a href="#candidate-section" data-nav-step="2"
+          ><i>3</i>Đối chiếu cấu hình</a
+        ><a href="#results-section" data-nav-step="3"
+          ><i>4</i>Kết quả kiểm tra</a
+        >
+      </nav>
+      <div class="rail-foot">
+        <span class="sandbox-dot"></span> PROTOTYPE<br />Lấy cảm hứng từ MoMo<br />Không
+        phải sản phẩm MoMo
+      </div>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <div class="eyebrow">
+            Ưu đãi Lab <span class="breadcrumb-separator">/</span> Không gian
+            làm việc
+          </div>
+          <h1>Kiểm chứng cấu hình ưu đãi</h1>
+        </div>
+        <div class="session">
+          <label for="projects">Dự án trên trình duyệt này</label
+          ><select id="projects">
+            <option value="">Dự án mới</option></select
+          ><button id="new-project" class="quiet">+ Dự án mới</button>
+        </div>
+      </header>
+      <section class="welcome" aria-label="Hướng dẫn bắt đầu">
+        <div class="welcome-copy">
+          <span class="welcome-kicker"
+            >THÊM MỘT LẦN KIỂM TRA, RÕ TỪNG ĐIỀU KIỆN</span
+          >
+          <h2>Để ưu đãi chạy đúng<br />như thể lệ.</h2>
+          <p>
+            Đối chiếu nguồn, kiểm tra cấu hình và tìm giao dịch tạo ra khác
+            biệt. Mọi kết luận đều có phạm vi.
+          </p>
+          <a href="#source-section" class="welcome-link"
+            >Bắt đầu từ thể lệ <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="coupon">
+            <div class="coupon-symbol">%</div>
+            <div><b>Ưu đãi của bạn</b><span>Kiểm tra từng điều kiện</span></div>
+            <span class="coupon-check">✓</span>
+          </div>
+          <div class="art-caption">
+            Có nguồn để đối chiếu.<br />Có phản ví dụ để kiểm tra.
+          </div>
+        </div>
+      </section>
+      <nav class="journey" aria-label="Tiến độ kiểm tra">
+        <a href="#source-section" data-journey="0"
+          ><span>01</span>
+          <div><b>Nhập thể lệ</b><small>Nguồn gốc rõ ràng</small></div></a
+        ><a href="#review-section" data-journey="1"
+          ><span>02</span>
+          <div><b>Duyệt điều kiện</b><small>Người dùng xác nhận</small></div></a
+        ><a href="#candidate-section" data-journey="2"
+          ><span>03</span>
+          <div>
+            <b>Đối chiếu cấu hình</b><small>Thêm ca kiểm tra riêng</small>
+          </div></a
+        ><a href="#results-section" data-journey="3"
+          ><span>04</span>
+          <div><b>Xem kết quả</b><small>Sửa và chạy lại</small></div></a
+        >
+      </nav>
+      <div class="next-step" role="status">
+        <span class="next-icon" aria-hidden="true">↗</span>
+        <div>
+          <b id="next-title">Bắt đầu với một thể lệ</b>
+          <p id="next-description">
+            Chọn mẫu bên dưới hoặc dán nội dung chương trình của bạn.
+          </p>
+        </div>
+        <button id="next-step" class="quiet">Đi đến bước này →</button>
+      </div>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <div class="project-bar">
+        <span id="project-label">Chưa tạo dự án</span
+        ><span id="save-state">Chọn mẫu hoặc nhập thể lệ để bắt đầu</span
+        ><span id="provider-state" class="badge"
+          >Đang kiểm tra cấu hình AI</span
+        >
+      </div>
+      <section id="source-section" class="card">
+        <div class="section-head">
+          <div>
+            <span class="step">01</span>
+            <h2>Nguồn thể lệ</h2>
+          </div>
+          <span class="subtle">Văn bản gốc được giữ cùng phiên bản</span>
+        </div>
+        <p class="section-intro">
+          Chọn một tình huống để khám phá, hoặc bắt đầu với thể lệ của bạn.
+        </p>
+        <div id="samples" class="samples" aria-label="Chọn mẫu tổng hợp"></div>
+        <label for="source-input">Thể lệ chương trình</label
+        ><textarea
+          id="source-input"
+          rows="7"
+          maxlength="20000"
+          placeholder="Dán thể lệ cần kiểm tra. Các thông tin chưa được nêu sẽ giữ trạng thái chưa rõ."
+        ></textarea>
+        <div class="row actions">
+          <span id="source-count" class="subtle">0 ký tự</span
+          ><button id="save-source" class="primary" data-action>
+            Tạo dự án</button
+          ><button id="extract" data-action>Trích bằng AI</button
+          ><button id="sample-draft" data-action>
+            Dùng điều kiện mẫu · mô phỏng</button
+          ><button id="manual-draft" class="quiet" data-action>
+            Soạn điều kiện thủ công
+          </button>
+        </div>
+        <p class="help">
+          Mẫu là dữ liệu tổng hợp có điều kiện biên để thử. Điều kiện mẫu được
+          biên soạn sẵn, không phải kết quả AI. Chọn “Trích bằng AI” để gọi
+          provider khi đã cấu hình.
+        </p>
+      </section>
+      <section id="review-section" class="card">
+        <div class="section-head">
+          <div>
+            <span class="step">02</span>
+            <h2>Kiểm tra và duyệt điều kiện</h2>
+          </div>
+          <span id="draft-origin" class="badge">Chưa có bản điều kiện</span>
+        </div>
+        <div id="review-empty" class="empty">
+          Trích bằng AI, dùng điều kiện mẫu hoặc tạo bản thủ công từ nguồn đã
+          lưu.
+        </div>
+        <div id="review-content" hidden>
+          <div id="unsupported" class="error" hidden></div>
+          <div class="review-layout">
+            <div class="source-pane">
+              <div class="eyebrow">ĐỐI CHIẾU NGUỒN</div>
+              <pre id="source-view"></pre>
+              <div id="source-locator" class="help"></div>
+            </div>
+            <div class="fields-pane">
+              <div class="review-toolbar">
+                <span id="field-count" class="subtle"></span
+                ><button id="confirm-known" class="quiet">
+                  Xác nhận các trường đang hiển thị đã rõ
+                </button>
+              </div>
+              <div class="review-filters">
+                <label class="sr-only" for="field-search">Tìm điều kiện</label
+                ><input
+                  id="field-search"
+                  type="search"
+                  placeholder="Tìm ngưỡng, nguồn tiền, thời gian…"
+                /><label class="sr-only" for="field-filter">Lọc điều kiện</label
+                ><select id="field-filter">
+                  <option value="all">Tất cả điều kiện</option>
+                  <option value="pending">Chưa xác nhận</option>
+                  <option value="unknown">Cần làm rõ</option>
+                  <option value="confirmed">Đã xác nhận</option>
+                </select>
+              </div>
+              <div
+                id="review-summary"
+                class="review-summary"
+                aria-live="polite"
+              ></div>
+              <div id="fields"></div>
+              <p id="fields-no-match" class="empty" hidden>
+                Không có điều kiện phù hợp. Thử từ khóa khác hoặc bỏ bộ lọc.
+              </p>
+            </div>
+          </div>
+          <div class="approval">
+            <div>
+              <label for="reviewer">Tên người kiểm tra / xác nhận</label
+              ><input
+                id="reviewer"
+                autocomplete="name"
+                placeholder="Nhập tên của bạn"
+              /><label for="limitations"
+                >Phạm vi và giới hạn đã ghi nhận (mỗi dòng một mục)</label
+              ><textarea
+                id="limitations"
+                rows="2"
+                placeholder="Ví dụ: dữ liệu mô phỏng; các ca phụ thuộc quy tắc làm tròn chưa thể kết luận."
+              ></textarea>
+            </div>
+            <div>
+              <div class="eyebrow">CÁC MỤC CẦN LÀM RÕ</div>
+              <ul id="unresolved"></ul>
+              <label class="check"
+                ><input type="checkbox" id="acknowledge" />Tôi đã đọc và ghi
+                nhận các mục này trong phạm vi kiểm tra</label
+              >
+              <p class="help">
+                Xác nhận từng trường sau khi đối chiếu. Thông tin thiếu cần giả
+                định rõ và giới hạn; ngoài phạm vi hoặc phụ thuộc chưa xác minh
+                vẫn bị chặn.
+              </p>
+            </div>
+          </div>
+          <div class="row actions">
+            <span id="approval-state" class="subtle"></span
+            ><button id="save-fields" data-action>Lưu điều kiện đã sửa</button
+            ><button id="approve" class="primary" data-action>
+              Duyệt reference
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="candidate-section" class="card">
+        <div class="section-head">
+          <div>
+            <span class="step">03</span>
+            <h2>Cấu hình cần kiểm tra</h2>
+          </div>
+          <span id="candidate-version" class="badge">Candidate riêng biệt</span>
+        </div>
+        <p class="help">
+          Candidate được lưu thành version riêng. Sửa candidate rồi chạy lại sẽ
+          giữ lịch sử reference và các report trước đó.
+        </p>
+        <div class="row">
+          <button id="copy-reference" class="quiet" data-action>
+            Tạo / sửa candidate theo reference</button
+          ><span id="candidate-state" class="subtle"></span>
+        </div>
+        <section class="comparison" aria-label="So sánh với reference">
+          <div class="comparison-head">
+            <div>
+              <h3>Khác gì so với bản đã duyệt?</h3>
+              <p class="help">
+                Khác dữ liệu cấu hình chưa đồng nghĩa khác hành vi. Chạy kiểm
+                chứng để tìm phản ví dụ.
+              </p>
+            </div>
+            <span id="diff-count" class="badge">Chưa có reference</span>
+          </div>
+          <div id="candidate-diff"></div>
+        </section>
+        <div id="candidate-form" class="candidate-grid"></div>
+        <details>
+          <summary>JSON cấu hình · nhập hoặc chỉnh trực tiếp</summary>
+          <label for="candidate-json" class="sr-only">JSON candidate</label
+          ><textarea
+            id="candidate-json"
+            class="code"
+            rows="12"
+            maxlength="20000"
+            placeholder="Dán cấu hình JSON, hoặc tạo từ reference đã duyệt."
+          ></textarea
+          ><button id="apply-candidate-json" class="quiet">
+            Áp dụng JSON vào biểu mẫu
+          </button>
+        </details>
+        <details id="suite-panel" class="suite-panel">
+          <summary>
+            Ca kiểm tra của bạn
+            <span id="suite-count" class="badge">0 / 32</span>
+          </summary>
+          <p class="help">
+            Ghim giao dịch từ kết quả hoặc thêm ca riêng. Các ca đã lưu là bắt
+            buộc trong lần chạy tiếp theo; dữ kiện bỏ trống vẫn là chưa biết.
+          </p>
+          <div id="required-cases" class="required-cases"></div>
+          <div class="case-form">
+            <div>
+              <label for="scenario-name">Tên ca kiểm tra</label
+              ><input
+                id="scenario-name"
+                maxlength="120"
+                placeholder="Ví dụ: Đơn đúng ngưỡng"
+              />
+            </div>
+            <div>
+              <label for="scenario-amount">Giá trị giao dịch (VND)</label
+              ><input
+                id="scenario-amount"
+                type="number"
+                min="0"
+                step="1"
+                placeholder="Để trống nếu chưa biết"
+              />
+            </div>
+            <div>
+              <label for="scenario-funding">Nguồn tiền</label
+              ><input
+                id="scenario-funding"
+                placeholder="wallet, bank… hoặc để trống"
+              />
+            </div>
+            <div>
+              <label for="scenario-channel">Kênh</label
+              ><select id="scenario-channel">
+                <option value="">Chưa biết</option>
+                <option value="app">App</option>
+                <option value="web">Web</option>
+                <option value="qr">QR</option>
+              </select>
+            </div>
+            <div>
+              <label for="scenario-uses">Số lượt đã dùng trước giao dịch</label
+              ><input
+                id="scenario-uses"
+                type="number"
+                min="0"
+                step="1"
+                placeholder="0 hoặc để trống nếu chưa biết"
+              />
+            </div>
+            <div>
+              <label for="scenario-at">Thời điểm, kèm múi giờ</label
+              ><input
+                id="scenario-at"
+                placeholder="2026-11-27T10:00:00+07:00"
+              />
+            </div>
+          </div>
+          <details>
+            <summary>Điều kiện đối tượng · dữ liệu JSON</summary>
+            <label for="scenario-flags"
+              >Tên predicate và true / false / null theo bản đã duyệt</label
+            ><textarea
+              id="scenario-flags"
+              class="code"
+              rows="2"
+              placeholder='Ví dụ: {"first_service_use": true}. Để trống nếu chưa có dữ liệu.'
+            ></textarea>
+          </details>
+          <div class="row actions">
+            <button id="add-required-case" data-action>
+              ＋ Lưu ca kiểm tra</button
+            ><span id="suite-state" class="subtle"></span>
+          </div>
+        </details>
+        <div class="row actions">
+          <button id="save-candidate" data-action>Lưu nháp candidate</button
+          ><label class="inline" for="max-cases"
+            >Tối đa ca<input
+              id="max-cases"
+              type="number"
+              value="200"
+              min="1"
+              max="200" /></label
+          ><button id="run" class="primary" data-action>Chạy kiểm chứng</button>
+        </div>
+      </section>
+      <section id="results-section" class="card">
+        <div class="section-head">
+          <div>
+            <span class="step">04</span>
+            <h2>Kết quả và phản ví dụ</h2>
+          </div>
+          <select id="run-history" aria-label="Lịch sử kiểm chứng">
+            <option value="">Chưa có lượt chạy</option>
+          </select>
+        </div>
+        <div id="stale" class="notice warn" hidden>
+          Kết quả thuộc phiên bản cũ. Nguồn, reference, candidate hoặc bộ ca
+          kiểm tra hiện tại đã thay đổi; cần duyệt và chạy lại.
+        </div>
+        <div id="result-empty" class="empty">
+          Report sẽ hiển thị tại đây sau khi chạy kiểm chứng.
+        </div>
+        <div id="result-content" hidden>
+          <div class="result-heading">
+            <div>
+              <span id="run-status" class="status"></span>
+              <p id="run-description" class="subtle"></p>
+            </div>
+            <button id="export" data-action>↓ Export JSON để replay</button>
+          </div>
+          <div class="metrics" id="metrics"></div>
+          <details>
+            <summary>Phạm vi, phiên bản và giới hạn tìm kiếm</summary>
+            <pre id="run-scope" class="code"></pre>
+          </details>
+          <div class="case-heading">
+            <h3>Giao dịch và condition trace</h3>
+            <select id="case-filter" aria-label="Lọc giao dịch">
+              <option value="witness">Phản ví dụ</option>
+              <option value="excluded">Không so được</option>
+              <option value="all">Tất cả ca</option>
+            </select>
+          </div>
+          <select id="case-select" aria-label="Chọn giao dịch"></select>
+          <div class="row case-tools">
+            <span class="help"
+              >Giữ lại giao dịch quan trọng để kiểm tra sau khi sửa.</span
+            ><button id="pin-case" data-action>♡ Ghim ca đang xem</button>
+          </div>
+          <div id="case-detail"></div>
+        </div>
+      </section>
+      <footer>
+        Kết quả chỉ áp dụng miền kịch bản đã công bố. Đây là công cụ sandbox;
+        người dùng xác nhận điều kiện, code quyết định và tính tiền.
+      </footer>
+    </main>
+  </body>
+</html>

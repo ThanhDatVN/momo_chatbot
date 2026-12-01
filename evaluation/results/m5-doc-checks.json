@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-27T01:35:42.239137+07:00",
+  "local_links_checked": 188,
+  "link_errors": [],
+  "source_hash_errors": [],
+  "artifact_hash_errors": [],
+  "packet_hash_errors": [],
+  "document_sha256": {
+    "HANDOFF.md": "d90102ae19fe6867f5173fcb2deec4b16e7c2bdd57131952ef0a85b7864d0391",
+    "README.md": "cfdcbafd8b7086137ec678aac75fcbac1b1247299d65f33d0d2cbf80219565b6",
+    "topic/execution-plan.md": "ddbbb941708f72cf6ba3867ca07edbd2fe476c737c60a729fea1b3e0428578e7",
+    "topic/implementation-contract.md": "c2d30602a287e3ce6dae99061f42468f54010953da0eb5cc9ff25802e773d987",
+    "topic/evaluation.md": "e5cbb695bec15b1f0f73ccbb86e09abe88dcb6e8e848357cc9c791edd25ee30b",
+    "data/README.md": "3e9663ef20b034d79758c4865dffd726b147106408c1e4be768b7150eac4a11d",
+    "data/review/README.md": "b31172d9cb20d388d99ff1f60aa04e945955edcdad17979a3a4eae2068f81ad4"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "passed": true,
+  "scenarios": {
+    "policy_conditions_and_exceptions_are_whole_and_eligibility_is_unassessed": true,
+    "policy_source_markup_is_text_not_html": true,
+    "policy_preview_does_not_mutate_business": true,
+    "reviewed_copy_does_not_promise_policy_eligibility": true
+  },
+  "model_result": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_shop_cb80ee4b5fad69cc87a4dba3c5a5103b",
+      "conversation_id": "conv_44489147787b47d2a7dd3b342134488b",
+      "workspace_version": 5,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "b49939c5df46d3d25bbb435d6b8ad91aa03be5bbec52d6bd24597ba0c559298f",
+      "created_at": "2026-11-30T15:12:18.373247+00:00",
+      "valid_until": "2026-11-30T15:27:09.896281+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "policy_441e90b0174fb6c64ef1c52a",
+          "value": {
+            "message_id": "policy_441e90b0174fb6c64ef1c52a",
+            "role": "customer",
+            "text": "Mình mua 8 ngày, đã tháo tem và mất hóa đơn. Có đổi trả miễn phí được không?"
+          },
+          "source_ids": [
+            "source_92efea166934496b97bdf6b473954a63"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {},
+          "source_ids": [
+            "source_92efea166934496b97bdf6b473954a63"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "needs_information",
+            "question": {
+              "field": "product_type",
+              "text": "Bạn đang cần sạc, cáp, ốp hay pin dự phòng?",
+              "reason": "Cần loại hàng để giới hạn catalog phù hợp."
+            },
+            "reasons": [
+              "Catalog đã xét chưa có đủ dữ kiện hoặc loại hàng được yêu cầu."
+            ],
+            "warnings": [
+              "Facts chưa được duyệt không là bảo đảm sản phẩm thật."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "policy",
+          "label": "returns",
+          "value": {
+            "policy_id": "returns_test",
+            "version": 1,
+            "topic": "returns",
+            "text": "Chỉ đổi trong 7 ngày khi chưa sử dụng và còn hóa đơn. Không đổi hàng đã tháo tem; hàng đặt riêng không áp dụng.\nGhi chú nguồn: <img src=x onerror='bad()'>",
+            "review": {
+              "status": "approved",
+              "reviewer": "Synthetic fixture, not human review",
+              "reviewed_at": "2026-11-30T15:12:08.633358Z"
+            },
+            "effective_from": null,
+            "effective_to": null
+          },
+          "source_ids": [
+            "edit_1d45d2d0510014242899c861c94ea4cd"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "edit_1d45d2d0510014242899c861c94ea4cd",
+          "origin": "shop",
+          "locator": "Invented policy UI fixture, not real shop acceptance",
+          "sha256": "236610b01e15d60bb2092604031ea7918d08b77e4d3f7afa375be73660c637ce",
+          "observed_at": "2026-11-30T15:12:08.581010Z"
+        },
+        {
+          "id": "source_92efea166934496b97bdf6b473954a63",
+          "origin": "shop",
+          "locator": "seller_desk:conv_44489147787b47d2a7dd3b342134488b",
+          "sha256": null,
+          "observed_at": "2026-11-30T15:12:08.718214Z"
+        }
+      ],
+      "origin": "shop",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_1a97b44a80c6418393da74dfa03e2c3a",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "e1493db0a395c87250d2ed3794fe71044f2306411a35be97373949a343d93589",
+        "status": "sales_ai_success",
+        "latency_ms": 8456,
+        "input_tokens": 1178,
+        "output_tokens": 114,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách hỏi đổi trả sản phẩm sau 8 ngày mua, đã tháo tem và mất hóa đơn. Hệ thống chưa có đủ dữ liệu để xác định loại hàng cần đổi trả.",
+      "next_question": "",
+      "reply": "Shop có chính sách đổi trả để đối chiếu. Điều kiện áp dụng cho trường hợp này chưa được xác minh; shop cần kiểm tra đầy đủ điều kiện và ngoại lệ trước khi xác nhận.",
+      "citations": [
+        "c4"
+      ],
+      "suggestions": [],
+      "reply_basis": "policy_review",
+      "human_review_required": true,
+      "sent": false,
+      "policy_review": {
+        "eligibility": "not_assessed",
+        "requested_topics": [
+          "returns"
+        ],
+        "items": [
+          {
+            "topic": "returns",
+            "label": "đổi trả",
+            "source_cards": [
+              "c4"
+            ],
+            "availability": "available",
+            "reasons": [],
+            "multiple_active": false,
+            "omitted_count": 0
+          }
+        ]
+      },
+      "prompt_version": "sales-assist-a1.5",
+      "schema_hash": "91b3f38cd1cbe37c22dd896cbb1d868f028c69f7d197cd9653fb2b7b4ee01d14",
+      "timing": {
+        "load_ms": 7,
+        "prompt_ms": 1269,
+        "generation_ms": 6172
+      }
+    },
+    "stale": false,
+    "current_version": 5,
+    "replayed": false
+  },
+  "real_model_calls": 1,
+  "human_review_count": 0,
+  "visual_browser_qa": false
+}

@@ -1,0 +1,916 @@
+{
+  "version": "sales-0.3.0-access-r4b.1",
+  "checked_at": "2026-11-29T15:38:36.498449+07:00",
+  "passed": true,
+  "commands": [
+    {
+      "name": "base",
+      "passed": true,
+      "command": [
+        "C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "scripts/check_sales.py",
+        "--output-dir",
+        "C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\evaluation\\results\\sales-access-r4b\\regression"
+      ],
+      "log": "base.log"
+    },
+    {
+      "name": "sales-workspace-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-workspace.js"
+      ],
+      "log": "sales-workspace-syntax.log"
+    },
+    {
+      "name": "sales-data-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-data.js"
+      ],
+      "log": "sales-data-syntax.log"
+    },
+    {
+      "name": "sales-consult-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-consult.js"
+      ],
+      "log": "sales-consult-syntax.log"
+    },
+    {
+      "name": "sales-quotes-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-quotes.js"
+      ],
+      "log": "sales-quotes-syntax.log"
+    },
+    {
+      "name": "sales-scenarios-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-scenarios.js"
+      ],
+      "log": "sales-scenarios-syntax.log"
+    },
+    {
+      "name": "sales-journey-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-journey.js"
+      ],
+      "log": "sales-journey-syntax.log"
+    },
+    {
+      "name": "sales-care-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-care.js"
+      ],
+      "log": "sales-care-syntax.log"
+    },
+    {
+      "name": "load_sales_ui-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "tests/load_sales_ui.cjs"
+      ],
+      "log": "load_sales_ui-syntax.log"
+    },
+    {
+      "name": "seller_ux_dom-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "tests/seller_ux_dom.cjs"
+      ],
+      "log": "seller_ux_dom-syntax.log"
+    },
+    {
+      "name": "runtime_limits_dom-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "tests/runtime_limits_dom.cjs"
+      ],
+      "log": "runtime_limits_dom-syntax.log"
+    },
+    {
+      "name": "sales-access-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "app/static/sales-access.js"
+      ],
+      "log": "sales-access-syntax.log"
+    },
+    {
+      "name": "workspace_access_dom-syntax",
+      "passed": true,
+      "command": [
+        "node",
+        "--check",
+        "tests/workspace_access_dom.cjs"
+      ],
+      "log": "workspace_access_dom-syntax.log"
+    },
+    {
+      "name": "workspace_access-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/workspace_access_dom.cjs"
+      ],
+      "log": "workspace_access-dom.log"
+    },
+    {
+      "name": "seller_ux-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/seller_ux_dom.cjs"
+      ],
+      "log": "seller_ux-dom.log"
+    },
+    {
+      "name": "shop_data-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/shop_data_dom.cjs"
+      ],
+      "log": "shop_data-dom.log"
+    },
+    {
+      "name": "language-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/language_dom.cjs"
+      ],
+      "log": "language-dom.log"
+    },
+    {
+      "name": "freshness-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/freshness_dom.cjs"
+      ],
+      "log": "freshness-dom.log"
+    },
+    {
+      "name": "consultation-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/consultation_dom.cjs"
+      ],
+      "log": "consultation-dom.log"
+    },
+    {
+      "name": "quotes-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/quotes_dom.cjs"
+      ],
+      "log": "quotes-dom.log"
+    },
+    {
+      "name": "care-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/care_dom.cjs"
+      ],
+      "log": "care-dom.log"
+    },
+    {
+      "name": "journey-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/journey_dom.cjs"
+      ],
+      "log": "journey-dom.log"
+    },
+    {
+      "name": "sales_import-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/sales_import_dom.cjs"
+      ],
+      "log": "sales_import-dom.log"
+    },
+    {
+      "name": "scenarios-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/scenarios_dom.cjs"
+      ],
+      "log": "scenarios-dom.log"
+    },
+    {
+      "name": "runtime-limits-dom",
+      "passed": true,
+      "command": [
+        "node",
+        "tests/runtime_limits_dom.cjs"
+      ],
+      "log": "runtime-limits-dom.log"
+    },
+    {
+      "name": "replay-1",
+      "passed": true,
+      "command": [
+        "C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "scripts/replay_bundle.py",
+        "evaluation/results/m6/fixed-before-restart.json"
+      ],
+      "log": "replay-1.log"
+    },
+    {
+      "name": "replay-2",
+      "passed": true,
+      "command": [
+        "C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "scripts/replay_bundle.py",
+        "evaluation/results/workspace-v2/fixed-before.json"
+      ],
+      "log": "replay-2.log"
+    }
+  ],
+  "python_test_counts": [
+    255,
+    7
+  ],
+  "dom_scenario_count": 149,
+  "dom": {
+    "freshness-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "pending_input_blocks_old_quote_and_old_choices": true,
+        "pending_state_and_unsent_drafts_survive_reload": true,
+        "noop_analysis_recovers_without_changing_money_or_quote": true,
+        "cross_tab_confirm_409_refreshes_state_and_preserves_edits": true,
+        "rules_recovery_enforces_new_hard_budget": true,
+        "customer_stop_is_applied_before_any_new_draft": true,
+        "assistant_draft_is_never_a_customer_change": true
+      },
+      "errors": [],
+      "real_model_calls": 0,
+      "visual_browser_qa": false,
+      "interruption": "test harness append without derive on disposable DB"
+    },
+    "language-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "budget_and_exact_customer_source_are_visible": true,
+        "adjacent_correction_opens_existing_form_with_focus": true,
+        "over_budget_quote_cannot_confirm_in_ui": true,
+        "reload_keeps_source_block_and_unsent_text": true,
+        "ambiguous_budget_asks_and_explicit_answer_resolves": true,
+        "negated_fast_charging_keeps_correct_function": true
+      },
+      "errors": [],
+      "real_model_calls": 0,
+      "visual_browser_qa": false
+    },
+    "runtime-limits-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "real_429_keeps_preview_fields_and_reports_retry_time": true,
+        "same_commit_resumes_after_window_without_duplicate_customer": true,
+        "creation_quota_retains_pending_key_and_current_shop_after_reload": true,
+        "pending_shop_creation_retries_successfully_after_window": true,
+        "real_413_retains_json_without_creating_records": true
+      },
+      "real_model_calls": 0,
+      "visual_browser_qa": false,
+      "clock": "test-only injectable clock; no real waiting"
+    },
+    "s2-consultation-dom.json": {
+      "passed": true,
+      "kind": "jsdom_actual_HTTP_synthetic_not_visual_or_human_QA",
+      "scenarios": {
+        "new_demo_preserves_legacy_session": true,
+        "one_question_after_initial_message": true,
+        "no_duplicate_budget_question": true,
+        "sourced_choices_and_unknown_final_total": true,
+        "open_message_evidence": true,
+        "seller_correction_keeps_history": true,
+        "unsent_draft_not_customer_fact": true,
+        "customer_and_case_isolation": true,
+        "open_fact_source": true,
+        "reload_keeps_profile_and_local_draft": true,
+        "conflict_preserves_unsent_text": true,
+        "provider_unavailable_fallback_labeled": true,
+        "untrusted_instruction_is_data_not_action": true,
+        "stop_has_no_further_offer": true
+      },
+      "client_errors": [],
+      "real_model_calls": 0
+    },
+    "s3-quotes-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "native_s2_choice_to_code_quote_breakdown": true,
+        "explicit_snapshot_review_required": true,
+        "price_event_before_after_requires_new_review": true,
+        "missing_shipping_never_zero_or_ready": true,
+        "unknown_voucher_predicate_not_false": true,
+        "explicit_no_voucher_revision": true,
+        "lost_response_retry_same_key_one_order": true,
+        "reload_restores_quote_order_and_preserves_legacy": true,
+        "confirm_has_one_order_with_snapshot": true,
+        "stock_change_blocks_confirmation": true,
+        "needs_correction_invalidates_quote_immediately": true,
+        "unsaved_context_survives_reload_and_cannot_confirm": true,
+        "version_conflict_preserves_inputs": true,
+        "f07_comparison_uses_payable_and_signed_change": true,
+        "no_javascript_errors": true
+      },
+      "visual_browser_qa": false,
+      "real_model_calls": 0
+    },
+    "s4-care-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "synthetic_history_missing_carrier_and_historical_policy": true,
+        "wrong_code_retained_without_leak": true,
+        "lost_response_and_repeated_create_replay_one_case": true,
+        "handoff_request_agreement_evidence_unknown_owner_next_action": true,
+        "assign_wait_customer_wait_shop_and_action_history": true,
+        "draft_reply_does_not_close_case": true,
+        "manual_event_keeps_source_time_not_provider_truth": true,
+        "manual_task_has_owner_due_and_blocks_premature_resolution": true,
+        "explicit_resolve_and_reopen_preserve_history_context": true,
+        "gap_pending_and_repeated_submission_not_double_count": true,
+        "gap_review_then_publish_workspace_note": true,
+        "reload_keeps_case_history_draft_and_legacy_session": true,
+        "stale_conflict_keeps_inputs_and_explicit_reload": true,
+        "no_javascript_errors": true
+      },
+      "visual_browser_qa": false,
+      "f10_extraction": false,
+      "real_model_calls": 0
+    },
+    "s5-journey-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "empty_state_has_one_action": true,
+        "import_timeout_reload_replays_same_workspace": true,
+        "today_opens_same_customer_and_conversation": true,
+        "source_escape_returns_keyboard_focus": true,
+        "prequote_selection_and_form_restore": true,
+        "quote_timeout_replays_without_duplicate": true,
+        "ready_quote_requires_explicit_review": true,
+        "stale_diff_survives_reload_and_requires_review": true,
+        "happy_path_one_draft_never_paid_or_reserved": true,
+        "quote_to_handoff_preserves_customer_conversation_and_draft_order": true,
+        "handoff_packet_copy_is_not_sent": true,
+        "manual_task_overdue_flows_back_to_today": true,
+        "missing_data_has_question_copy_and_queue_reason": true,
+        "quota_keeps_message_and_correction_after_reload": true,
+        "changed_input_reconciles_old_mutation_before_new_write": true,
+        "customer_correction_uses_native_profile_history": true,
+        "no_match_keeps_constraints_and_offers_handoff": true,
+        "queue_error_retains_snapshot_and_has_explicit_retry": true,
+        "single_primary_accessible_status_and_legacy_preservation": true
+      },
+      "visual_browser_qa": false,
+      "provider_errors": "injected transport only",
+      "real_model_calls": 0
+    },
+    "sales-import-dom.json": {
+      "passed": true,
+      "kind": "jsdom_actual_HTTP_synthetic_not_visual_QA",
+      "scenarios": {
+        "load_starter_does_not_write": true,
+        "field_errors_block_import": true,
+        "preview_has_no_commit_request": true,
+        "commit_reads_back_imported_catalog": true,
+        "user_session_preserved": true,
+        "repeat_replays_same_workspace": true,
+        "no_evaluation_labels_and_public_facts_separate": true,
+        "explicit_new_demo_gets_new_identity": true
+      },
+      "request_count": 11,
+      "real_model_calls": 0
+    },
+    "scenarios-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "filter_40_scenarios_in_5_groups": true,
+        "new_sample_has_native_questions_and_extra_customers": true,
+        "each_sample_has_new_workspace_and_preserves_sessions": true,
+        "voucher_preset_keeps_predicate_unknown": true,
+        "reload_restores_sample_metadata_and_quote": true,
+        "false_predicate_is_known_zero_discount": true,
+        "quantity_over_stock_uses_relevant_sku_and_blocks": true,
+        "tax_unknown_does_not_become_zero": true,
+        "multi_turn_correction_keeps_source": true,
+        "zero_price_and_decimal_rounding": true,
+        "care_is_input_only_with_historical_order_and_draft_role": true,
+        "sample_metadata_does_not_leak_to_other_customer": true,
+        "legacy_session_and_no_js_errors": true
+      },
+      "real_model_calls": 0,
+      "visual_browser_qa": false
+    },
+    "seller-ux-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "empty_state_starts_with_shop_and_demo_is_disclosed": true,
+        "no_voucher_hides_conditions_and_excludes_old_context": true,
+        "only_selected_voucher_predicates_are_asked_unknown_blocks_confirmation": true,
+        "additional_voucher_flag_survives_reload_and_is_sent_only_when_explicit": true,
+        "source_dialog_escape_restores_focus": true,
+        "data_navigation_keeps_customer_case_message_mode_and_correction": true,
+        "care_switch_updates_canonical_customer_case_without_leaking_drafts": true,
+        "returning_to_case_restores_its_own_unsent_forms": true,
+        "shared_navigation_has_current_page_and_skip_links": true,
+        "customer_without_case_does_not_open_another_customers_care": true
+      },
+      "visual_browser_qa": false,
+      "real_model_calls": 0
+    },
+    "shop-data-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "create_empty_shop_without_synthetic_data": true,
+        "customer_preview_does_not_write_or_invent_consent": true,
+        "product_draft_and_exact_preview_survive_reload": true,
+        "import_lost_response_retry_creates_no_duplicates": true,
+        "review_is_explicit_and_source_bound": true,
+        "consultation_uses_same_shop_customer_and_exact_catalog_device": true,
+        "reviewed_shop_quote_creates_draft_without_fixture_bypass": true,
+        "care_reads_same_customer_and_draft_order": true,
+        "workspace_switch_isolates_drafts_and_preserves_legacy_selection": true,
+        "edit_requires_review_again_and_keeps_confirmed_draft_snapshot": true
+      },
+      "real_model_calls": 0,
+      "visual_browser_qa": false
+    },
+    "workspace-access-dom.json": {
+      "passed": true,
+      "scenarios": {
+        "enable_lost_response_recovers_new_owner_and_disables_shared_key": true,
+        "manager_can_edit_but_cannot_approve": true,
+        "reviewer_approval_is_bound_to_provisioned_identity": true,
+        "seller_can_record_conversation_but_not_manage_data_or_review": true,
+        "owner_revocation_blocks_existing_member_key": true,
+        "owner_rotation_lost_response_recovers_using_replacement_key": true,
+        "definitive_rejection_can_be_corrected_without_discarding_unknown_commits": true
+      },
+      "real_model_calls": 0,
+      "visual_browser_qa": false,
+      "real_identity_verification": false
+    }
+  },
+  "recovery_drill": {
+    "passed": true,
+    "checkpoints": {
+      "live_backup_sales_graphs_and_auth_verified": true,
+      "original_continues_after_snapshot": true,
+      "quota_counters_preserved_before_new_requests": true,
+      "restored_budget_held_without_model_call": true,
+      "snapshot_document_exact_before_restart": true,
+      "restored_runtime_disables_model_configuration": true,
+      "token_and_workspace_survive_restore": true,
+      "fresh_unauthorized_client_rejected": true,
+      "confirmed_order_replay_is_identical": true,
+      "care_receipt_replays_after_restore": true,
+      "data_receipt_replays_after_restore": true,
+      "replays_do_not_change_business_document": true,
+      "care_context_reads_same_customer_and_order": true,
+      "source_and_backup_files_unchanged_by_restore": true
+    },
+    "cli": [
+      {
+        "command": "backup",
+        "result": {
+          "format": "sales-runtime-verification-1",
+          "integrity": "ok",
+          "projects": 1,
+          "sales_workspaces": 1,
+          "legacy_sales_workspaces": 0,
+          "other_projects": 0,
+          "authorization_joins": "ok",
+          "sales_graphs": "ok",
+          "http_quota_buckets": 7,
+          "charged_or_reserved_microusd": 0,
+          "managed_workspaces": 0,
+          "sha256": "222fe623349851083b9817c7fe4bf29063e8c12580ab20aef159c9a6c9d73609",
+          "bytes": 212992
+        }
+      },
+      {
+        "command": "restore",
+        "result": {
+          "format": "sales-runtime-verification-1",
+          "integrity": "ok",
+          "projects": 1,
+          "sales_workspaces": 1,
+          "legacy_sales_workspaces": 0,
+          "other_projects": 0,
+          "authorization_joins": "ok",
+          "sales_graphs": "ok",
+          "http_quota_buckets": 7,
+          "charged_or_reserved_microusd": 5000000,
+          "managed_workspaces": 0,
+          "sha256": "93d56775fc9b53f1d0033d5aa16f4090a95ce13e939715dd46509c324d5dc5ea",
+          "bytes": 212992,
+          "recovery_budget_hold": true,
+          "managed_access_locked": 0
+        }
+      },
+      {
+        "command": "verify",
+        "result": {
+          "format": "sales-runtime-verification-1",
+          "integrity": "ok",
+          "projects": 1,
+          "sales_workspaces": 1,
+          "legacy_sales_workspaces": 0,
+          "other_projects": 0,
+          "authorization_joins": "ok",
+          "sales_graphs": "ok",
+          "http_quota_buckets": 7,
+          "charged_or_reserved_microusd": 5000000,
+          "managed_workspaces": 0
+        }
+      }
+    ],
+    "real_model_calls": 0,
+    "real_shop_or_reviewer": false,
+    "host_recovery": false,
+    "note": "Local disposable HTTP processes and new DB paths only; point-in-time recovery excludes later edits."
+  },
+  "managed_recovery": {
+    "passed": true,
+    "checkpoints": {
+      "live_backup_sales_graphs_and_auth_verified": true,
+      "original_continues_after_snapshot": true,
+      "quota_counters_preserved_before_new_requests": true,
+      "restored_budget_held_without_model_call": true,
+      "snapshot_document_exact_before_restart": true,
+      "restore_locks_all_managed_keys": true,
+      "offline_owner_key_active_old_keys_stay_revoked": true,
+      "restored_runtime_disables_model_configuration": true,
+      "token_and_workspace_survive_restore": true,
+      "fresh_unauthorized_client_rejected": true,
+      "confirmed_order_replay_is_identical": true,
+      "new_owner_cannot_impersonate_old_care_actor": true,
+      "old_care_history_stays_identical": true,
+      "data_receipt_replays_after_restore": true,
+      "replays_do_not_change_business_document": true,
+      "care_context_reads_same_customer_and_order": true,
+      "source_and_backup_files_unchanged_by_restore": true
+    },
+    "cli": [
+      {
+        "command": "backup",
+        "result": {
+          "format": "sales-runtime-verification-1",
+          "integrity": "ok",
+          "projects": 1,
+          "sales_workspaces": 1,
+          "legacy_sales_workspaces": 0,
+          "other_projects": 0,
+          "authorization_joins": "ok",
+          "sales_graphs": "ok",
+          "http_quota_buckets": 7,
+          "charged_or_reserved_microusd": 0,
+          "managed_workspaces": 1,
+          "sha256": "0245cf47a5033443911f5e4c446b123ce996691d332f3ad6267df2065e336bd9",
+          "bytes": 212992
+        }
+      },
+      {
+        "command": "restore",
+        "result": {
+          "format": "sales-runtime-verification-1",
+          "integrity": "ok",
+          "projects": 1,
+          "sales_workspaces": 1,
+          "legacy_sales_workspaces": 0,
+          "other_projects": 0,
+          "authorization_joins": "ok",
+          "sales_graphs": "ok",
+          "http_quota_buckets": 7,
+          "charged_or_reserved_microusd": 5000000,
+          "managed_workspaces": 1,
+          "sha256": "8408addf740ccd238a1659f7d8dc4e302b303df7d552d2a15d4ff1f19f1d819d",
+          "bytes": 212992,
+          "recovery_budget_hold": true,
+          "managed_access_locked": 1
+        }
+      },
+      {
+        "command": "recover_owner",
+        "result": {
+          "recovered": true
+        }
+      },
+      {
+        "command": "verify",
+        "result": {
+          "format": "sales-runtime-verification-1",
+          "integrity": "ok",
+          "projects": 1,
+          "sales_workspaces": 1,
+          "legacy_sales_workspaces": 0,
+          "other_projects": 0,
+          "authorization_joins": "ok",
+          "sales_graphs": "ok",
+          "http_quota_buckets": 7,
+          "charged_or_reserved_microusd": 5000000,
+          "managed_workspaces": 1
+        }
+      }
+    ],
+    "real_model_calls": 0,
+    "real_shop_or_reviewer": false,
+    "host_recovery": false,
+    "note": "Local disposable HTTP processes and new DB paths only; point-in-time recovery excludes later edits."
+  },
+  "restart": {
+    "quote": {
+      "passed": true,
+      "actual_process_restart": true,
+      "new_port_same_database": true,
+      "replay_before_old_expected_version": true,
+      "same_order_snapshot": true,
+      "one_order_confirmation_receipt_audit": true,
+      "unauthorized_replay_http": 404,
+      "changed_payload_http": 409,
+      "order_kind": "quote_draft",
+      "stock_reserved": false,
+      "payment_status": "not_connected",
+      "real_model_calls": 0
+    },
+    "care": {
+      "passed": true,
+      "actual_process_restart": true,
+      "new_port_same_database": true,
+      "create_replay_before_stale_version": true,
+      "one_case": true,
+      "same_stored_case_and_packet_context_after_restart": true,
+      "comparison_excludes": "Only live policy evaluation timestamps; stored case/order/policy/evidence/history remain compared",
+      "reopened_status": "assigned",
+      "history_events": 7,
+      "unauthorized_replay_http": 404,
+      "changed_payload_http": 409,
+      "synthetic": true,
+      "real_model_calls": 0
+    }
+  },
+  "paired_evaluation_passed": true,
+  "protected_files": 548,
+  "protected_unchanged": true,
+  "real_model_calls": 0,
+  "visual_browser_qa": false,
+  "coverage_counts_unchanged": {
+    "technical_full": 30,
+    "partial": 2,
+    "F10_not_implemented": 4,
+    "reviewed": 0
+  },
+  "limits": [
+    "Workspace-provisioned identities/roles checked on local synthetic stores; no SSO, external identity proof or per-customer data isolation. Operational history retention remains pending.",
+    "Local synthetic API/DOM checks; no real model, human review, visual browser or cloud acceptance.",
+    "R4b named access, revocation and managed recovery local checks completed; real model/shop/reviewer/host and R3 visual QA remain pending; S6/S7 packages are old archives."
+  ],
+  "source_unchanged_during_acceptance": true,
+  "source_sha256": {
+    "app/access_api.py": "ebb4e4c4413e6304230bd7010223a354ae0811ee8cdd915bd24760c132a8ebba",
+    "app/access_control.py": "29839f9919ccb310e92323d907b75f32b52c918dd3e2299e5f0b29764d26b6c5",
+    "app/access_middleware.py": "ee491ed10574cfcbd631702d1979589665ca807166c30c5cf55a4e09bd994567",
+    "app/access_recovery.py": "8761e22ae4ca52fb109d03a7d196bc0bfc7071f6af496a9c8b553b2894aee533",
+    "app/api.py": "3adcd26a6b513d1dc30ff69e3ca96054a8d6f7ec1ab3aeed6561d614d578f860",
+    "app/cli.py": "0b86f4ca51af69f672d7f75b9aafc3c8fc6e64b6540555c5bd860bf2b9a8c35c",
+    "app/main.py": "c84e0b7b22e8e9579a36763b7ba114ee8c4109b10d2f98fdf39ee0f04258bf0a",
+    "app/operations.py": "08a5142861e2319e7480b46393a6d4de926dbf06432b3a6f05c87d4899875ee1",
+    "app/request_limits.py": "e83dd4c7beec4bd48fccb73fa2ea913df6a841184dbf67748bdb377ab6412733",
+    "app/runtime.py": "fd4cfb80ffb10552315aa298873405c757b89612c6e0aa65c3d202ed133fcee9",
+    "app/scenarios.py": "3751270ad449563f3adfdc84356d526d30a1d3a27cf85c47e8b297fc3914501c",
+    "app/schemas.py": "8f642f09808b70dd2f61b68196b4f951ed8be282d715b3eca90aa616701f03b4",
+    "app/workspace_samples.py": "8fc6705c444e78480cb6c1788f7ab2a646a310ebd9952bd83126c229b27f9096",
+    "app/__init__.py": "856dbd24de891326c5874fcb7f860e7e853da8944fd80f0318d5e2bb736068ea",
+    "app/adapters/dataset.py": "af94b1bdde88172f738c2e706b3cdeeacf1efe51d0b9224fce0613f56d309470",
+    "app/adapters/public_seed.py": "16dcd6b8950ec111be245b21791f42b7677b9394a9d434f7888b12371ad4df1e",
+    "app/adapters/__init__.py": "fc11de63246f5c6990ff08aaf854735887f6fa94c3b693b62a700ec8684de105",
+    "app/engine/evaluate.py": "09f5bb76eb0ee17e538f4766519e767eaf171cbff6be5603b119514913fdf4aa",
+    "app/engine/__init__.py": "88dc11978ad4f0ca032125daf8b4455263576f0fbc5fb84e5022fc2e28432ec6",
+    "app/extraction/models.py": "ee62c363eef28c2c362eff4261400b91142d76cd39ee33d78ad8074022743647",
+    "app/extraction/ports.py": "a61527c907316766b444fa5381901b980075bcfa1c29f883001d593f3db69c06",
+    "app/extraction/prompt.py": "98956ca0ebd37ba617cc902d5c8b3450e41dffe3ca44eb556e9db2fa04c47bbe",
+    "app/extraction/providers.py": "179344d4650943b4d799ca562172efb3106b285a15e0e5134bc6aa0508d498dd",
+    "app/extraction/service.py": "59054c884aed45b5d93f9e6a8a7987c34af464a932061cb783147b8ffe5e3cbf",
+    "app/extraction/validation.py": "8d4b821043e77800083dfcd398595d497562a1d2a90a815537a735adc377db7d",
+    "app/extraction/__init__.py": "9125254274052d20cfc936c515800aef22387eaa4bab12d4954447ac820e1bdd",
+    "app/extraction/__main__.py": "a185248b391cbf7ef15df1692b404599fa2074daec46d58e5f67d65aefe358b5",
+    "app/sales/api.py": "76c5a84ad6b09c39b75c97da07199d984dcb910cc447d1e2a279ae3888752c50",
+    "app/sales/assistant.py": "f361aa7416d27df44bdf539044f1e01ac6fe0934ad5a1c816c06339fb75ba27d",
+    "app/sales/care.py": "d0b827eb2e7e2edcd4c5d41096ec2971d7af9eb6d463609b1ad97e41374da3d0",
+    "app/sales/care_api.py": "42dc4ae22199c25bec3499cf99cb62661248a80fbb974eb8a77a66119956f590",
+    "app/sales/care_demo.py": "a05cc3a3f930139c783c116fe9a3e72d10897d51f2dad320218741780e2e1b6c",
+    "app/sales/care_models.py": "25bc11ac1de78327c087c1fe55e7a02f723769b661e1c0b513fc7804053884b1",
+    "app/sales/consultation.py": "61d470858e35c3a1be0f42cedb38c0a5bc2e378707388de653555365303aea25",
+    "app/sales/consult_api.py": "c577b60260af401c9d173df26f017ab4ea91eb6851fdfa3c5bbe7603e3d0db9b",
+    "app/sales/consult_models.py": "ecce30fcf0e5b67026d120ff81bfc62185eca3a11def9f167776510b825256a7",
+    "app/sales/conversation_state.py": "4f3445f83c4168638cf8283d3791d8ebbb9f05d401e3e69165f12541620484e0",
+    "app/sales/data_adapter.py": "5e85add8876ecf5223736d59c92926db555f9788f035799681963b8fe7c7d8f6",
+    "app/sales/desk.py": "8edbbf2f7511051051511b37f96d313d054c067fba9aac73c2921c848256ad2f",
+    "app/sales/importer.py": "d7f11ebbe037096201333d5b01a16543cbdd6eed6e662b73de490167a78d9b6e",
+    "app/sales/import_cli.py": "b1e566bdcf7fdb27a8375462ebd45073d27df5fdd8973823dc21eb48253696aa",
+    "app/sales/models.py": "d821e4f4bd9554f71ea56f520c4849de3ac287acf9288887efc88ad9bd5b8125",
+    "app/sales/need_language.py": "03b45394be5a8524d4ebdb89e5159753f9f704194e02e46e55470e94c4574331",
+    "app/sales/need_proposal.py": "32da4a982ad61da1c4c9812ea5dd00badde1bc56e7d290348825c125751a86e4",
+    "app/sales/need_rules.py": "6f2458e7a845d4d5bd218a4b58169fd8c5bcb83f0d6f87968893e6bf0a4dd3d1",
+    "app/sales/quotes.py": "f439d68e36e5779d973653e78ff4d5a1cb97151507346fe8f0dddd445b983cfc",
+    "app/sales/quote_api.py": "8c460b90448531cae7855f2ee3d5cc58815e7e57d5160504472357edef6a6404",
+    "app/sales/quote_demo.py": "bce80211d96609bf64559810e419bcbc3dfc9602a4b3c79a2906ea18e2717318",
+    "app/sales/quote_math.py": "ab97dfc97211b38e05a166c314f35f5c52ce329cffcb466bd40422b046603c40",
+    "app/sales/quote_models.py": "343cd7f78b596f9ca29a8e584f14a48ef7fc35035e7895e713b52bff5013eaa8",
+    "app/sales/recommendations.py": "cbc64473e02a6a25c84251e15c8e9698e8794dd6c2a163f8f50339f3396314f8",
+    "app/sales/scenario_data.py": "9d748bc716a453e478dcd925de7132b54521a2f1043e440e0037f12e4c867222",
+    "app/sales/service.py": "2b4d8a07f443079d1cbf78fcdec93a4267e444da7f5ef72552bad6a6a311a0ff",
+    "app/sales/shop_api.py": "c5127aa24b850e7b6b9da22eed49f4b089ace477c2905089d8c22836862475f4",
+    "app/sales/shop_data.py": "bc9713b81c6a69029bd8efa306b95d7c4fa99811903d0d0ac27af0e323fae969",
+    "app/sales/shop_models.py": "f3a3b70031b36816f006000fadbb75fda6ad20c4ca56e8fa4a5cdcf628a03bdd",
+    "app/sales/workflow.py": "fef30bf7e6f65f67521bdcef286e48774962c953406f972cf34cd26b78c8ec87",
+    "app/sales/__init__.py": "4cd4aae5bc290ba42adedf096d8971adf34efc329e97c55b2ceee79abddf2c27",
+    "app/services/bundles.py": "0b59387da9cbe2a9c6417c4a7c63b44524e4c38cf70a62307f027426261a4808",
+    "app/services/projects.py": "971e32082d28536f2f39d4cbc743afe70084e912aa5fc5d28b7ce3975e45cfbc",
+    "app/services/__init__.py": "87410c67e652de0f3ab62576a1943f410a97147ab00dcf867564f33cbc7636fb",
+    "app/static/index.html": "e6372257c0d9b1af2dd9f830f8c7bb6680790d6a4371d8cdc49e7237eacb96f1",
+    "app/static/refresh.css": "93f5823bba089b295256b89708ae9e2941568bd462e8d41be9c1fec908f7862d",
+    "app/static/sales-access.html": "1cc859e15ffb0d99094fb1bb1bb3d164141ef5edcb743d8cc751a40c62438bfe",
+    "app/static/sales-access.js": "010db1d9a34add43310b9c5989d887016116be1253905ea35206fc57c8783021",
+    "app/static/sales-care.css": "28668b80793b24143a3f3179429f7cda60eea1ca4a7a775fa705c052d940f86e",
+    "app/static/sales-care.html": "aacdda8ae644c2b281d89fe7491523faf550524dae62b1e9ea50c21b8204da4d",
+    "app/static/sales-care.js": "5b1dc6e0c52e5b15a3ad59f5164a713b1842be9d4147cc0414dbebd145225436",
+    "app/static/sales-consult.css": "7472434200daf2b9f54da844918fb21b4d8f2e1ca0e3d6c4789c595a482a954e",
+    "app/static/sales-consult.html": "262fb15499dc67d89c418c52d8901711934eff42ea54189ae3bdc7f4952aa937",
+    "app/static/sales-consult.js": "930a1ed107e16be40aeba5223f64edaec1eb2a67347342cf7f9b321b0ba714d5",
+    "app/static/sales-data.css": "6ea686da90b9e3c646416a8bf656c0adf05e8a7ac23aad8c3aba65f8932e6c8f",
+    "app/static/sales-data.html": "ed3be34df18e256ce052aa6fa6443473321316af7d9e1f2c695656713c3d2e87",
+    "app/static/sales-data.js": "3ac58780f907813cae8e8c88e342ddfd1871b7f9e823ab56f841e87ab8eec8eb",
+    "app/static/sales-experience.css": "be9997ae1372d36439b2834615960d5f4201bc7b4835062324768e556fdea238",
+    "app/static/sales-import.html": "45d48711db51c307cfb110f056d6da6a87263411c78b8867e7e258e8cc8f40cf",
+    "app/static/sales-import.js": "abaef003dd487528d494723fcd2bb9f23f90f87c3c8ad2152ab415b1f7d58c12",
+    "app/static/sales-journey.js": "c51be56e1b8df1ce80fba79518729c34a651e8bd989840b7384ba767350f7122",
+    "app/static/sales-quotes.js": "43d4bc8033e9a6a12657a7cf28faa58f6801e5bca38f67813e71ad64b0ba3e50",
+    "app/static/sales-scenarios.js": "ab55ab0c2f5a06ff5cf6fcf57527d54c7099f70d64e6d684ae6a5a58fe3ed75b",
+    "app/static/sales-shell.css": "abf02a5192356e932cdd38d2211e02d4ab7a733bbb3e65d7aa00524b02976591",
+    "app/static/sales-workspace.js": "1a0b36c78a36dc6ef9c9aca5e3eaa8009bc8d6b78602d7dbd0debba4d87392df",
+    "app/static/sales.css": "5ae920e3006c130fac240d7f963b7283ecd0b2fc9218f76a871ee8bd2ea2c05b",
+    "app/static/sales.html": "e235873be8786a4fc5468d60317ea6a46f4036dd128bc199272310be58bbb614",
+    "app/static/sales.js": "1d6748015470cc98958f5560be89ea4dc4401ab550343d21e8f040cd0afce259",
+    "app/static/workspace.css": "5bcb97f72ab0418e9d711406f36a2599fa71f9a175d04a4a782b541f1f7c1586",
+    "app/static/workspace.js": "f9f0c96a6796feb5c77902b740840b2687e3df71a93b43ec181c658e0f5a4bf0",
+    "app/storage/ports.py": "fe723a1375fb83f90383f432fe6ce65c7721206af4d46f817db0d26b02443f9b",
+    "app/storage/sqlite.py": "15febbd58dfe9fced5a54b04fa45d68b016ac55c7485317c7c25dca26442eb8b",
+    "app/storage/__init__.py": "550f2433bf605e6e853c5c4dbc93d9ffe064a6db12fb6ff1160772755e8a93f3",
+    "app/verification/models.py": "b20fbd9007238a3d81b879241532b00a8c7604637a5af371d7ab790c491ac73e",
+    "app/verification/probes.py": "12c0e79ade965da12edba4cdd20df5cab9b3a596108351c4adf008e4399f36a9",
+    "app/verification/probes_v01.py": "682b585e890cdabff65689f3d84591a48615f0240416b6d2237708b88429d053",
+    "app/verification/replay.py": "dddeee8eb1d2d3fc9dc8b24ef72f494385d760df487e6f53db8b559d21183d9a",
+    "app/verification/runner.py": "a400cea5c0e4a26b35193b97e44610d1d4e7a496e03751d2193748cf429b3d21",
+    "app/verification/__init__.py": "e29f1e82412443ab070bda0bb558d528e4e5459fb4af1683634e592f10f18ed4",
+    "app/verification/__main__.py": "5e8c86edfaaf39634cb2582ef00c800b78526761cc2af9baae3518b622c6f647",
+    "tests/care_dom.cjs": "2843fb58c59ab16fc3f0fa4929702f2c75f3bdea79a080c09106ffc69fb3aa58",
+    "tests/consultation_dom.cjs": "f68a5c1d60d9e9fcde94b05d0b2a4deae9f071006210a7ce5fe9f4a3307a89ff",
+    "tests/extraction_fakes.py": "a12e541a98232dc29d6b08eb5742d962045530530337be75715753ae876f947d",
+    "tests/freshness_dom.cjs": "3ab55a0af92542bec8c4278857641c78a54f6d780cc3a615034c4045e7b71ec0",
+    "tests/freshness_inject.py": "96bfac8843775fc86c1d9e0d05d604d27796eb518ee7d3d8f57e5810bc382e1a",
+    "tests/journey_dom.cjs": "fd09a1c62700dd95d07263563c1560f5672b8eea30a8ada01e7f4cc820908113",
+    "tests/language_dom.cjs": "dc6570c2f0da9fd200207ed2feb390fe7f08cb097f31e847409e2f79f3d14f86",
+    "tests/limits_server.py": "357d03800b8257fee32e9a61aa42a2a2b0ebb998a7e2b9f79deb836c2e4f55e4",
+    "tests/load_sales_ui.cjs": "db61db6cb893f4793b1a3c120fa92b3ca2dc8271b32ef247c4311d75056d1f09",
+    "tests/operations_server.py": "cc03fa9364c5e3eeb71e1e140142f112d75deda669ccd3ed87e3abb8f2baa588",
+    "tests/quotes_dom.cjs": "a7470d38f5c486fee24fdf38ba093600e8ff6868e8c7d6acfc01187a2655ea83",
+    "tests/quote_fixtures.py": "cfe4c119cecaa0c04b029fa4b7f6d67bb14704354f4d1f02effdfd7d518a8077",
+    "tests/runtime_limits_dom.cjs": "1944b5b3aa2c4889ed4ef8bc1fd56b2d0014b942b4df052f3af3c68e7b3d5d84",
+    "tests/sales_dom.cjs": "201a32f975c95cef5e8ee792725eb15040189139a3ea7af22b37f7ed4f10670d",
+    "tests/sales_import_dom.cjs": "489c4bcdfb0a1f0be846e5ab06659854539ac4ceffdde6d82a008ec157fbfbf2",
+    "tests/scenarios_dom.cjs": "ac360ac8bdc47ddba58f427eb801367c1c3141506b87a1fc21ee0ee06221dfb9",
+    "tests/seller_ux_dom.cjs": "b97edffab23b7d39bd5fe6da77c754fbb0ae99bf36e7f12ce6ace380fec7d6b3",
+    "tests/shop_data_dom.cjs": "4448f9ca3586f4a752fa7d1641206ec6f04346cd08bf442200e274aece1951af",
+    "tests/test_care.py": "61a4a772c67ce200dfbd45bebbb5889eb89b5222356c2c71b210e28bfdba3dad",
+    "tests/test_consultation.py": "9605cd878d5990ac2f4f67159d1302f48b1868bb49eef29515322371b532fa99",
+    "tests/test_engine.py": "4570e4e6078f6e0296c8e549b8f8d2788c0d52853b01ce491f4d34eac2c3f80d",
+    "tests/test_evaluation.py": "f268672281a0ce5dae83d3c30926fa21ab286b254f779ce1687543c2fa699798",
+    "tests/test_extraction.py": "131c84fe47fc5a9d1c41cf20c6678793b00d1299ad325dbdd49eeb5b9e2d6d8f",
+    "tests/test_operations.py": "22e1c8920e33f971ed421f0ba8a9d05d127f010f8b4b269130192b84f41c4e46",
+    "tests/test_probe_regression.py": "061f6333bd5c76218f83faf7b6cd9f41a3bc22994715f6058c88b64962f7a0be",
+    "tests/test_quotes.py": "8ecbc504736ba212b94b2c4c8429398a620d61649caa2a34993ccc2bdbea9858",
+    "tests/test_request_limits.py": "28f5141b3cdcfcf1ad46bed67bf20d7557afb366bb035238998619e1fa734694",
+    "tests/test_required_cases.py": "3c9ea72ae0beb85f99c9222e91437de05908458464dde1a6b2f2bc3cd12d4828",
+    "tests/test_review.py": "cc00dac20d7a714218b60f06dcbdc0293e725eb7041a4c8092bad578826da999",
+    "tests/test_sales.py": "49868cc44b58cd20ca92dda5c0da0782763adbdbf373fa36cdf7f5e5e54ff2b7",
+    "tests/test_sales_access.py": "8d05b5fb03851a67e8836d077e2508189a3a5cd85c34d0f07e2032c691bc753c",
+    "tests/test_sales_desk.py": "359e69da8b09c6fe1bd9d15f002a6039f51f9b6defd7b38490b8624e67976c7f",
+    "tests/test_sales_freshness.py": "4c78a50b4b464b90b2a262614b4bbdcbe959d85c3943546d02459f840ef8aa79",
+    "tests/test_sales_language.py": "08af26ea5f60d9f56f3d24635366dbda763adb5277ae98b38b6fef1ee552bb11",
+    "tests/test_sales_recovery.py": "c2ed452f6751eee858cbe216f21f541a362afe7c6e6f6a73c1edc86690400425",
+    "tests/test_sales_s6.py": "b681acb4bedb5188b4cccc8166494890d99bad2104427fd6a26702451aeb8316",
+    "tests/test_sales_scenarios.py": "5b945b5d5cffd79a53d8186478b7156680a3797481d7e4aabbb6defd7da71141",
+    "tests/test_sales_shop_data.py": "28ac076230ade4e0d497f4486cf1d9fd79e062c63d2b0b1b0dbe7e432b573db5",
+    "tests/test_sales_workflow.py": "e8b4f5a616399f721634d23dd19107c86c7dd30dc864fe8705709e57419eb84e",
+    "tests/test_schemas.py": "7b0f8c55f860ce9b26e8ba90b494d59b2aae6c5a1adc4a4edeacdccb81993f07",
+    "tests/test_verification.py": "892f327cb6a17a3d9a05e9900b7aa3dbd730aafbc9d2c8111f13041e3e759f33",
+    "tests/test_workspace.py": "eaf7081dba71bbd99b63001f02f0b16b702f13f53184162bee736fb445eff73f",
+    "tests/workspace_access_dom.cjs": "56157e0f24b9f2b312cc0253be8af3fae8746a980d22bed0462a5e2dce7781b5",
+    "tests/workspace_dom.cjs": "d4f219a5becde5760df1e65b50b18fd356f51b374f32e34797514cf5d5303246",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/fixtures/engine-cases.json": "e7679270bdb9568207b1a67b2db5a38412944a1fc7123f1b9db6d369f6b325ce",
+    "scripts/build_sales_submission.py": "16b1af849d838015f575d126e8cfdf9810a2febe13b4dcfd715dec194455fc6c",
+    "scripts/build_submission.py": "867e4d615729e931597530f63411f4643e2bc331813fea15cff817e77c91bc6f",
+    "scripts/check_http.py": "96fb998102cb526af8b03c727c38d605e8361e10cc7324db95a7bd11ffd364ce",
+    "scripts/check_m2.py": "106792b100fccd1e02d7b4979fd72e0bd44509492227c904b8181534269b3a57",
+    "scripts/check_m3.py": "2fe22782a94bdb6082e6d66d75778c319dfce0112d77fc6a2e0fb28c1f7d9dae",
+    "scripts/check_m4.py": "3ddd6afee7a0010512bf58585cd8c159580442f31bfbc72e9544d8044fc7d238",
+    "scripts/check_m5.py": "6dec2f370db38a1ae12e3d92dbe35f23925d9b36effae8a84b6f9e13fb1cf60e",
+    "scripts/check_m6.py": "537ed408bfb830342250adf4fd098d5683481952958cf4164431895064eeecc0",
+    "scripts/check_milestones.py": "48c6071cd8cd15c2f0d6b1973c2dbe823769216b50cc073d714b71476a8760d2",
+    "scripts/check_sales.py": "610b84343b94bdcebe42095c1bf54bd2652f9521d97c2b18a64cb0da2090b62e",
+    "scripts/check_sales_access.py": "5ec5a9a369db8009afa7c014252d778ddb6f77594fc7ef8ff261db74f2bc6ed1",
+    "scripts/check_sales_data.py": "2b723032189f8c6b88fd683cb3ae3d4d3f26f751932f8b0d550e6788c6072443",
+    "scripts/check_sales_freshness.py": "365b5046c49c04a0e3a258ee87d0d5015062fd53ab9f0c93ed3d613f27bc407f",
+    "scripts/check_sales_language.py": "6128cd614bd01ac65c02d5f2b9cb637a671be08760e4cb0d813e72057feb395c",
+    "scripts/check_sales_ops.py": "f4bc20a6ed300165269fdf7f9ac822099c8d8b6f5879c62112db9ade26fa6a54",
+    "scripts/check_sales_s2.py": "809c6f4baef30f1e56aa63b27db92c8ecd5cc4a8d5048e267164640276076ad6",
+    "scripts/check_sales_s3.py": "82b528f36180726641601116cbdbd5c5f3e444fc696c9a5e75f72578665e1f93",
+    "scripts/check_sales_s4.py": "cc38f322b1f871ebc94624464d37d299d8c81bbf648e82513b36d469fd64e7fc",
+    "scripts/check_sales_s5.py": "0094113918abd3dcf25eed3a26e4da8e7ab6e8d7571751711956b6ecfdf6a945",
+    "scripts/check_sales_s6.py": "093a2b84f577f7b479b7ca9d5125287f70021d7a4bd1c3fed75ea537207ea827",
+    "scripts/check_sales_scenarios.py": "6cd56567c7578bd5c224145e0235c8ae816b8e6f0cc4e279506a088453026a94",
+    "scripts/check_sales_submission.py": "dc1aa5f5b2a21ae65f80f6acec23e6e0527c597c01aef8ba9f1c48944d5f23bf",
+    "scripts/check_sales_ux.py": "120842c220cf043f3344ef612095f506805b71892f12954da17db8e72e567928",
+    "scripts/check_sales_workflow.py": "2b6aa9ec14c521b6b9e31ca816b5940234de026dbcd134bc0793fe264ab1f332",
+    "scripts/check_submission.py": "afc758f20abf528e326d31f3888a8fabf2bde473492928c7d48ea700523c1406",
+    "scripts/check_workspace_refresh.py": "a2d4a371ce81ce36ec497aad87ccd643e26079da2887dc93aad7e6fcdae88297",
+    "scripts/export_schema.py": "1ab582578839267c499422317214586a2c2565d66abd26ca4d3680014e04c615",
+    "scripts/local_server.py": "1bf384e0436d8169ab197e376e42726681417b97247bc64791e04c5aee023719",
+    "scripts/prepare_sales_s1_review.py": "74d9068c0f4c3092a01bbae68672a1e6631da5d76185063174b797da275dc733",
+    "scripts/prepare_sales_s6.py": "29e8455368d9f76e3dbe1a87c616babd77c120276947e75a94501e432db9d1ee",
+    "scripts/replay_bundle.py": "2c0098a93b95324163b8d323236775dfab9a32bd76e3e12b4c925842d141e4cd",
+    "scripts/run_sales_s6_model.py": "fc5d02c4165928e6456876dcd01d334038455b7d2646a30e1f0cfbdeca4cba65",
+    "scripts/sales_r4_recovery.py": "c7db96870b98072a2519578ca724d915b6cc96e5328b4641e6dbf9bf13ff376e",
+    "scripts/sales_s3_restart.py": "56d314c7b2505464a4f45ee2163e4f85c5d7367c6e5add5611a0ce9d3cff4531",
+    "scripts/sales_s4_restart.py": "ebfd29455e0435e6e95189319843694cb2489aa42874bf2d2d7d0b7fe343e549",
+    "scripts/sales_s6_ops.py": "3ddb3ccbcc4452cf5114f79200553be5504f18d8282d4c1eb0b340a3847817ba",
+    "scripts/sales_s6_release.py": "2ba95d3d346f63c4919c98c1be754ac69cb6bab26d327050a9f0ba859e26c173",
+    "scripts/seed_sales_s1_demo.py": "32045a51b3610dc371fdc38a41566ce5d18a160c664170a9422b585ea38611af",
+    "scripts/seed_sales_s2_demo.py": "835353440b21834a71f96ebe704abd50c38203a56b5d5ae8c3bc3cc14f3c6fbe",
+    "scripts/seed_sales_s3_demo.py": "fa8e76e8f067c27ff695765d598cad1b755931e2475328dff17052bf50851a20",
+    "scripts/seed_sales_s4_demo.py": "635dfd78be6ec4f3cc97b8b6c4e402738456a91d4c6c4f1b07d462dcf3e8a257",
+    "scripts/start_local.py": "2eac7dbe056cdf975717fe916def6050616f6910eb6251a29eb483c8135faa50",
+    "scripts/start_sales_access_demo.py": "ebe0f99c9a01a4c2143e1d6a3ed8c79adcc6f5e1c653baf891eff43f5d88efef",
+    "scripts/start_sales_data_demo.py": "87e7dc4d1054a4d49186395836d646cabd46def48b6b79d0508e9c7ed8dff16b",
+    "scripts/start_sales_freshness_demo.py": "c73791d1ad4913bf08ea62c7216c07368af2122e3ef70a23f7c81a4059db3016",
+    "scripts/start_sales_language_demo.py": "7416f62dc07937b00a08268bfed31671d36fe0cf3e7235ef0c6bd801eb2b7f0b",
+    "scripts/start_sales_ops_demo.py": "cf6dc852297fdc00194abbd81b008f73bf2860c5070456ed17131e52e80760e5",
+    "scripts/start_sales_s1_demo.py": "71718b115668adc67b57193922ef98743aa441a97ba21b47d5c98219f9ecf39a",
+    "scripts/start_sales_s2_demo.py": "44f2591447c012e3d8cdf68ddfe708172d4bdf9ac7f6b6d8b0cb4409ff9c7f2f",
+    "scripts/start_sales_s3_demo.py": "13779dd9d1044c89794791f401ffe7657a11c25107923a9f3d53edf405deec5c",
+    "scripts/start_sales_s4_demo.py": "d01ebc1fe2f173b14c82fd97ac0396adb53cb481ac83d60a213d770b7dd04a6c",
+    "scripts/start_sales_s5_demo.py": "40b22736219974002cd09275a1b5df106394ced18dd33d83e06916d047a09cc6",
+    "scripts/start_sales_s6_demo.py": "f40523dfcefd303ecc28bfb3f2c6476e2f7784e551b3ba580aece88c46e1cb81",
+    "scripts/start_sales_samples_demo.py": "6e1893b7b150cc4ed3a3683348fce28328c3635e0804f4ae2abb37fe1f9f63bd",
+    "scripts/start_sales_ux_demo.py": "8d76b5bc0a97988f555748be155be23338356e9ef522cb9f90c2e7d0c9c25785",
+    "scripts/update_sales_s2_coverage.py": "d608b99c17878f791020cf30eff5b1e58d557e4c2805396a537e908d9f1bc523",
+    "scripts/update_sales_s3_coverage.py": "9168cbeffdb99d1fde1325951ce3c38c2d281e174700fe7e06c5e55868741d64",
+    "scripts/update_sales_s4_coverage.py": "b30897a8c92465aa498a7a8900ffe9e49b3905f2d721d42628cac70239fa08a2",
+    "Dockerfile": "7e186e82525365b92a98b6f180ea771d9017791185f74b15b1c6a3580bc34ac5",
+    "deploy/.env.sales.example": "f52e43b1e175625264ba553c315ebe8de99ceca4f13561f6d5ab48e3ddb8433f",
+    "deploy/sales.compose.yaml": "6ee55316a498056a8ddabb98a4452076f397d095549ac230135e544ef0192604",
+    "deploy/Caddyfile": "69ad63dab40bf8178ced2329bb03039f41d8153e525035519b7836616595e169"
+  }
+}

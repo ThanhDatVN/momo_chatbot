@@ -1,0 +1,30 @@
+{
+  "status": "TECHNICAL_DONE_REVIEW_BROWSER_PENDING",
+  "checked_at": "2026-11-28T10:00:29.869415+07:00",
+  "passed": true,
+  "demo_url": "http://127.0.0.1:54541/sales-care",
+  "demo_ready_http": 200,
+  "demo_page_http": 200,
+  "seed_case_readback_http": 200,
+  "protected_files_unchanged": 58,
+  "tested_sources_unchanged": true,
+  "schema_matches_runtime": true,
+  "evidence_contains_access_token": false,
+  "documents_checked": 12,
+  "missing_local_links": [],
+  "coverage_counts": {
+    "designed": 36,
+    "product_passed": 0,
+    "technical_passed_review_pending": 30,
+    "partial": 2,
+    "not_implemented_0_2": 4,
+    "P0": 30,
+    "P1": 6
+  },
+  "f10_extraction": false,
+  "visual_verified": false,
+  "human_reviewed_cases": 0,
+  "required_p0": "SupportCase, source/purchase policy/order authorization, handoff, assign/wait/resolve/reopen, repeat/reload/restart",
+  "extras": "Manual internal tasks and case-scoped gap review only",
+  "next_milestone": "5/S5"
+}

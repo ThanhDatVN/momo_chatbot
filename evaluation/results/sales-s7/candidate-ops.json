@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "origin": "actual_local_HTTP_from_extracted_candidate_not_container_or_cloud",
+  "scenarios_available": 40,
+  "quote_payable_vnd": 320000,
+  "draft_only": true,
+  "quote_confirm_case_task_after_kill_restart": true,
+  "auth_after_restore": true,
+  "immutable_confirm_receipt_replay": true,
+  "cache_preserved": true,
+  "backup": {
+    "integrity": "ok",
+    "projects": 1,
+    "charged_or_reserved_microusd": 1234,
+    "sha256": "a3f6f3d25514923e511a95b8cc04ceb69d6d3010cceddfe9ff710128cadda4f3",
+    "bytes": 618496
+  },
+  "restore_integrity": "ok",
+  "restore_budget_hold": true,
+  "synthetic_ledger_reservation_is_billing": false,
+  "token_leaked_in_log": false,
+  "workspace_snapshot_sha256": "300e0d5d118545178e9e2c8a301b23f6082ded44788d333fce8a4d52e3650758",
+  "external_person_sessions": 0,
+  "public_url": null
+}

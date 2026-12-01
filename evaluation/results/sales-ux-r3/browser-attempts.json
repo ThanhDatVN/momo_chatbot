@@ -1,0 +1,27 @@
+{
+  "visual_browser_qa": false,
+  "screenshots_verified": 0,
+  "attempts": [
+    {
+      "surface": "browser inventory",
+      "result": "The browser access host is unavailable"
+    },
+    {
+      "surface": "Chrome launch",
+      "result": "Computer Use app approval timed out"
+    },
+    {
+      "surface": "existing Coc Coc window",
+      "result": "Computer Use app approval timed out"
+    }
+  ],
+  "viewport_checks": {
+    "1440": "not_verified",
+    "768": "not_verified",
+    "390": "not_verified",
+    "360": "not_verified",
+    "zoom_200_percent": "not_verified"
+  },
+  "native_keyboard_check": "not_verified",
+  "dom_focus_checks": "separate automated DOM only"
+}

@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sales Lab · Trợ lý bán hàng</title>
+    <link rel="stylesheet" href="/assets/sales.css" />
+    <link rel="stylesheet" href="/assets/sales-experience.css" />
+    <script src="/assets/sales.js" defer></script>
+  </head>
+  <body>
+<a class="workflow-entry" href="/sales-data">Phiên bản cũ · Mở dữ liệu cửa hàng và luồng bán hàng mới</a>
+    <a class="skip-link" href="#main-content">Đến nội dung chính</a>
+    <aside class="sidebar">
+      <a class="identity" href="/" aria-label="Sales Lab"
+        ><span class="logo"><b>mo</b><b>mo</b></span
+        ><span
+          ><strong>Sales Lab</strong><small>TRỢ LÝ BÁN HÀNG</small></span
+        ></a
+      >
+      <div class="nav-caption">KHÔNG GIAN LÀM VIỆC</div>
+      <nav aria-label="Chức năng">
+        <button data-view="home" class="nav-item active"><span>⌂</span>Hôm nay<span id="nav-task-count" class="nav-count" hidden>0</span></button>
+        <button data-view="consult" class="nav-item">
+          <span>✧</span>Tư vấn bán hàng</button
+        ><button data-view="care" class="nav-item">
+          <span>♡</span>Khách hàng & chăm sóc</button
+        ><button data-view="orders" class="nav-item">
+          <span>▤</span>Giỏ hàng & đơn nháp<span id="nav-cart-count" class="nav-count" hidden>0</span></button
+        ><button data-view="catalog" class="nav-item">
+          <span>▦</span>Sản phẩm & chính sách
+        </button>
+      </nav>
+      <div class="sidebar-bottom">
+        <a href="/sales-consult">↗ Tư vấn có hồ sơ nhu cầu</a>
+        <a href="/sales-care">↗ Chăm sóc và bàn giao</a>
+        <a href="/sales-import">↗ Nhập workspace demo mới</a>
+        <a href="/promotions">↗ Kiểm chứng cấu hình ưu đãi</a>
+        <p>PROTOTYPE · lấy cảm hứng từ MoMo<br />Không phải sản phẩm MoMo</p>
+      </div>
+    </aside>
+    <main id="main-content">
+      <header>
+        <div>
+          <div class="breadcrumb">
+            Sales Lab <span>/</span>
+            <span id="view-label">Tư vấn bán hàng</span>
+          </div>
+          <h1>Trợ lý bán hàng</h1>
+        </div>
+        <div class="workspace-switch">
+          <button id="catalog-shortcut" class="search-shortcut" type="button" hidden>Tìm sản phẩm <kbd>Ctrl K</kbd></button>
+          <label for="sales-workspaces">Không gian cửa hàng của bạn</label
+          ><select id="sales-workspaces">
+            <option value="">Chọn cửa hàng</option></select
+          ><button id="sales-new" class="text-button">＋ Cửa hàng mới</button>
+        </div>
+      </header>
+      <div id="sales-error" class="alert error" role="alert" hidden></div>
+      <div id="sales-notice" class="alert" role="status" aria-live="polite" hidden></div>
+      <section id="sales-onboarding" class="onboarding">
+        <div>
+          <div class="kicker">TỪ CUỘC TRÒ CHUYỆN ĐẾN ĐƠN HÀNG</div>
+          <h2>
+            Hiểu nhu cầu.<br />Chăm sóc đúng lúc.<br /><em
+              >Bán hàng có căn cứ.</em
+            >
+          </h2>
+          <p>
+            Đưa catalog của bạn vào một không gian làm việc. Chuẩn bị tư vấn,
+            theo dõi khách hàng và tạo đơn nháp từ dữ liệu đã có.
+          </p>
+          <div class="hero-steps" aria-label="Các bước bắt đầu"><span><b>01</b> Thêm sản phẩm</span><span><b>02</b> Hiểu khách hàng</span><span><b>03</b> Chuẩn bị đơn</span></div>
+        </div>
+        <div class="start-card">
+          <span class="start-icon">✧</span>
+          <h3>Bắt đầu ca bán hàng của bạn</h3>
+          <label for="sales-name">Tên cửa hàng / nhóm bán hàng</label
+          ><input
+            id="sales-name"
+            maxlength="120"
+            placeholder="Ví dụ: Cửa hàng của tôi"
+          /><button id="sales-create" class="primary" data-action>
+            Tạo không gian cửa hàng →</button
+          ><button id="sales-demo" data-action>Khám phá với dữ liệu mẫu</button>
+          <p class="hint">
+            Mẫu là sản phẩm và giá giả lập để thử luồng, không phải catalog
+            MoMo.
+          </p>
+        </div>
+      </section>
+      <div id="sales-content" hidden>
+        <div class="context-bar">
+          <div>
+            <strong id="shop-title"></strong><span id="shop-version"></span>
+          </div>
+          <div class="context-actions">
+            <span id="sales-provider" class="pill"></span
+            ><button id="sales-reload" class="text-button" data-action>
+              ↻ Tải lại</button
+            ><button id="sales-export" class="text-button" data-action>
+              ↓ Export riêng tư
+            </button>
+          </div>
+        </div>
+        <div id="sales-demo-banner" class="alert amber" hidden>
+          Dữ liệu mẫu: tên sản phẩm, giá và tồn kho đều giả lập. Gợi ý theo
+          catalog không phải kết quả model AI.
+        </div>
+        <div class="stats">
+          <div>
+            <span>Sản phẩm đang bán</span><strong id="stat-products">0</strong>
+          </div>
+          <div>
+            <span>Khách hàng đã lưu</span><strong id="stat-customers">0</strong>
+          </div>
+          <div>
+            <span>Chăm sóc còn chờ</span><strong id="stat-followups">0</strong>
+          </div>
+          <div>
+            <span>Đơn hàng nháp</span><strong id="stat-orders">0</strong>
+          </div>
+        </div>
+        <section id="view-home" class="view" hidden>
+          <div class="section-intro home-intro"><div><div class="kicker">MỘT CHÚT CHỦ ĐỘNG, MỘT NGÀY THUẬN LỢI</div><h2>Hôm nay, mình bắt đầu từ đâu?</h2><p id="home-summary">Những việc cần làm, từ dữ liệu cửa hàng của bạn.</p></div><button class="text-button" id="open-quick-guide">Xem cách dùng ↗</button></div>
+          <div id="home-actions" class="insight-grid" aria-label="Gợi ý việc tiếp theo"></div>
+          <div class="home-grid">
+            <section class="card"><div class="card-title"><span class="icon">◷</span><div><h3>Việc đang chờ bạn</h3><p>Các lịch chăm sóc đã được lưu trong cửa hàng.</p></div></div><div id="home-tasks" class="record-list"></div><button class="text-button" id="home-all-tasks">Xem lịch chăm sóc →</button></section>
+            <section class="card"><div class="card-title"><span class="icon">▦</span><div><h3>Dữ liệu đã sẵn sàng đến đâu?</h3><p>Danh sách cần bổ sung, không phải đánh giá chất lượng AI.</p></div></div><div id="data-checklist"></div><button class="text-button" id="home-open-catalog">Bổ sung dữ liệu →</button></section>
+          </div>
+          <details id="quick-guide" class="card quick-guide"><summary>Một ca bán hàng, bốn bước rõ ràng</summary><div class="journey-grid"><div><b>01 · Chuẩn bị</b><p>Thêm sản phẩm, giá, tồn và chính sách bạn đã xác nhận.</p><button class="text-button" data-go-view="catalog">Mở sản phẩm →</button></div><div><b>02 · Tư vấn</b><p>Nhập nhu cầu, xem nguồn và sửa phản hồi trước khi dùng.</p><button class="text-button" data-go-view="consult">Chuẩn bị tư vấn →</button></div><div><b>03 · Đơn nháp</b><p>Chọn hàng và số lượng. Tiền hàng được tính khi lưu đơn.</p><button class="text-button" data-go-view="orders">Mở giỏ hàng →</button></div><div><b>04 · Chăm sóc</b><p>Ghi lại khách cần gì và hẹn việc cần xử lý tiếp.</p><button class="text-button" data-go-view="care">Mở chăm sóc →</button></div></div></details>
+        </section>
+        <section id="view-consult" class="view">
+          <div class="section-intro">
+            <h2>Mỗi nhu cầu, một cuộc tư vấn tốt hơn.</h2>
+            <p>
+              Dùng dữ liệu catalog để chuẩn bị phản hồi. Bạn kiểm tra trước khi
+              dùng với khách.
+            </p>
+          </div>
+          <div class="scenario-strip"><span>Thử một tình huống</span><button class="scenario-chip" data-scenario="budget">Tìm trong ngân sách</button><button class="scenario-chip" data-scenario="compare">Khách đang phân vân</button><button class="scenario-chip" data-scenario="gift">Chọn một món quà</button><button class="scenario-chip" data-scenario="availability">Hỏi giá & tình trạng</button><button id="scenario-undo" class="text-button" hidden>Hoàn tác nội dung mẫu</button></div>
+          <div class="split">
+            <section class="card composer">
+              <div class="card-title">
+                <span class="icon">✧</span>
+                <div>
+                  <h3>Khách hàng đang cần gì?</h3>
+                  <p>Mô tả nhu cầu, bối cảnh và điều còn băn khoăn.</p>
+                </div>
+              </div>
+              <label for="consult-customer"
+                >Khách hàng
+                <span class="optional">· có thể để trống</span></label
+              ><select id="consult-customer" class="customer-select"></select
+              ><label for="consult-message">Nội dung cần tư vấn</label
+              ><textarea
+                id="consult-message"
+                rows="6"
+                placeholder="Ví dụ: Khách cần tai nghe gọn nhẹ để đi làm, muốn biết giá và tình trạng hàng."
+              ></textarea>
+              <div class="two-columns">
+                <div>
+                  <label for="consult-budget">Giá tối đa mỗi sản phẩm (VND)</label
+                  ><input
+                    id="consult-budget"
+                    type="number"
+                    min="0"
+                    step="1"
+                    placeholder="Chưa biết thì để trống"
+                  />
+                  <p class="hint">Lọc giá từng món; chưa tính tổng giỏ, phí giao hoặc ưu đãi.</p>
+                </div>
+                <div>
+                  <label for="consult-mode">Cách tạo gợi ý</label
+                  ><select id="consult-mode">
+                    <option value="rules">Theo catalog · không dùng AI</option>
+                    <option value="ai">Dùng model AI</option>
+                  </select>
+                </div>
+              </div>
+              <button id="consult-generate" class="primary" data-action>
+                ✧ Chuẩn bị tư vấn
+              </button>
+              <p class="hint">
+                AI dùng provider server đã cấu hình; nội dung bạn nhập có thể
+                được gửi tới provider. Số điện thoại/email trong hồ sơ không
+                được tự đưa vào prompt.
+              </p>
+            </section>
+            <section class="card response-card">
+              <div class="card-title">
+                <span class="icon">☰</span>
+                <div>
+                  <h3>Bản nháp tư vấn</h3>
+                  <p>Đối chiếu nguồn trước khi gửi cho khách.</p>
+                </div>
+              </div>
+              <div id="consult-result" class="draft-result"></div>
+            </section>
+          </div>
+        </section>
+        <section id="view-care" class="view" hidden>
+          <div class="section-intro">
+            <h2>Ghi nhớ khách hàng. Giữ đúng lời hẹn.</h2>
+            <p>Hồ sơ, phản hồi nháp và việc cần theo dõi ở cùng một nơi.</p>
+          </div>
+          <div class="split">
+            <section class="card">
+              <div class="card-title">
+                <span class="icon">♡</span>
+                <div>
+                  <h3>Hồ sơ khách hàng</h3>
+                  <p>Chỉ nhập dữ liệu bạn có quyền quản lý.</p>
+                </div>
+              </div>
+              <label for="customer-search">Tìm khách hàng</label
+              ><input
+                id="customer-search"
+                type="search"
+                placeholder="Tìm theo tên hoặc thông tin liên hệ"
+              />
+              <div id="customer-list" class="record-list"></div>
+              <details id="customer-editor">
+                <summary id="customer-form-title">＋ Thêm khách hàng</summary>
+                <form id="customer-form">
+                  <label for="customer-name">Tên khách hàng</label
+                  ><input id="customer-name" maxlength="120" required />
+                  <div class="two-columns">
+                    <div>
+                      <label for="customer-phone">Điện thoại</label
+                      ><input id="customer-phone" maxlength="40" />
+                    </div>
+                    <div>
+                      <label for="customer-email">Email</label
+                      ><input id="customer-email" maxlength="200" />
+                    </div>
+                  </div>
+                  <label for="customer-notes">Nhu cầu / ghi chú</label
+                  ><textarea
+                    id="customer-notes"
+                    rows="2"
+                    maxlength="4000"
+                  ></textarea
+                  ><label for="customer-consent">Đồng ý được liên hệ</label
+                  ><select id="customer-consent">
+                    <option value="">Chưa ghi nhận</option>
+                    <option value="true">Khách đã đồng ý</option>
+                    <option value="false">Khách chưa đồng ý / từ chối</option>
+                  </select>
+                  <div class="actions">
+                    <button class="primary" type="submit" data-action>
+                      Lưu khách hàng</button
+                    ><button
+                      id="customer-reset"
+                      type="button"
+                      class="text-button"
+                    >
+                      Soạn hồ sơ mới
+                    </button>
+                  </div>
+                </form>
+              </details>
+            </section>
+            <section class="card composer">
+              <div class="card-title">
+                <span class="icon">✉</span>
+                <div>
+                  <h3>Chuẩn bị phản hồi chăm sóc</h3>
+                  <p>Không tự hứa giao hàng, đổi trả hoặc hoàn tiền.</p>
+                </div>
+              </div>
+              <label for="care-customer">Khách hàng</label
+              ><select id="care-customer" class="customer-select"></select>
+              <div class="two-columns">
+                <div>
+                  <label for="care-topic">Chủ đề</label
+                  ><select id="care-topic">
+                    <option value="general">Hỗ trợ chung</option>
+                    <option value="shipping">Giao hàng</option>
+                    <option value="returns">Đổi trả</option>
+                    <option value="warranty">Bảo hành</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="care-mode">Cách tạo gợi ý</label
+                  ><select id="care-mode">
+                    <option value="rules">Mẫu theo chính sách</option>
+                    <option value="ai">Dùng model AI</option>
+                  </select>
+                </div>
+              </div>
+              <label for="care-message">Nội dung cần xử lý</label
+              ><textarea
+                id="care-message"
+                rows="3"
+                placeholder="Khách đang gặp vấn đề gì? Thông tin nào đã được xác nhận?"
+              ></textarea
+              ><button id="care-generate" class="primary" data-action>
+                Chuẩn bị phản hồi
+              </button>
+              <div id="care-result" class="draft-result"></div>
+            </section>
+          </div>
+          <section class="card followup-card">
+            <div class="card-title">
+              <span class="icon">◷</span>
+              <div>
+                <h3>Lịch chăm sóc nội bộ</h3>
+                <p>
+                  Nhắc việc trong workspace; chưa có tự động gửi tin hoặc thông
+                  báo ngoài ứng dụng.
+                </p>
+              </div>
+            </div>
+            <form id="followup-form" class="followup-form">
+              <div>
+                <label for="followup-customer">Khách hàng</label
+                ><select
+                  id="followup-customer"
+                  class="customer-select"
+                  required
+                ></select>
+              </div>
+              <div>
+                <label for="followup-title">Việc cần làm</label
+                ><input
+                  id="followup-title"
+                  maxlength="120"
+                  required
+                  placeholder="Ví dụ: Hỏi lại nhu cầu sau tư vấn"
+                />
+              </div>
+              <div>
+                <label for="followup-due">Thời gian (giờ trên máy bạn)</label
+                ><input id="followup-due" type="datetime-local" />
+              </div>
+              <button class="primary" type="submit" data-action>
+                ＋ Thêm việc
+              </button>
+            </form>
+            <div class="list-toolbar"><label for="followup-filter">Xem lịch chăm sóc</label><select id="followup-filter"><option value="all">Tất cả</option><option value="pending">Còn chờ</option><option value="overdue">Đã quá hẹn</option><option value="today">Hẹn hôm nay</option><option value="done">Đã hoàn thành</option><option value="customer">Khách đang chọn</option></select><span id="followup-count" class="hint" aria-live="polite"></span></div>
+            <div id="followup-list" class="record-list"></div>
+          </section>
+        </section>
+        <section id="view-orders" class="view" hidden>
+          <div class="section-intro">
+            <h2>Từ lựa chọn của khách đến đơn nháp.</h2>
+            <p>
+              Giá được kiểm tra lại từ catalog khi lập đơn. Chưa giữ tồn kho
+              hoặc xử lý thanh toán.
+            </p>
+          </div>
+          <div class="split">
+            <section class="card">
+              <div class="card-title">
+                <span class="icon">▱</span>
+                <div>
+                  <h3>Giỏ hàng đang chuẩn bị</h3>
+                  <p>Thêm sản phẩm từ tư vấn hoặc catalog.</p>
+                </div>
+              </div>
+              <div id="sales-cart"></div>
+              <label for="order-customer">Khách hàng của đơn</label
+              ><select id="order-customer" class="customer-select"></select
+              ><label for="order-note">Ghi chú đơn hàng</label
+              ><textarea id="order-note" rows="2" maxlength="4000"></textarea
+              ><button id="order-create" class="primary" data-action>
+                Tạo đơn hàng nháp →
+              </button>
+            </section>
+            <section class="card">
+              <div class="card-title">
+                <span class="icon">▤</span>
+                <div>
+                  <h3>Đơn hàng đã lưu</h3>
+                  <p>Bản nháp có giá và số lượng tại lúc tạo.</p>
+                </div>
+              </div>
+              <div id="order-list" class="record-list"></div>
+            </section>
+          </div>
+        </section>
+        <section id="view-catalog" class="view" hidden>
+          <div class="section-intro">
+            <h2>Tư vấn tốt bắt đầu từ dữ liệu rõ.</h2>
+            <p>
+              Giá và tồn kho chưa biết được giữ trống. Mọi gợi ý cũ được đánh
+              dấu khi catalog/chính sách đổi.
+            </p>
+          </div>
+          <div class="split">
+            <section class="card">
+              <div class="card-title">
+                <span class="icon">▦</span>
+                <div>
+                  <h3>Catalog sản phẩm</h3>
+                  <p>Tối đa 60 sản phẩm trong bản hiện tại.</p>
+                </div>
+              </div>
+              <label for="product-search">Tìm sản phẩm</label
+              ><input
+                id="product-search"
+                type="search"
+                placeholder="Tên, nhóm hoặc mô tả"
+              />
+              <div class="catalog-filters"><div><label for="product-filter">Tình trạng</label><select id="product-filter"><option value="all">Tất cả sản phẩm</option><option value="available">Còn hàng đã biết</option><option value="missing">Thiếu giá / tồn / nguồn</option><option value="soldout">Hết hàng</option><option value="inactive">Ngừng giới thiệu</option></select></div><div><label for="product-sort">Sắp xếp</label><select id="product-sort"><option value="recent">Thứ tự catalog</option><option value="price">Giá tăng dần</option><option value="name">Tên A–Z</option></select></div></div>
+              <div id="product-count" class="hint list-count" aria-live="polite"></div>
+              <div id="product-list" class="record-list"></div>
+            </section>
+            <section class="card">
+              <div class="card-title">
+                <span class="icon">＋</span>
+                <div>
+                  <h3 id="product-form-title">Thêm sản phẩm</h3>
+                  <p>
+                    Dữ liệu do cửa hàng cung cấp, không tự xác minh bên ngoài.
+                  </p>
+                </div>
+              </div>
+              <form id="product-form">
+                <label for="product-name">Tên sản phẩm</label
+                ><input id="product-name" maxlength="120" required /><label
+                  for="product-category"
+                  >Nhóm sản phẩm</label
+                ><input id="product-category" maxlength="200" />
+                <div class="two-columns">
+                  <div>
+                    <label for="product-price">Giá bán (VND)</label
+                    ><input
+                      id="product-price"
+                      type="number"
+                      min="0"
+                      step="1"
+                      placeholder="Trống = chưa có giá"
+                    />
+                  </div>
+                  <div>
+                    <label for="product-stock">Tồn có thể bán</label
+                    ><input
+                      id="product-stock"
+                      type="number"
+                      min="0"
+                      step="1"
+                      placeholder="Trống = chưa xác nhận"
+                    />
+                  </div>
+                </div>
+                <label for="product-description">Thông tin dùng để tư vấn</label
+                ><textarea
+                  id="product-description"
+                  maxlength="4000"
+                  rows="3"
+                ></textarea
+                ><label for="product-source">Nguồn / ghi chú xác nhận</label
+                ><input
+                  id="product-source"
+                  maxlength="200"
+                  placeholder="Ví dụ: Bảng giá cửa hàng ngày…"
+                /><label class="check"
+                  ><input id="product-active" type="checkbox" checked />Đang
+                  giới thiệu sản phẩm này</label
+                >
+                <div class="actions">
+                  <button class="primary" type="submit" data-action>
+                    Lưu sản phẩm</button
+                  ><button id="product-reset" class="text-button" type="button">
+                    Soạn sản phẩm mới
+                  </button>
+                </div>
+              </form>
+            </section>
+          </div>
+          <section class="card">
+            <div class="card-title">
+              <span class="icon">☷</span>
+              <div>
+                <h3>Chính sách cửa hàng</h3>
+                <p>Để trống khi chưa xác nhận; trợ lý sẽ nêu điều còn thiếu.</p>
+              </div>
+            </div>
+            <form id="policies-form" class="policy-grid">
+              <div>
+                <label for="policy-shipping">Giao hàng</label
+                ><textarea
+                  id="policy-shipping"
+                  maxlength="4000"
+                  rows="3"
+                ></textarea>
+              </div>
+              <div>
+                <label for="policy-returns">Đổi trả</label
+                ><textarea
+                  id="policy-returns"
+                  maxlength="4000"
+                  rows="3"
+                ></textarea>
+              </div>
+              <div>
+                <label for="policy-warranty">Bảo hành</label
+                ><textarea
+                  id="policy-warranty"
+                  maxlength="4000"
+                  rows="3"
+                ></textarea>
+              </div>
+              <button class="primary" type="submit" data-action>
+                Lưu chính sách
+              </button>
+            </form>
+          </section>
+        </section>
+      </div>
+      <div id="compare-tray" class="compare-tray" hidden><div><strong id="compare-count" aria-live="polite">0 sản phẩm</strong><span id="compare-hint">Chọn ít nhất 2 sản phẩm để so sánh</span></div><div class="actions"><button id="compare-clear" class="text-button" type="button">Bỏ chọn</button><button id="compare-open" class="primary" type="button">So sánh lựa chọn →</button></div></div>
+      <footer>
+        Sales Lab · Không tự gửi tin, giữ tồn hoặc thanh toán. Mọi nội dung tư
+        vấn cần người dùng kiểm tra.<br />Kiểm chứng cấu hình ưu đãi vẫn có tại
+        <a href="/promotions">module ưu đãi</a>.
+      </footer>
+    </main>
+    <dialog id="product-compare" aria-labelledby="compare-title"><div class="compare-heading"><div><div class="kicker">CÂN NHẮC TRƯỚC KHI CHỌN</div><h2 id="compare-title">So sánh lựa chọn</h2></div><button id="compare-close" class="text-button" type="button" aria-label="Đóng bảng so sánh">Đóng ×</button></div><p class="hint">Giá đơn vị từ catalog hiện tại, chưa gồm phí giao hoặc ưu đãi. Các thông số chưa có được giữ là chưa biết.</p><div id="compare-content" class="comparison-scroll"></div></dialog>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "initial_protected_files": 549,
+  "initial_protected_changed": [],
+  "acceptance_protected_files": 629,
+  "source_changes_after_acceptance": [],
+  "demo_passed": true,
+  "real_model_calls": 0,
+  "visual_browser_qa": false,
+  "missing_local_doc_links": {}
+}

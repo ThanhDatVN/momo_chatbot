@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "scenarios": {
+    "filter_40_scenarios_in_5_groups": true,
+    "new_sample_has_native_questions_and_extra_customers": true,
+    "each_sample_has_new_workspace_and_preserves_sessions": true,
+    "voucher_preset_keeps_predicate_unknown": true,
+    "reload_restores_sample_metadata_and_quote": true,
+    "false_predicate_is_known_zero_discount": true,
+    "quantity_over_stock_uses_relevant_sku_and_blocks": true,
+    "tax_unknown_does_not_become_zero": true,
+    "multi_turn_correction_keeps_source": true,
+    "zero_price_and_decimal_rounding": true,
+    "care_is_input_only_with_historical_order_and_draft_role": true,
+    "sample_metadata_does_not_leak_to_other_customer": true,
+    "legacy_session_and_no_js_errors": true
+  },
+  "real_model_calls": 0,
+  "visual_browser_qa": false
+}

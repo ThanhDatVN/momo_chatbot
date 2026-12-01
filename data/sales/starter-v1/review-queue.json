@@ -1,0 +1,317 @@
+[
+  {
+    "id": "review_6175d1b3d43d",
+    "kind": "reference_product",
+    "record_id": "ref_apple_20w",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_bcd257b5f58d",
+    "kind": "reference_product",
+    "record_id": "ref_apple_c60_1m",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_4ded53b1fac6",
+    "kind": "reference_product",
+    "record_id": "ref_apple_cl_1m",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_ea9f99a51060",
+    "kind": "reference_product",
+    "record_id": "ref_anker_a2637_eu",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_28ceda89b0d3",
+    "kind": "reference_product",
+    "record_id": "ref_anker_a2147",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_05b4641db3ba",
+    "kind": "device_fact",
+    "record_id": "ref_iphone13",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_242c3ba8b5c9",
+    "kind": "device_fact",
+    "record_id": "ref_iphone15",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_bc06d15cc285",
+    "kind": "conversation",
+    "record_id": "c_2e0565010c74",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_3745ed658250",
+    "kind": "conversation",
+    "record_id": "c_564aec722970",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_172922e88239",
+    "kind": "conversation",
+    "record_id": "c_34627e3242f2",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_5bbf4b516360",
+    "kind": "conversation",
+    "record_id": "c_e9acca67976b",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_211fa50f4a68",
+    "kind": "conversation",
+    "record_id": "c_4686d719c59e",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_c7eef03a46fb",
+    "kind": "conversation",
+    "record_id": "c_ca673f012204",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_8bd0e40b3e70",
+    "kind": "conversation",
+    "record_id": "c_2ce7a6dfea47",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_16530da2f120",
+    "kind": "conversation",
+    "record_id": "c_ec782a87305c",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_9880b930cbd8",
+    "kind": "conversation",
+    "record_id": "c_a8a60e123fdb",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_bf44f23780df",
+    "kind": "conversation",
+    "record_id": "c_7ceb2ff0bd90",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_820609c3a536",
+    "kind": "conversation",
+    "record_id": "c_25ee9f767594",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_c93b138029a8",
+    "kind": "conversation",
+    "record_id": "c_8d3d873846db",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_791eb45165fa",
+    "kind": "quote_case",
+    "record_id": "q_4037474d3f80",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_8696326cdd4c",
+    "kind": "quote_case",
+    "record_id": "q_1f64847ea585",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_65ddad1a9b6d",
+    "kind": "quote_case",
+    "record_id": "q_9a5f23af78bd",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_835a942da301",
+    "kind": "quote_case",
+    "record_id": "q_d8ce24eb9158",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_dec0cee91fc2",
+    "kind": "quote_case",
+    "record_id": "q_75c4bff585b6",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_a0a3371eb421",
+    "kind": "quote_case",
+    "record_id": "q_80b6f120c63b",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_4813332f4cc0",
+    "kind": "quote_case",
+    "record_id": "q_f3457ab3e581",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_62904eb3b7b9",
+    "kind": "quote_case",
+    "record_id": "q_d204ef1030c8",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_d226871da235",
+    "kind": "quote_case",
+    "record_id": "q_bfcaf7fdf1b4",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_91613400ea5f",
+    "kind": "quote_case",
+    "record_id": "q_aed5e86bae28",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_68cd5f0fedc0",
+    "kind": "quote_case",
+    "record_id": "q_08c8e347516e",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_42b5654538ba",
+    "kind": "quote_case",
+    "record_id": "q_23140a6b3154",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_e52537740860",
+    "kind": "quote_case",
+    "record_id": "q_926824bd36af",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_85111fa31b70",
+    "kind": "quote_case",
+    "record_id": "q_fc0b52a54e7f",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_4717aca212b4",
+    "kind": "quote_case",
+    "record_id": "q_717d91d5a564",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_55bd66e126ce",
+    "kind": "quote_case",
+    "record_id": "q_806f2680c436",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_41546673145f",
+    "kind": "quote_case",
+    "record_id": "q_00ca34209cc4",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_d20c40b6351e",
+    "kind": "quote_case",
+    "record_id": "q_0f613e0b79c6",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_828591af689b",
+    "kind": "shop_policy",
+    "record_id": "shipping_v1",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_c8d74b0c84b6",
+    "kind": "shop_policy",
+    "record_id": "returns_v1",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_2fa246160d46",
+    "kind": "shop_policy",
+    "record_id": "returns_v2",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_7b6876060709",
+    "kind": "shop_policy",
+    "record_id": "warranty_v1",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_1b1c2db51968",
+    "kind": "shop_policy",
+    "record_id": "stock_v1",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_9bc6e3781611",
+    "kind": "shop_policy",
+    "record_id": "payment_v1",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_d0d2fb2c7c88",
+    "kind": "shop_policy",
+    "record_id": "tax_v1",
+    "reviewer": null,
+    "status": "pending"
+  },
+  {
+    "id": "review_a10bcad8114b",
+    "kind": "shop_policy",
+    "record_id": "contact_v1",
+    "reviewer": null,
+    "status": "pending"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "parser": [
+    {
+      "text": "Mình thấy bộ 350k nhưng ngân sách tối đa 100k cả ship.",
+      "slots": {
+        "budget_vnd": 350000,
+        "budget_comparison": "lte",
+        "budget_scope": "including_shipping"
+      }
+    },
+    {
+      "text": "Mình không cần sạc nhanh, chỉ sạc cơ bản.",
+      "slots": {
+        "product_type": "charger",
+        "use_case": "fast_charging"
+      }
+    },
+    {
+      "text": "Mình không dùng iPhone 13, mình dùng iPhone 15.",
+      "slots": {
+        "device_id": "ref_iphone15"
+      }
+    },
+    {
+      "text": "Mình không muốn dừng tư vấn, cứ tư vấn tiếp nhé.",
+      "slots": {
+        "stopped": false
+      }
+    }
+  ],
+  "budget_end_to_end": {
+    "text": "Mình thấy bộ 350k nhưng ngân sách tối đa 100k cả ship. Cần sạc cho thiết bị mẫu C, đã có cáp C-C, giao vùng A.",
+    "budget": {
+      "value": 350000,
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "review_budget_message",
+          "start": 0,
+          "end": 110
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "state": "ready_for_quote",
+    "choices": [
+      {
+        "products": [
+          "charger_c20_b"
+        ],
+        "subtotal": 200000
+      },
+      {
+        "products": [
+          "charger_c20_a"
+        ],
+        "subtotal": 220000
+      },
+      {
+        "products": [
+          "charger_c30"
+        ],
+        "subtotal": 280000
+      }
+    ],
+    "quotes": [
+      {
+        "status": "ready_for_draft",
+        "payable": 220000,
+        "reasons": [],
+        "confirmed_order_payable": 220000
+      },
+      {
+        "status": "ready_for_draft",
+        "payable": 240000,
+        "reasons": [],
+        "confirmed_order_payable": 240000
+      },
+      {
+        "status": "ready_for_draft",
+        "payable": 300000,
+        "reasons": [],
+        "confirmed_order_payable": 300000
+      }
+    ]
+  },
+  "workflow_customer_edit": {
+    "exception": "ReviewError",
+    "code": "workflow_requires_versioned_service"
+  }
+}

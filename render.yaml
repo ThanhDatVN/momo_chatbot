@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: momo-contest
+    runtime: docker
+    plan: 4c-8g
+    region: singapore
+    numInstances: 1
+    dockerfilePath: ./Dockerfile.managed
+    dockerContext: .
+    healthCheckPath: /ready
+    autoDeployTrigger: "off"
+    disk:
+      name: momo-state
+      mountPath: /state
+      sizeGB: 10

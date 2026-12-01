@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scenarios": {
+    "policy_conditions_and_exceptions_are_whole_and_eligibility_is_unassessed": true,
+    "policy_source_markup_is_text_not_html": true,
+    "policy_preview_does_not_mutate_business": true,
+    "reviewed_copy_does_not_promise_policy_eligibility": true,
+    "policy_edit_blocks_old_copy_and_preserves_snapshot": true,
+    "unapproved_changed_policy_is_not_presented_as_usable_source": true,
+    "workspace_switch_clears_policy_details": true
+  },
+  "model_result": false,
+  "real_model_calls": 0,
+  "human_review_count": 0,
+  "visual_browser_qa": false
+}

@@ -1,0 +1,36 @@
+{
+  "version": "sales-0.3.0-ai-a1.4",
+  "diagnosis": {
+    "baseline_complete": 5,
+    "baseline_total": 8,
+    "observed_missing_fields": [
+      "product_type",
+      "use_case"
+    ],
+    "baseline_unsupported_fields": [],
+    "cause": "The optional array output omitted source-grounded product/use-case facts while returning the correct budget. This was incompleteness, not a 350k budget accepted as 100k."
+  },
+  "changes": [
+    "Local output is a SlotKey object; dynamic required properties cover source-grounded fields. Server independently validates full-source values and derives canonical evidence/constraints/correction.",
+    "No automatic filling of absent fields. A schema-bypassing incomplete backend still produces proposal_incomplete and named pending_fields with explicit fallback.",
+    "Unsupported proposals retain proposal_requires_review. JSON duplicate keys are rejected before deserialization can hide them.",
+    "New local cache purpose separates old wire responses. Only complete, supported local proposals are cached, allowing an explicit retry after an incomplete result.",
+    "UI displays Vietnamese reasons and field labels using textContent. No raw model values added to business diagnostics.",
+    "Business proposal_updates remain canonical arrays. No new Recommendation fields or historical normalization, database migration/reset, paid calls or S6/S7 rebuild."
+  ],
+  "repeated_measurement": {
+    "passed": true,
+    "complete_count": 8,
+    "total": 8,
+    "fresh_stores": true,
+    "hidden_retry": false,
+    "same_sampling_and_model": true,
+    "distinct_prompt_hashes": 1
+  },
+  "limits": [
+    "Eight repeats of one synthetic input are not a reliability guarantee or a population accuracy measurement.",
+    "Parser/grammar-grounded facts are not independent semantic understanding by the model. Unsupported novel values still require review.",
+    "Source-bound replies and quote checks stay as before; free product prose remains narrowed.",
+    "No rendered visual QA, human/shop acceptance, cloud deployment or controlled cold-load/latency SLA."
+  ]
+}

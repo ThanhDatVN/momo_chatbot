@@ -1,0 +1,22 @@
+{
+  "preserved_original_input_expected_status_review": true,
+  "cases": 36,
+  "counts": {
+    "designed": 36,
+    "product_passed": 0,
+    "technical_passed_review_pending": 30,
+    "partial": 2,
+    "not_implemented_0_2": 4,
+    "P0": 30,
+    "P1": 6
+  },
+  "supplementary_case_ids": [
+    "SF03",
+    "SF04",
+    "SF05",
+    "SF06",
+    "SF23",
+    "SF24",
+    "SF36"
+  ]
+}

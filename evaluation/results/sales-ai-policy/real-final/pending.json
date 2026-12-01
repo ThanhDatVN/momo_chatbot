@@ -1,0 +1,215 @@
+{
+  "case": "pending",
+  "topic": "returns",
+  "passed": true,
+  "expected_reply_basis": "policy_unavailable",
+  "business_unchanged": true,
+  "whole_source_preserved": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_b15539322bb188b6abadb9d1f17498b8",
+      "conversation_id": "conv_b6761b08427447968f3e4be41ca3b3c3",
+      "workspace_version": 4,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "9f7d193e86ad5ee5701d36edfebe581c13ddd656fa07eada4a0d8ea99b60c98c",
+      "created_at": "2026-11-30T15:11:33.346914+00:00",
+      "valid_until": "2026-11-30T15:26:24.383007+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "policy_question",
+          "value": {
+            "message_id": "policy_question",
+            "role": "customer",
+            "text": "Mình mua 8 ngày rồi, đã tháo tem và mất hóa đơn. Có đổi trả miễn phí được không?"
+          },
+          "source_ids": [
+            "source_48976770884a45869dada3f5d765c4ef"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {},
+          "source_ids": [
+            "source_48976770884a45869dada3f5d765c4ef"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "needs_information",
+            "question": {
+              "field": "product_type",
+              "text": "Bạn đang cần sạc, cáp, ốp hay pin dự phòng?",
+              "reason": "Cần loại hàng để giới hạn catalog phù hợp."
+            },
+            "reasons": [
+              "Catalog đã xét chưa có đủ dữ kiện hoặc loại hàng được yêu cầu."
+            ],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_48976770884a45869dada3f5d765c4ef",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_b6761b08427447968f3e4be41ca3b3c3",
+          "sha256": null,
+          "observed_at": "2026-11-30T15:10:48.982729Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_8e928209406b4de2bf35a567f74e4fab",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "43ab73f065ad83216aec2daf74126004036919e746de38fd3cd70532406b3a72",
+        "status": "sales_ai_success",
+        "latency_ms": 8936,
+        "input_tokens": 1163,
+        "output_tokens": 116,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách hàng hỏi về quyền đổi trả sau 8 ngày mua hàng, đã tháo tem và mất hóa đơn. Hệ thống chưa có chính sách đổi trả đã duyệt cho trường hợp này.",
+      "next_question": "",
+      "reply": "Shop chưa có đủ chính sách đổi trả đã duyệt, còn hiệu lực và được đưa đầy đủ vào lần đối chiếu này. Mình cần kiểm tra nguồn và các điều kiện trước khi xác nhận áp dụng.",
+      "citations": [
+        "c3"
+      ],
+      "suggestions": [],
+      "reply_basis": "policy_unavailable",
+      "human_review_required": true,
+      "sent": false,
+      "policy_review": {
+        "eligibility": "not_assessed",
+        "requested_topics": [
+          "returns"
+        ],
+        "items": [
+          {
+            "topic": "returns",
+            "label": "đổi trả",
+            "source_cards": [],
+            "availability": "unavailable",
+            "reasons": [
+              "not_approved"
+            ],
+            "multiple_active": false,
+            "omitted_count": 0
+          }
+        ]
+      },
+      "prompt_version": "sales-assist-a1.5",
+      "schema_hash": "6f0ca087446744a89f9edcf957c9570b7bf6e290ff4da5106691f6cb32875c53",
+      "timing": {
+        "load_ms": 9,
+        "prompt_ms": 1060,
+        "generation_ms": 6697
+      }
+    },
+    "stale": false,
+    "current_version": 4,
+    "replayed": false
+  }
+}

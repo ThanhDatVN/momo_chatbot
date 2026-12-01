@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "dataset_version": "promotion-data-0.1",
+  "oracle": "Independent Decimal implementation, not an LLM",
+  "checked_transaction_labels": 2670,
+  "checked_candidates": 1050,
+  "checked_witnesses": 3560,
+  "split_checks": "No identical programs/canonical supported specs/document text across splits",
+  "limits": "Finite synthetic specifications; not human business approval or model accuracy",
+  "errors": []
+}

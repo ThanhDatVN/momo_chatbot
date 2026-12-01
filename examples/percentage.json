@@ -1,0 +1,61 @@
+{
+  "origin": "synthetic",
+  "review_status": "technical_fixture_not_human_approved",
+  "source_text": "Synthetic sandbox only. VND discount on transaction amount, clamped to order. App channel, wallet funding, no audience predicate, at most one use, uses_before snapshot. Window [2026-11-01T00:00:00+07:00,2026-12-01T00:00:00+07:00). Minimum >= 20,000 VND. Discount 10% (1,000 bps), HALF_UP to whole VND before cap 30,000 VND and order clamp.",
+  "assumptions": [
+    "All terms are team-authored for a closed-world sandbox; no real MoMo policy or customer history"
+  ],
+  "reference": {
+    "schema_version": "promotion-app-0.1",
+    "currency": "VND",
+    "reward_kind": "percentage_capped",
+    "fixed_amount_vnd": null,
+    "rate_bps": 1000,
+    "cap_vnd": 30000,
+    "rounding": "HALF_UP",
+    "calculation_basis": "transaction_amount",
+    "reward_application": "discount",
+    "reward_never_exceeds_order": true,
+    "min_amount_vnd": 20000,
+    "min_comparison": "gte",
+    "channel": "app",
+    "funding_sources": [
+      "wallet"
+    ],
+    "required_flags": [],
+    "max_uses": 1,
+    "start_at": "2026-10-31T17:00:00Z",
+    "end_at_exclusive": "2026-11-30T17:00:00Z"
+  },
+  "candidate": {
+    "schema_version": "promotion-app-0.1",
+    "currency": "VND",
+    "reward_kind": "percentage_capped",
+    "fixed_amount_vnd": null,
+    "rate_bps": 1000,
+    "cap_vnd": 100000,
+    "rounding": "HALF_UP",
+    "calculation_basis": "transaction_amount",
+    "reward_application": "discount",
+    "reward_never_exceeds_order": true,
+    "min_amount_vnd": 20000,
+    "min_comparison": "gte",
+    "channel": "app",
+    "funding_sources": [
+      "wallet"
+    ],
+    "required_flags": [],
+    "max_uses": 1,
+    "start_at": "2026-10-31T17:00:00Z",
+    "end_at_exclusive": "2026-11-30T17:00:00Z"
+  },
+  "transaction": {
+    "currency": "VND",
+    "amount_vnd": 400000,
+    "funding_source": "wallet",
+    "channel": "app",
+    "flags": {},
+    "uses_before": 0,
+    "at": "2026-11-15T12:00:00+07:00"
+  }
+}

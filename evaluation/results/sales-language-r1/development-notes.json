@@ -1,0 +1,29 @@
+{
+  "initial_focused_run": {
+    "tests": 58,
+    "failures": 4,
+    "resolved": [
+      "A direct answer to the budget clarification now resolves the ambiguous slot.",
+      "Arithmetic fixtures provide structured confirmed needs consistently; expected monetary assertions unchanged."
+    ]
+  },
+  "second_focused_run": {
+    "tests": 63,
+    "passed": true
+  },
+  "review_probe_history": "The first post-fix invocation reused the old probe output path. Its after-result was copied to probe-after-initial.json; the old source snapshot was then replayed to restore the original before observations and saved separately as probe-before-source-replay.json. No original evaluation archive was overwritten.",
+  "model_calls": 0,
+  "initial_full_run": {
+    "python": 209,
+    "data": 7,
+    "dom": 117,
+    "passed": true,
+    "paired_product_tasks": 12,
+    "paired_product_checks": 49
+  },
+  "final_review_additions": [
+    "Do not confuse a total including shipping with a ceiling on the shipping fee.",
+    "Do not interpret negated or minimum bounds as a maximum budget.",
+    "Acceptance now checks that app/tests/scripts source hashes are unchanged during the full run."
+  ]
+}

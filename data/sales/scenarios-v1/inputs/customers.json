@@ -1,0 +1,65 @@
+[
+  {
+    "id": "sample_customer_1",
+    "name": "Khách giả lập An",
+    "phone": null,
+    "email": null,
+    "can_contact": null
+  },
+  {
+    "id": "sample_customer_2",
+    "name": "Khách giả lập Bình",
+    "phone": null,
+    "email": null,
+    "can_contact": false
+  },
+  {
+    "id": "sample_customer_3",
+    "name": "Khách giả lập Chi",
+    "phone": null,
+    "email": null,
+    "can_contact": true
+  },
+  {
+    "id": "sample_customer_4",
+    "name": "Khách giả lập Dũng",
+    "phone": null,
+    "email": null,
+    "can_contact": null
+  },
+  {
+    "id": "sample_customer_5",
+    "name": "Khách giả lập Hà",
+    "phone": null,
+    "email": null,
+    "can_contact": true
+  },
+  {
+    "id": "sample_customer_6",
+    "name": "Khách giả lập Linh",
+    "phone": null,
+    "email": null,
+    "can_contact": false
+  },
+  {
+    "id": "sample_customer_7",
+    "name": "Khách giả lập Minh",
+    "phone": null,
+    "email": null,
+    "can_contact": null
+  },
+  {
+    "id": "sample_customer_8",
+    "name": "Khách giả lập Ngọc",
+    "phone": null,
+    "email": null,
+    "can_contact": true
+  },
+  {
+    "id": "sample_customer_9",
+    "name": "Khách giả lập Phúc",
+    "phone": null,
+    "email": null,
+    "can_contact": null
+  }
+]

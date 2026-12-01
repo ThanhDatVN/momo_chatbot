@@ -1,0 +1,50 @@
+{
+  "version": "sales-s6-eval-1",
+  "created_at": "2026-11-28T09:20:52.238439+00:00",
+  "author": "Codex synthetic fixture author; not a human reviewer",
+  "reviewer": null,
+  "review_status": "pending",
+  "human_sessions": 0,
+  "coverage_scope": {
+    "designed": 36,
+    "P0": 30,
+    "implemented_P1": 2,
+    "deferred_P1_F10": 4,
+    "technical_full_before_S6": 30,
+    "partial_before_S6": 2
+  },
+  "new_cases": {
+    "dev": 8,
+    "family_holdout": 4,
+    "reserved_unrun": 4
+  },
+  "split_limit": "Family-disjoint inside this S6 set only; related semantics were exercised during S1-S5. Same agent authored expected. Not an independent or globally unseen holdout. After first run the family_holdout is consumed regression.",
+  "methods": [
+    "product_rules_workflow",
+    "retrieval_direct_template"
+  ],
+  "baseline_limit": "Deterministic lexical retrieval + sourced direct arithmetic; no LLM, no profile memory, no mutations. Compare retrieval constraints and pre-event money only; full workflow task success is product-only.",
+  "metrics": [
+    "task_success/all_applicable_checks",
+    "slot_mismatch",
+    "constraint_violation",
+    "quote_mismatch",
+    "question_mismatch",
+    "unsupported_claim",
+    "machine_latency_ms"
+  ],
+  "human_metrics": {
+    "elapsed_seconds": null,
+    "corrections": null,
+    "unnecessary_questions": null,
+    "missed_questions": null
+  },
+  "model_budget": {
+    "project_cap_microusd": 5000000,
+    "evaluation_ceiling_microusd": 1500000,
+    "reserve_demo_microusd": 2000000,
+    "real_calls_enabled": false
+  },
+  "inputs.json_sha256": "2f6e252f5241d99e93d64f52e5df7f876bc354c48d0818a7ffbfa2e3272150b6",
+  "expected.json_sha256": "31750e55284939a73325f28dd20ed6bb6d421477ffb22cbe05f9c76a6a82ee01"
+}

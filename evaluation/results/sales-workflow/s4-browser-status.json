@@ -1,0 +1,20 @@
+{
+  "status": "NOT_VERIFIED",
+  "checked_at": "2026-11-28T09:52:10.273370+07:00",
+  "visual_browser_qa": false,
+  "dom_is_not_visual": true,
+  "browser_inventory_error": "The browser access host is unavailable",
+  "native_app_attempt": "Existing Chrome window selection rejected by automatic approval review before inspection",
+  "automatic_approval_rejection_reason": "The existing window contains an unrelated private session outside the authorized Sales UI task. Selecting it could expose that content.",
+  "user_optional_approval_requested": true,
+  "permission_received": false,
+  "fallback": "Completed disposable API/DOM/restart checks; left visual gate open",
+  "remaining_matrix": [
+    "Desktop 1440",
+    "Tablet 768",
+    "Mobile 390/360",
+    "Zoom 200 percent",
+    "Keyboard/focus and reduced motion",
+    "Empty/loading/error/unknown/long-source states"
+  ]
+}

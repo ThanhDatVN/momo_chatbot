@@ -1,0 +1,279 @@
+{
+  "schema_version": "sandbox-fixture-0.1",
+  "origin": "Entirely synthetic team-authored research fixture; not any published MoMo campaign",
+  "review_status": "Arithmetic sanity checked by research script; business review not yet performed",
+  "reference": {
+    "currency": "VND",
+    "minimum_amount_vnd": 100000,
+    "comparison": "gte",
+    "reward_type": "percentage_discount",
+    "rate_bps": 1000,
+    "cap_vnd": 50000,
+    "rounding": "HALF_UP",
+    "allowed_funding_sources": [
+      "momo_wallet"
+    ],
+    "requires_new_customer": true,
+    "maximum_uses": 1,
+    "window_input": "within_approved_window is supplied fixture truth; does not test date parsing",
+    "unknown_semantics": "A known false mandatory condition gives ineligible; otherwise any required unknown gives indeterminate."
+  },
+  "cases": [
+    {
+      "id": "below_threshold",
+      "input": {
+        "amount_vnd": 99999,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      }
+    },
+    {
+      "id": "at_threshold",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      }
+    },
+    {
+      "id": "above_threshold",
+      "input": {
+        "amount_vnd": 100001,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      }
+    },
+    {
+      "id": "round_half_up",
+      "input": {
+        "amount_vnd": 100005,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10001
+      }
+    },
+    {
+      "id": "below_cap",
+      "input": {
+        "amount_vnd": 499990,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 49999
+      }
+    },
+    {
+      "id": "at_cap",
+      "input": {
+        "amount_vnd": 500000,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 50000
+      }
+    },
+    {
+      "id": "above_cap",
+      "input": {
+        "amount_vnd": 600000,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 50000
+      }
+    },
+    {
+      "id": "wrong_source",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "other_bank",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      }
+    },
+    {
+      "id": "existing_customer",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "momo_wallet",
+        "new_customer": false,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      }
+    },
+    {
+      "id": "already_used",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 1,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      }
+    },
+    {
+      "id": "outside_window",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": false
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      }
+    },
+    {
+      "id": "unknown_source",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": null,
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      }
+    },
+    {
+      "id": "unknown_audience",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "momo_wallet",
+        "new_customer": null,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      }
+    },
+    {
+      "id": "unknown_counter",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": null,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      }
+    },
+    {
+      "id": "unknown_time",
+      "input": {
+        "amount_vnd": 100000,
+        "funding_source": "momo_wallet",
+        "new_customer": true,
+        "uses_before": 0,
+        "within_approved_window": null
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      }
+    },
+    {
+      "id": "known_rejection_with_unknown",
+      "input": {
+        "amount_vnd": 90000,
+        "funding_source": "momo_wallet",
+        "new_customer": null,
+        "uses_before": 0,
+        "within_approved_window": true
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      }
+    }
+  ],
+  "candidate_mutations": [
+    {
+      "id": "exclusive_threshold",
+      "change": "gte -> gt",
+      "witness_case": "at_threshold"
+    },
+    {
+      "id": "missing_cap",
+      "change": "cap_vnd -> null",
+      "witness_case": "above_cap"
+    },
+    {
+      "id": "wrong_rate",
+      "change": "rate_bps 1000 -> 100",
+      "witness_case": "at_threshold"
+    },
+    {
+      "id": "missing_funding_filter",
+      "change": "ignore funding_source",
+      "witness_case": "wrong_source"
+    },
+    {
+      "id": "missing_usage_limit",
+      "change": "ignore uses_before",
+      "witness_case": "already_used"
+    },
+    {
+      "id": "unknown_as_allowed",
+      "change": "treat missing required input as true",
+      "witness_case": "unknown_source"
+    }
+  ]
+}

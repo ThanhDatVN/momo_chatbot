@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "local_links_checked": 242,
+  "missing_links": [],
+  "schema_matches_code": true,
+  "coverage_rows": 36,
+  "human_approved": 0,
+  "document_sha256": {
+    "HANDOFF.md": "fc6a812f5d6cd6d407bd0dcb7f072ab20274825d0a5f45ba9566eab1ed8a8cd6",
+    "README.md": "fd9276bba33e9ef009a85c760db69f18b9ebf16a1969d1fb8edde2da3c25e1fc",
+    "topic/sales-workflow-contract.md": "b5c02e10f9b14e876b6a8f7a9243b10161548ec0930c31e9bbbf588c216a68a1",
+    "topic/sales-local-implementation.md": "b35bf9bf0885a46e5127ee7fde738e5357be1286462432cc71add262c86db40f",
+    "topic/sales-improvement-roadmap.md": "7cf53b4e68bf9624ecac2494a28c9881a7f40f258d42358a58be03328b92f042",
+    "topic/sales-assistant.md": "34b4fc653e2390b82123340b188f0b28eda429fb8cfe770fa0d6d1a22838c45d",
+    "topic/sales-data-plan.md": "99f1dc3ea31458e25e7bf0abfc3577444837ce62a5b07b18c41c50dddc6c34a2",
+    "topic/sales-feature-spec.md": "e7c43b9a0b4c7d1ffc23d82856cff2220e201d104abbe0e46bf25e487c236bba",
+    "topic/sales-milestone-prompts.md": "5944e55a1366e400e3353d9349dddf3f9b1a22ca40d0f90e25a350fd0d8e01c0",
+    "data/sales/README.md": "d54ae9efdb1d916f74513cc97f18e5c802099fdf7cfba95bc2d8b1e2834697f5",
+    "evaluation/sales-workflow/coverage.md": "93ea6603cdee46ba1d85912bb2f98b5760e3f73bdd8cc713ce5819bfa49b676d"
+  }
+}

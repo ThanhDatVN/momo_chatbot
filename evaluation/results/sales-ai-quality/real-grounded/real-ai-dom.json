@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "model": "qwen3:4b",
+  "real_local_calls": 1,
+  "model_result": true,
+  "call": {
+    "id": "call_9f929c24319a4a5fb325209e0ad4962f",
+    "provider": "ollama",
+    "model": "qwen3:4b",
+    "model_result": true,
+    "prompt_hash": "da4b7132c1b937336a7da985a685aaaf6ce2f3728359990304afc423771c144a",
+    "status": "sales_ai_success",
+    "latency_ms": 9643,
+    "input_tokens": 1166,
+    "output_tokens": 124,
+    "charge_microusd": 0,
+    "usage_known": true
+  },
+  "timing": {
+    "load_ms": 9,
+    "prompt_ms": 736,
+    "generation_ms": 6390
+  },
+  "summary": "Khách cần sạc và cáp cho thiết bị mẫu C, tối đa 350k cả ship, giao vùng A. Nhu cầu đã xác định: thiết bị C, sản phẩm sạc cáp, dùng cho sạc cơ bản, ngân sách 350k bao gồm giao hàng vùng A.",
+  "reply": "Shop cần kiểm tra lại nhu cầu và dữ kiện trước khi tư vấn lựa chọn hoặc báo giá.",
+  "citations": [
+    "c3"
+  ],
+  "source_count": 7,
+  "preview_kept_business_exact": true,
+  "explicit_review_before_copy": true,
+  "no_outbound_message": true,
+  "paid_api_calls": 0,
+  "visual_browser_qa": false,
+  "limit": "One synthetic UI journey with an actual local model; not human review or business response quality acceptance."
+}

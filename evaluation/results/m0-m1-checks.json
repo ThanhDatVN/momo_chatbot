@@ -1,0 +1,543 @@
+{
+  "report_version": "m0-m1-checks-0.1",
+  "checked_at": "2026-11-26T22:50:58.303347+07:00",
+  "python": "3.11.9",
+  "platform": "Windows",
+  "schema_version": "promotion-app-0.1",
+  "engine_version": "promotion-engine-0.1.0",
+  "automated_checks_passed": true,
+  "milestones": {
+    "M0": "DONE",
+    "M1": "WAITING_REVIEW"
+  },
+  "remaining_acceptance": [
+    "R1: 20-30 new independently human-authored/reviewed cases are not yet available"
+  ],
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "passed": true,
+      "test_methods": 18,
+      "log": "C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\ntest_all_corpus_labels_and_candidate_witnesses (test_engine.EngineTests.test_all_corpus_labels_and_candidate_witnesses) ... ok\ntest_decimal_oracle_randomized_arithmetic_and_conditions (test_engine.EngineTests.test_decimal_oracle_randomized_arithmetic_and_conditions) ... ok\ntest_demo_outcomes_and_fix (test_engine.EngineTests.test_demo_outcomes_and_fix) ... ok\ntest_integer_arithmetic_trace (test_engine.EngineTests.test_integer_arithmetic_trace) ... ok\ntest_malformed_transaction_rejected_before_any_decision (test_engine.EngineTests.test_malformed_transaction_rejected_before_any_decision) ... ok\ntest_new_explicit_engineering_cases (test_engine.EngineTests.test_new_explicit_engineering_cases) ... ok\ntest_original_16_fixture_cases (test_engine.EngineTests.test_original_16_fixture_cases) ... ok\ntest_pure_repeatable_and_typed_input_revalidated (test_engine.EngineTests.test_pure_repeatable_and_typed_input_revalidated) ... ok\ntest_trace_keeps_false_unknown_missing_and_null (test_engine.EngineTests.test_trace_keeps_false_unknown_missing_and_null) ... ok\ntest_checked_in_json_schema_matches_parser (test_schemas.SchemaTests.test_checked_in_json_schema_matches_parser) ... ok\ntest_corpus_adapter_and_no_false_to_old_customer_rule (test_schemas.SchemaTests.test_corpus_adapter_and_no_false_to_old_customer_rule) ... ok\ntest_health_and_private_files (test_schemas.SchemaTests.test_health_and_private_files) ... ok\ntest_malformed_specs_rejected (test_schemas.SchemaTests.test_malformed_specs_rejected) ... ok\ntest_missing_null_zero_false_and_unconstrained (test_schemas.SchemaTests.test_missing_null_zero_false_and_unconstrained) ... ok\ntest_partial_percentage_requires_explicit_rounding_key (test_schemas.SchemaTests.test_partial_percentage_requires_explicit_rounding_key) ... ok\ntest_public_seeds_remain_pending_and_partial (test_schemas.SchemaTests.test_public_seeds_remain_pending_and_partial) ... ok\ntest_semantic_hash_normalizes_sets_flags_and_timezone (test_schemas.SchemaTests.test_semantic_hash_normalizes_sets_flags_and_timezone) ... ok\ntest_two_families_round_trip (test_schemas.SchemaTests.test_two_families_round_trip) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 5.092s\n\nOK\n"
+    },
+    {
+      "command": "python -m unittest discover -s data_tools -v",
+      "passed": true,
+      "test_methods": 7,
+      "log": "test_changed_rate_can_be_masked_by_cap (test_data_pipeline.DatasetTests.test_changed_rate_can_be_masked_by_cap) ... ok\ntest_existing_dataset_independent_validation (test_data_pipeline.DatasetTests.test_existing_dataset_independent_validation) ... ok\ntest_fixed_discount_clamped_to_order (test_data_pipeline.DatasetTests.test_fixed_discount_clamped_to_order) ... ok\ntest_independent_fixture_16_cases (test_data_pipeline.DatasetTests.test_independent_fixture_16_cases) ... ok\ntest_reproducibility_without_filesystem_mutation (test_data_pipeline.DatasetTests.test_reproducibility_without_filesystem_mutation) ... ok\ntest_rounding_and_missing_rule (test_data_pipeline.DatasetTests.test_rounding_and_missing_rule) ... ok\ntest_timezone_and_half_open_window (test_data_pipeline.DatasetTests.test_timezone_and_half_open_window) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 1.115s\n\nOK\n"
+    }
+  ],
+  "dataset_validation": {
+    "passed": true,
+    "dataset_version": "promotion-data-0.1",
+    "oracle": "Independent Decimal implementation, not an LLM",
+    "checked_transaction_labels": 2670,
+    "checked_candidates": 1050,
+    "checked_witnesses": 3560,
+    "split_checks": "No identical programs/canonical supported specs/document text across splits",
+    "limits": "Finite synthetic specifications; not human business approval or model accuracy",
+    "errors": []
+  },
+  "new_engineering_cases": {
+    "count": 27,
+    "review_status": "engineering_authored_pending_human_review"
+  },
+  "decimal_comparison_cases": 2000,
+  "demo_results": {
+    "fixed": {
+      "reference": {
+        "decision": "eligible",
+        "reward_vnd": 10000,
+        "condition_trace": [
+          {
+            "field_path": "currency",
+            "transaction_path": "currency",
+            "expected": "VND",
+            "observed": "VND",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "currency_supported"
+          },
+          {
+            "field_path": "min_amount_vnd",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "value": 20000,
+              "comparison": "gte"
+            },
+            "observed": 20000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "minimum_amount_comparison"
+          },
+          {
+            "field_path": "channel",
+            "transaction_path": "channel",
+            "expected": "app",
+            "observed": "app",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "channel_match"
+          },
+          {
+            "field_path": "funding_sources",
+            "transaction_path": "funding_source",
+            "expected": [
+              "wallet"
+            ],
+            "observed": "wallet",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "funding_membership"
+          },
+          {
+            "field_path": "max_uses",
+            "transaction_path": "uses_before",
+            "expected": {
+              "less_than": 1
+            },
+            "observed": 0,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "usage_before_transaction"
+          },
+          {
+            "field_path": "start_at",
+            "transaction_path": "at",
+            "expected": {
+              "inclusive": "2026-10-31T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_start_inclusive"
+          },
+          {
+            "field_path": "end_at_exclusive",
+            "transaction_path": "at",
+            "expected": {
+              "exclusive": "2026-11-30T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_end_exclusive"
+          },
+          {
+            "field_path": "fixed_amount_vnd",
+            "transaction_path": null,
+            "expected": 10000,
+            "observed": 10000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "fixed_reward"
+          },
+          {
+            "field_path": "reward_never_exceeds_order",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "discount_clamp": true,
+              "amount_vnd": 20000
+            },
+            "observed": {
+              "before_vnd": 10000,
+              "after_vnd": 10000
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "discount_clamp_to_order"
+          }
+        ],
+        "unresolved": [],
+        "engine_version": "promotion-engine-0.1.0"
+      },
+      "candidate": {
+        "decision": "ineligible",
+        "reward_vnd": 0,
+        "condition_trace": [
+          {
+            "field_path": "currency",
+            "transaction_path": "currency",
+            "expected": "VND",
+            "observed": "VND",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "currency_supported"
+          },
+          {
+            "field_path": "min_amount_vnd",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "value": 20000,
+              "comparison": "gt"
+            },
+            "observed": 20000,
+            "observed_state": "present",
+            "result": "false",
+            "reason_code": "minimum_amount_comparison"
+          },
+          {
+            "field_path": "channel",
+            "transaction_path": "channel",
+            "expected": "app",
+            "observed": "app",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "channel_match"
+          },
+          {
+            "field_path": "funding_sources",
+            "transaction_path": "funding_source",
+            "expected": [
+              "wallet"
+            ],
+            "observed": "wallet",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "funding_membership"
+          },
+          {
+            "field_path": "max_uses",
+            "transaction_path": "uses_before",
+            "expected": {
+              "less_than": 1
+            },
+            "observed": 0,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "usage_before_transaction"
+          },
+          {
+            "field_path": "start_at",
+            "transaction_path": "at",
+            "expected": {
+              "inclusive": "2026-10-31T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_start_inclusive"
+          },
+          {
+            "field_path": "end_at_exclusive",
+            "transaction_path": "at",
+            "expected": {
+              "exclusive": "2026-11-30T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_end_exclusive"
+          }
+        ],
+        "unresolved": [],
+        "engine_version": "promotion-engine-0.1.0"
+      }
+    },
+    "percentage": {
+      "reference": {
+        "decision": "eligible",
+        "reward_vnd": 30000,
+        "condition_trace": [
+          {
+            "field_path": "currency",
+            "transaction_path": "currency",
+            "expected": "VND",
+            "observed": "VND",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "currency_supported"
+          },
+          {
+            "field_path": "min_amount_vnd",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "value": 20000,
+              "comparison": "gte"
+            },
+            "observed": 400000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "minimum_amount_comparison"
+          },
+          {
+            "field_path": "channel",
+            "transaction_path": "channel",
+            "expected": "app",
+            "observed": "app",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "channel_match"
+          },
+          {
+            "field_path": "funding_sources",
+            "transaction_path": "funding_source",
+            "expected": [
+              "wallet"
+            ],
+            "observed": "wallet",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "funding_membership"
+          },
+          {
+            "field_path": "max_uses",
+            "transaction_path": "uses_before",
+            "expected": {
+              "less_than": 1
+            },
+            "observed": 0,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "usage_before_transaction"
+          },
+          {
+            "field_path": "start_at",
+            "transaction_path": "at",
+            "expected": {
+              "inclusive": "2026-10-31T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_start_inclusive"
+          },
+          {
+            "field_path": "end_at_exclusive",
+            "transaction_path": "at",
+            "expected": {
+              "exclusive": "2026-11-30T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_end_exclusive"
+          },
+          {
+            "field_path": "rate_bps",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "basis": "transaction_amount",
+              "rate_bps": 1000
+            },
+            "observed": {
+              "amount_vnd": 400000,
+              "numerator": 400000000,
+              "denominator": 10000,
+              "whole_vnd": 40000,
+              "remainder": 0
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "integer_percentage"
+          },
+          {
+            "field_path": "rounding",
+            "transaction_path": null,
+            "expected": "HALF_UP",
+            "observed": 40000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "exact_integer_no_rounding_needed"
+          },
+          {
+            "field_path": "cap_vnd",
+            "transaction_path": null,
+            "expected": 30000,
+            "observed": {
+              "before_vnd": 40000,
+              "after_vnd": 30000
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "cap_after_rounding"
+          },
+          {
+            "field_path": "reward_never_exceeds_order",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "discount_clamp": true,
+              "amount_vnd": 400000
+            },
+            "observed": {
+              "before_vnd": 30000,
+              "after_vnd": 30000
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "discount_clamp_to_order"
+          }
+        ],
+        "unresolved": [],
+        "engine_version": "promotion-engine-0.1.0"
+      },
+      "candidate": {
+        "decision": "eligible",
+        "reward_vnd": 40000,
+        "condition_trace": [
+          {
+            "field_path": "currency",
+            "transaction_path": "currency",
+            "expected": "VND",
+            "observed": "VND",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "currency_supported"
+          },
+          {
+            "field_path": "min_amount_vnd",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "value": 20000,
+              "comparison": "gte"
+            },
+            "observed": 400000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "minimum_amount_comparison"
+          },
+          {
+            "field_path": "channel",
+            "transaction_path": "channel",
+            "expected": "app",
+            "observed": "app",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "channel_match"
+          },
+          {
+            "field_path": "funding_sources",
+            "transaction_path": "funding_source",
+            "expected": [
+              "wallet"
+            ],
+            "observed": "wallet",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "funding_membership"
+          },
+          {
+            "field_path": "max_uses",
+            "transaction_path": "uses_before",
+            "expected": {
+              "less_than": 1
+            },
+            "observed": 0,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "usage_before_transaction"
+          },
+          {
+            "field_path": "start_at",
+            "transaction_path": "at",
+            "expected": {
+              "inclusive": "2026-10-31T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_start_inclusive"
+          },
+          {
+            "field_path": "end_at_exclusive",
+            "transaction_path": "at",
+            "expected": {
+              "exclusive": "2026-11-30T17:00:00+00:00"
+            },
+            "observed": "2026-11-15T05:00:00+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_end_exclusive"
+          },
+          {
+            "field_path": "rate_bps",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "basis": "transaction_amount",
+              "rate_bps": 1000
+            },
+            "observed": {
+              "amount_vnd": 400000,
+              "numerator": 400000000,
+              "denominator": 10000,
+              "whole_vnd": 40000,
+              "remainder": 0
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "integer_percentage"
+          },
+          {
+            "field_path": "rounding",
+            "transaction_path": null,
+            "expected": "HALF_UP",
+            "observed": 40000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "exact_integer_no_rounding_needed"
+          },
+          {
+            "field_path": "cap_vnd",
+            "transaction_path": null,
+            "expected": 100000,
+            "observed": {
+              "before_vnd": 40000,
+              "after_vnd": 40000
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "cap_after_rounding"
+          },
+          {
+            "field_path": "reward_never_exceeds_order",
+            "transaction_path": "amount_vnd",
+            "expected": {
+              "discount_clamp": true,
+              "amount_vnd": 400000
+            },
+            "observed": {
+              "before_vnd": 40000,
+              "after_vnd": 40000
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "discount_clamp_to_order"
+          }
+        ],
+        "unresolved": [],
+        "engine_version": "promotion-engine-0.1.0"
+      }
+    }
+  },
+  "limitations": [
+    "Synthetic arithmetic/contract regression only; not human business review or extraction accuracy",
+    "Existing corpus test split has been used for regression; it is not a sealed business holdout",
+    "M2 verification domains/reporting, M3 approval/extraction, web UI and deployment remain unimplemented",
+    "Dependencies checked in the existing environment; clean installation has not been verified"
+  ],
+  "source_sha256": {
+    "app/__init__.py": "538a28fd07e6a5b0aedb3b87ed87d4e2f55888e693b594cea34dd98f24c94df0",
+    "app/adapters/__init__.py": "fc11de63246f5c6990ff08aaf854735887f6fa94c3b693b62a700ec8684de105",
+    "app/adapters/dataset.py": "af94b1bdde88172f738c2e706b3cdeeacf1efe51d0b9224fce0613f56d309470",
+    "app/adapters/public_seed.py": "16dcd6b8950ec111be245b21791f42b7677b9394a9d434f7888b12371ad4df1e",
+    "app/cli.py": "0b86f4ca51af69f672d7f75b9aafc3c8fc6e64b6540555c5bd860bf2b9a8c35c",
+    "app/engine/__init__.py": "88dc11978ad4f0ca032125daf8b4455263576f0fbc5fb84e5022fc2e28432ec6",
+    "app/engine/evaluate.py": "09f5bb76eb0ee17e538f4766519e767eaf171cbff6be5603b119514913fdf4aa",
+    "app/extraction/__init__.py": "9125254274052d20cfc936c515800aef22387eaa4bab12d4954447ac820e1bdd",
+    "app/extraction/ports.py": "db1a14fcc7912c3725e04874ee237e163cb80a80e9784f8ec3a4c7e27a5b57ae",
+    "app/main.py": "ebb109433b85db02d3cc9fe5e5dde7fdaf90769d8c9e5f16f65787e83aa2ff08",
+    "app/schemas.py": "8f642f09808b70dd2f61b68196b4f951ed8be282d715b3eca90aa616701f03b4",
+    "app/storage/__init__.py": "550f2433bf605e6e853c5c4dbc93d9ffe064a6db12fb6ff1160772755e8a93f3",
+    "app/storage/ports.py": "f5ddcdf8490305f64aede4c7febb025327eb1b073902181780fa1e05d7022906",
+    "examples/fixed.json": "ec214f95340cd896782ba7adc131ae2d58ca5e8d205fa1aa29187ad2e7194d7f",
+    "examples/percentage.json": "5fb3cee386ec803b5872c1d6806f6c7370fed3ed57bb55bfeac45c72a44f4c18",
+    "requirements.lock": "84a860e2ab3898bdab20ca2c06b70f0b48562ab5fdbf05d24323a838c42c246a",
+    "schemas/promotion-app-0.1.schema.json": "d318d6ac09072cdbf2948eee69d4b48892347f9c32d1db7054d9ffa5a05925f1",
+    "scripts/check_milestones.py": "1ee60eb6ec1017a78190f294cf3312ffe5cee08514198fd9c47aeb4a8ba18512",
+    "scripts/export_schema.py": "1ab582578839267c499422317214586a2c2565d66abd26ca4d3680014e04c615",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/fixtures/engine-cases.json": "e7679270bdb9568207b1a67b2db5a38412944a1fc7123f1b9db6d369f6b325ce",
+    "tests/test_engine.py": "4570e4e6078f6e0296c8e549b8f8d2788c0d52853b01ce491f4d34eac2c3f80d",
+    "tests/test_schemas.py": "7b0f8c55f860ce9b26e8ba90b494d59b2aae6c5a1adc4a4edeacdccb81993f07"
+  }
+}

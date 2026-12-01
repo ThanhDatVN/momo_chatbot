@@ -1,0 +1,102 @@
+[
+  {
+    "id": "sample_threshold_30",
+    "spec": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": null,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": 30000,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 320000,
+      "min_comparison": "gte",
+      "rate_bps": null,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "fixed",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    }
+  },
+  {
+    "id": "sample_percent_125",
+    "spec": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": 45000,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": null,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 100000,
+      "min_comparison": "gte",
+      "rate_bps": 1250,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "percentage_capped",
+      "reward_never_exceeds_order": true,
+      "rounding": "HALF_UP",
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    }
+  },
+  {
+    "id": "sample_bank_15",
+    "spec": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": null,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-12-04T00:00:00+07:00",
+      "fixed_amount_vnd": 15000,
+      "funding_sources": [
+        "bank"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 150000,
+      "min_comparison": "gte",
+      "rate_bps": null,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "fixed",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    }
+  },
+  {
+    "id": "sample_expired",
+    "spec": {
+      "calculation_basis": "transaction_amount",
+      "cap_vnd": null,
+      "channel": "web",
+      "currency": "VND",
+      "end_at_exclusive": "2026-11-28T00:00:00+07:00",
+      "fixed_amount_vnd": 30000,
+      "funding_sources": [
+        "wallet"
+      ],
+      "max_uses": 1,
+      "min_amount_vnd": 200000,
+      "min_comparison": "gte",
+      "rate_bps": null,
+      "required_flags": [],
+      "reward_application": "discount",
+      "reward_kind": "fixed",
+      "reward_never_exceeds_order": true,
+      "rounding": null,
+      "schema_version": "promotion-app-0.1",
+      "start_at": "2026-11-27T00:00:00+07:00"
+    }
+  }
+]

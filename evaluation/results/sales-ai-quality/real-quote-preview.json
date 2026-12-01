@@ -1,0 +1,1139 @@
+{
+  "passed": true,
+  "kind": "synthetic_checked_quote_actual_local_model",
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_c667dc9d279641badeeeba2300d1ca5c",
+      "conversation_id": "conv_quality_quote_preview",
+      "workspace_version": 3,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "59c1038e0783091e8530694d97113044b4dafb080825b60e01d72f967481657f",
+      "created_at": "2026-11-30T05:21:42.659951+00:00",
+      "valid_until": "2026-11-30T05:31:27.627616+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "message_quality_quote_preview",
+          "value": {
+            "message_id": "message_quality_quote_preview",
+            "role": "staff",
+            "text": "Synthetic arithmetic fixture: seller selected exact SKUs; no device-compatibility claim. Seller-confirmed limits are provided as structured fields."
+          },
+          "source_ids": [
+            "quote_case_inputs"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {
+            "budget_vnd": {
+              "value": 350000,
+              "status": "known",
+              "constraint": "hard"
+            },
+            "budget_scope": {
+              "value": "including_shipping",
+              "status": "known",
+              "constraint": "context"
+            }
+          },
+          "source_ids": [
+            "quote_case_inputs"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "ready_for_quote",
+            "question": null,
+            "reasons": [],
+            "warnings": [
+              "Arithmetic-only fixture, separate from S2 compatibility acceptance."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "quote",
+          "label": "Báo giá đã kiểm tra bằng code",
+          "value": {
+            "version": 1,
+            "subtotal_vnd": 330000,
+            "shipping_vnd": 20000,
+            "discount_vnd": 30000,
+            "other_charges_vnd": 0,
+            "payable_vnd": 320000,
+            "expires_at": "2026-11-30T05:31:27.627616Z",
+            "kind": "quote_draft_not_purchase",
+            "snapshot_hash": "d8420a97aa754ce7c0b9d4ea97b03af83778385648c97d572027e9420d803d0b"
+          },
+          "source_ids": [
+            "quote_case_inputs",
+            "quote_source_58a070e2d050475fb06c24fffd4a66fa",
+            "shop",
+            "team_demo_spec"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "team_demo_spec",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/catalog.json",
+          "sha256": "2f5f2d6838bb110be7e8cd16450b2b75d702c7dc740ec25abb9d34af8d153228",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "quote_case_inputs",
+          "origin": "synthetic",
+          "locator": "test input quote-cases.json#quality_quote_preview",
+          "sha256": null,
+          "observed_at": "2026-11-30T05:21:27.199763Z"
+        },
+        {
+          "id": "quote_source_58a070e2d050475fb06c24fffd4a66fa",
+          "origin": "synthetic",
+          "locator": "seller_quote_context:conv_quality_quote_preview",
+          "sha256": null,
+          "observed_at": "2026-11-30T05:21:27.627616Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_977a2ad8507c411bb9f81a3c10b46280",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "b7f608a9c17a87479a12ef2e8a1873f247a81922ea7ebd738664f9349f103ec1",
+        "status": "sales_ai_success",
+        "latency_ms": 14927,
+        "input_tokens": 1220,
+        "output_tokens": 190,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Hệ thống đã xác định báo giá nháp với tổng 320.000 đ, bao gồm tiền hàng 330.000 đ, phí giao 20.000 đ, giảm 30.000 đ, và phí khác 0 đ. Khách hàng cần kiểm tra và xác nhận điều kiện trước khi mua hàng.",
+      "next_question": "",
+      "reply": "Báo giá nháp hiện tại: tiền hàng 330.000 đ, phí giao 20.000 đ, giảm 30.000 đ, phí khác 0 đ; tổng 320.000 đ. Shop cần đối chiếu dữ kiện và điều kiện trước khi xác nhận đơn.",
+      "citations": [
+        "c4"
+      ],
+      "suggestions": [],
+      "reply_basis": "quote_review",
+      "human_review_required": true,
+      "sent": false,
+      "prompt_version": "sales-assist-a1.2",
+      "schema_hash": "928ae93637c0866b302676f61060a036966b7361f22c5d0866334e5b7e09e496",
+      "timing": {
+        "load_ms": 10,
+        "prompt_ms": 1431,
+        "generation_ms": 11865
+      }
+    },
+    "stale": false,
+    "current_version": 3,
+    "replayed": false
+  },
+  "expected_payable_vnd": 320000,
+  "quote": {
+    "id": "quote_2582c889391241b7bb153982291fe832",
+    "shop_id": "shop_demo",
+    "origin": "synthetic",
+    "source_ids": [
+      "quote_case_inputs",
+      "quote_source_58a070e2d050475fb06c24fffd4a66fa",
+      "shop",
+      "team_demo_spec"
+    ],
+    "review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "conversation_id": "conv_quality_quote_preview",
+    "customer_id": "customer_demo_1",
+    "profile_id": "profile_quality_quote_preview",
+    "profile_revision": 1,
+    "version": 1,
+    "status": "ready_for_draft",
+    "created_at": "2026-11-30T05:21:27.627616Z",
+    "expires_at": "2026-11-30T05:31:27.627616Z",
+    "lines": [
+      {
+        "offer_id": "offer_charger_c20_a",
+        "offer_version": 1,
+        "quantity": 1,
+        "unit_price_vnd": 220000
+      },
+      {
+        "offer_id": "offer_cable_cc",
+        "offer_version": 1,
+        "quantity": 1,
+        "unit_price_vnd": 110000
+      }
+    ],
+    "policy_ids": [
+      "shipping_v1",
+      "tax_v1",
+      "stock_v1",
+      "payment_v1",
+      "returns_v2",
+      "warranty_v1"
+    ],
+    "promotion_id": "quote_case_promo",
+    "promotion_version": 1,
+    "policy_versions": {
+      "shipping_v1": 1,
+      "tax_v1": 1,
+      "stock_v1": 1,
+      "payment_v1": 1,
+      "returns_v2": 2,
+      "warranty_v1": 1
+    },
+    "eligibility_context": {
+      "currency": "VND",
+      "amount_vnd": 330000,
+      "funding_source": "wallet",
+      "channel": "web",
+      "flags": {},
+      "uses_before": 0,
+      "at": "2026-11-30T05:21:27.627616Z"
+    },
+    "input_versions": {
+      "offer_charger_c20_a": 1,
+      "offer_cable_cc": 1,
+      "shipping_v1": 1,
+      "tax_v1": 1,
+      "stock_v1": 1,
+      "payment_v1": 1,
+      "returns_v2": 2,
+      "warranty_v1": 1,
+      "quote_case_promo": 1,
+      "quote_case_zone": 1,
+      "profile_quality_quote_preview": 1,
+      "quote_context_c61ae96484ba41ba8b9337677eeda81e": 1
+    },
+    "subtotal_vnd": 330000,
+    "shipping_vnd": 20000,
+    "discount_vnd": 30000,
+    "payable_vnd": 320000,
+    "reasons": [],
+    "stock_reserved": false,
+    "series_id": "quote_2582c889391241b7bb153982291fe832",
+    "replaces_quote_id": null,
+    "recommendation_id": "rec_quality_quote_preview",
+    "context_id": "quote_context_c61ae96484ba41ba8b9337677eeda81e",
+    "shipping_zone_id": "quote_case_zone",
+    "allow_synthetic_fixture": true,
+    "other_charges_vnd": 0,
+    "input_fingerprint": "2093148577dafe925105224e24798a02ebb8031e80a64e3f4d05c9c8db1c310f",
+    "snapshot_hash": "d8420a97aa754ce7c0b9d4ea97b03af83778385648c97d572027e9420d803d0b",
+    "snapshot": {
+      "offer_snapshots": [
+        {
+          "id": "offer_charger_c20_a",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "team_demo_spec",
+            "quote_case_inputs"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "product_id": "charger_c20_a",
+          "version": 1,
+          "branch_id": "demo_branch",
+          "stock_basis": "sellable",
+          "observed_at": "2026-11-27T03:00:00Z",
+          "price_vnd": {
+            "value": 220000,
+            "status": "known",
+            "evidence": [
+              {
+                "source_id": "quote_case_inputs",
+                "locator": "lines.0.unit_price_vnd"
+              }
+            ],
+            "review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            }
+          },
+          "stock": {
+            "value": 8,
+            "status": "known",
+            "evidence": [
+              {
+                "source_id": "quote_case_inputs",
+                "locator": "lines.0.stock"
+              }
+            ],
+            "review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            }
+          },
+          "active": true
+        },
+        {
+          "id": "offer_cable_cc",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "team_demo_spec",
+            "quote_case_inputs"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "product_id": "cable_cc",
+          "version": 1,
+          "branch_id": "demo_branch",
+          "stock_basis": "sellable",
+          "observed_at": "2026-11-27T03:00:00Z",
+          "price_vnd": {
+            "value": 110000,
+            "status": "known",
+            "evidence": [
+              {
+                "source_id": "quote_case_inputs",
+                "locator": "lines.1.unit_price_vnd"
+              }
+            ],
+            "review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            }
+          },
+          "stock": {
+            "value": 10,
+            "status": "known",
+            "evidence": [
+              {
+                "source_id": "quote_case_inputs",
+                "locator": "lines.1.stock"
+              }
+            ],
+            "review": {
+              "status": "pending",
+              "reviewer": null,
+              "reviewed_at": null
+            }
+          },
+          "active": true
+        }
+      ],
+      "fact_snapshots": [
+        {
+          "id": "charger_c20_a",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "team_demo_spec"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "entity_type": "product",
+          "name": "Sạc mẫu C20 A",
+          "family": null,
+          "variant": null,
+          "attributes": {
+            "category": {
+              "value": "charger",
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "charger_c20_a.category"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            },
+            "description": {
+              "value": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "charger_c20_a.description"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            },
+            "max_w": {
+              "value": 20,
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "charger_c20_a.max_w"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            },
+            "output_connector": {
+              "value": "usb_c",
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "charger_c20_a.output_connector"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            }
+          },
+          "restrictions": []
+        },
+        {
+          "id": "cable_cc",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "team_demo_spec"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "entity_type": "product",
+          "name": "Cáp mẫu C–C",
+          "family": null,
+          "variant": null,
+          "attributes": {
+            "category": {
+              "value": "cable",
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "cable_cc.category"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            },
+            "description": {
+              "value": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "cable_cc.description"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            },
+            "connector_a": {
+              "value": "usb_c",
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "cable_cc.connector_a"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            },
+            "connector_b": {
+              "value": "usb_c",
+              "status": "known",
+              "evidence": [
+                {
+                  "source_id": "team_demo_spec",
+                  "locator": "cable_cc.connector_b"
+                }
+              ],
+              "review": {
+                "status": "pending",
+                "reviewer": null,
+                "reviewed_at": null
+              }
+            }
+          },
+          "restrictions": []
+        }
+      ],
+      "policy_snapshots": [
+        {
+          "id": "shipping_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "shipping",
+          "text": "Phí theo vùng đã chọn; chưa xác định vùng thì phí chưa biết. Nhận tại shop bằng 0 theo fixture.",
+          "effective_from": null,
+          "effective_to": null
+        },
+        {
+          "id": "tax_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "tax",
+          "text": "Giá fixture đã gồm thuế; không có phí khác ngoài ship đã khai báo.",
+          "effective_from": null,
+          "effective_to": null
+        },
+        {
+          "id": "stock_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "stock",
+          "text": "Đơn nháp không giữ tồn; chưa kết nối kho/carrier thật.",
+          "effective_from": null,
+          "effective_to": null
+        },
+        {
+          "id": "payment_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "payment",
+          "text": "Chưa tích hợp thanh toán. Lời khách hoặc ảnh không chứng minh đơn đã trả tiền.",
+          "effective_from": null,
+          "effective_to": null
+        },
+        {
+          "id": "returns_v2",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 2,
+          "topic": "returns",
+          "text": "Fixture: điều kiện đổi khác bản trước; không tự áp bản này cho đơn cũ.",
+          "effective_from": "2026-11-27T17:00:00Z",
+          "effective_to": null
+        },
+        {
+          "id": "warranty_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "warranty",
+          "text": "Chưa có điều kiện bảo hành cụ thể; tạo case để người bán xác minh.",
+          "effective_from": null,
+          "effective_to": null
+        }
+      ],
+      "promotion_snapshot": {
+        "id": "quote_case_promo",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "quote_case_inputs"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 1,
+        "basis": "items_subtotal",
+        "spec": {
+          "schema_version": "promotion-app-0.1",
+          "currency": "VND",
+          "reward_kind": "percentage_capped",
+          "fixed_amount_vnd": null,
+          "rate_bps": 1000,
+          "cap_vnd": 30000,
+          "rounding": "HALF_UP",
+          "calculation_basis": "transaction_amount",
+          "reward_application": "discount",
+          "reward_never_exceeds_order": true,
+          "min_amount_vnd": 100000,
+          "min_comparison": "gte",
+          "channel": "web",
+          "funding_sources": [
+            "wallet"
+          ],
+          "required_flags": [],
+          "max_uses": 1,
+          "start_at": "2026-11-26T17:00:00Z",
+          "end_at_exclusive": "2026-12-03T17:00:00Z"
+        }
+      },
+      "context_snapshot": {
+        "id": "quote_context_c61ae96484ba41ba8b9337677eeda81e",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "quote_source_58a070e2d050475fb06c24fffd4a66fa"
+        ],
+        "conversation_id": "conv_quality_quote_preview",
+        "customer_id": "customer_demo_1",
+        "version": 1,
+        "context": {
+          "channel": "web",
+          "funding_source": "wallet",
+          "uses_before": 0,
+          "flags": {}
+        },
+        "shipping_zone_id": "quote_case_zone",
+        "observed_at": "2026-11-30T05:21:27.627616+00:00",
+        "history": [],
+        "selection": {
+          "offer_ids": [
+            "offer_charger_c20_a",
+            "offer_cable_cc"
+          ],
+          "quantities": {
+            "offer_charger_c20_a": 1,
+            "offer_cable_cc": 1
+          },
+          "promotion_id": "quote_case_promo",
+          "allow_synthetic_fixture": true,
+          "recommendation_id": "rec_quality_quote_preview"
+        }
+      },
+      "need_slots": {
+        "budget_vnd": {
+          "value": 350000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "message_quality_quote_preview",
+              "start": 0,
+              "end": 147
+            }
+          ],
+          "supersedes_revision": null,
+          "alternatives": []
+        },
+        "budget_scope": {
+          "value": "including_shipping",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "message_quality_quote_preview",
+              "start": 0,
+              "end": 147
+            }
+          ],
+          "supersedes_revision": null,
+          "alternatives": []
+        }
+      },
+      "shipping_snapshot": {
+        "id": "quote_case_zone",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "quote_case_inputs"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 1,
+        "fee_vnd": {
+          "value": 20000,
+          "status": "known",
+          "evidence": [
+            {
+              "source_id": "quote_case_inputs",
+              "locator": "shipping_fee_vnd"
+            }
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          }
+        },
+        "policy_id": "shipping_v1"
+      },
+      "prices_include_tax": {
+        "value": true,
+        "status": "known",
+        "evidence": [
+          {
+            "source_id": "shop",
+            "locator": "all_prices_include_tax"
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        }
+      },
+      "other_charges": {
+        "value": 0,
+        "status": "known",
+        "evidence": [
+          {
+            "source_id": "shop",
+            "locator": "other_charges_vnd"
+          }
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        }
+      },
+      "money": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": [],
+        "calculation_trace": [
+          {
+            "field_path": "currency",
+            "transaction_path": "currency",
+            "policy_value": "VND",
+            "observed": "VND",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "currency_supported"
+          },
+          {
+            "field_path": "min_amount_vnd",
+            "transaction_path": "amount_vnd",
+            "policy_value": {
+              "value": 100000,
+              "comparison": "gte"
+            },
+            "observed": 330000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "minimum_amount_comparison"
+          },
+          {
+            "field_path": "channel",
+            "transaction_path": "channel",
+            "policy_value": "web",
+            "observed": "web",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "channel_match"
+          },
+          {
+            "field_path": "funding_sources",
+            "transaction_path": "funding_source",
+            "policy_value": [
+              "wallet"
+            ],
+            "observed": "wallet",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "funding_membership"
+          },
+          {
+            "field_path": "max_uses",
+            "transaction_path": "uses_before",
+            "policy_value": {
+              "less_than": 1
+            },
+            "observed": 0,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "usage_before_transaction"
+          },
+          {
+            "field_path": "start_at",
+            "transaction_path": "at",
+            "policy_value": {
+              "inclusive": "2026-11-26T17:00:00+00:00"
+            },
+            "observed": "2026-11-30T05:21:27.627616+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_start_inclusive"
+          },
+          {
+            "field_path": "end_at_exclusive",
+            "transaction_path": "at",
+            "policy_value": {
+              "exclusive": "2026-12-03T17:00:00+00:00"
+            },
+            "observed": "2026-11-30T05:21:27.627616+00:00",
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "window_end_exclusive"
+          },
+          {
+            "field_path": "rate_bps",
+            "transaction_path": "amount_vnd",
+            "policy_value": {
+              "basis": "transaction_amount",
+              "rate_bps": 1000
+            },
+            "observed": {
+              "amount_vnd": 330000,
+              "numerator": 330000000,
+              "denominator": 10000,
+              "whole_vnd": 33000,
+              "remainder": 0
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "integer_percentage"
+          },
+          {
+            "field_path": "rounding",
+            "transaction_path": null,
+            "policy_value": "HALF_UP",
+            "observed": 33000,
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "exact_integer_no_rounding_needed"
+          },
+          {
+            "field_path": "cap_vnd",
+            "transaction_path": null,
+            "policy_value": 30000,
+            "observed": {
+              "before_vnd": 33000,
+              "after_vnd": 30000
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "cap_after_rounding"
+          },
+          {
+            "field_path": "reward_never_exceeds_order",
+            "transaction_path": "amount_vnd",
+            "policy_value": {
+              "discount_clamp": true,
+              "amount_vnd": 330000
+            },
+            "observed": {
+              "before_vnd": 30000,
+              "after_vnd": 30000
+            },
+            "observed_state": "present",
+            "result": "true",
+            "reason_code": "discount_clamp_to_order"
+          }
+        ],
+        "promotion_decision": "eligible"
+      },
+      "constraint_checks": [],
+      "policy_mode": "synthetic_fixture_not_human_reviewed",
+      "basis": "items_subtotal",
+      "calculated_at": "2026-11-30T05:21:27.627616+00:00",
+      "limitations": [
+        "Draft only; no stock reserved, payment, redemption or outbound sending.",
+        "Synthetic fixture execution is not human policy approval."
+      ]
+    },
+    "policy_snapshots": [
+      {
+        "id": "shipping_v1",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "shop"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 1,
+        "topic": "shipping",
+        "text": "Phí theo vùng đã chọn; chưa xác định vùng thì phí chưa biết. Nhận tại shop bằng 0 theo fixture.",
+        "effective_from": null,
+        "effective_to": null
+      },
+      {
+        "id": "tax_v1",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "shop"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 1,
+        "topic": "tax",
+        "text": "Giá fixture đã gồm thuế; không có phí khác ngoài ship đã khai báo.",
+        "effective_from": null,
+        "effective_to": null
+      },
+      {
+        "id": "stock_v1",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "shop"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 1,
+        "topic": "stock",
+        "text": "Đơn nháp không giữ tồn; chưa kết nối kho/carrier thật.",
+        "effective_from": null,
+        "effective_to": null
+      },
+      {
+        "id": "payment_v1",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "shop"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 1,
+        "topic": "payment",
+        "text": "Chưa tích hợp thanh toán. Lời khách hoặc ảnh không chứng minh đơn đã trả tiền.",
+        "effective_from": null,
+        "effective_to": null
+      },
+      {
+        "id": "returns_v2",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "shop"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 2,
+        "topic": "returns",
+        "text": "Fixture: điều kiện đổi khác bản trước; không tự áp bản này cho đơn cũ.",
+        "effective_from": "2026-11-27T17:00:00Z",
+        "effective_to": null
+      },
+      {
+        "id": "warranty_v1",
+        "shop_id": "shop_demo",
+        "origin": "synthetic",
+        "source_ids": [
+          "shop"
+        ],
+        "review": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null
+        },
+        "version": 1,
+        "topic": "warranty",
+        "text": "Chưa có điều kiện bảo hành cụ thể; tạo case để người bán xác minh.",
+        "effective_from": null,
+        "effective_to": null
+      }
+    ],
+    "confirmed_order_id": null
+  },
+  "business_unchanged": true,
+  "verification": {
+    "format": "sales-runtime-verification-1",
+    "integrity": "ok",
+    "projects": 1,
+    "sales_workspaces": 1,
+    "legacy_sales_workspaces": 0,
+    "other_projects": 0,
+    "authorization_joins": "ok",
+    "sales_graphs": "ok",
+    "http_quota_buckets": 3,
+    "charged_or_reserved_microusd": 0,
+    "managed_workspaces": 0,
+    "history_entries": 3,
+    "history_chains": 1,
+    "ai_requests": 1
+  },
+  "human_review_count": 0,
+  "paid_api_charge_microusd": 0
+}

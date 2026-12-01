@@ -1,0 +1,176 @@
+{
+  "split": "test",
+  "dataset_role": "synthetic_regression_already_seen_not_fresh_holdout",
+  "counts": {
+    "runs": 210,
+    "status:no_mismatch_found_in_scope": 32,
+    "stop:completed": 210,
+    "truth:equivalent": 40,
+    "legacy_kind:equivalent": 40,
+    "generated_engine_results": 45016,
+    "generated_engine_correct": 45016,
+    "detected": 170,
+    "scoped_false_pass": 0,
+    "false_alarm_control": 0,
+    "known_error_returned_no_mismatch": 0,
+    "witnesses": 1611,
+    "valid_witnesses": 1611,
+    "invalid_witnesses": 0,
+    "replay_ok": 1611,
+    "replay_fail": 0,
+    "status:mismatch_found": 170,
+    "truth:determinate_error": 170,
+    "legacy_kind:behavior_change": 170,
+    "confirmed_detected": 170,
+    "legacy_detected": 170,
+    "status:inconclusive": 8
+  },
+  "engine": {
+    "correct_outcomes": {
+      "numerator": 534,
+      "denominator": 534,
+      "rate": 1.0
+    },
+    "latency": {
+      "count": 534,
+      "unit": "ms",
+      "method": "nearest rank, no warm-up excluded",
+      "p50": 0.0631,
+      "p95": 0.0785,
+      "maximum": 0.1532
+    },
+    "unknown_recall": {
+      "numerator": 143,
+      "denominator": 143,
+      "rate": 1.0
+    },
+    "unknown_precision": {
+      "numerator": 143,
+      "denominator": 143,
+      "rate": 1.0
+    },
+    "unsupported_recall": {
+      "numerator": 20,
+      "denominator": 20,
+      "rate": 1.0
+    }
+  },
+  "search": {
+    "confirmed_determinate_error_recall": {
+      "numerator": 170,
+      "denominator": 170,
+      "rate": 1.0
+    },
+    "legacy_behaviour_change_detection": {
+      "numerator": 170,
+      "denominator": 170,
+      "rate": 1.0
+    },
+    "false_alarm_equivalent_control": {
+      "numerator": 0,
+      "denominator": 40,
+      "rate": 0.0
+    },
+    "scoped_false_pass": {
+      "numerator": 0,
+      "denominator": 32,
+      "rate": 0.0
+    },
+    "known_error_returned_no_mismatch": {
+      "numerator": 0,
+      "denominator": 170,
+      "rate": 0.0
+    },
+    "witness_validity": {
+      "numerator": 1611,
+      "denominator": 1611,
+      "rate": 1.0
+    },
+    "witness_replay": {
+      "numerator": 1611,
+      "denominator": 1611,
+      "rate": 1.0
+    },
+    "generated_outcome_correctness": {
+      "numerator": 45016,
+      "denominator": 45016,
+      "rate": 1.0
+    },
+    "latency": {
+      "count": 210,
+      "unit": "ms",
+      "method": "nearest rank, no warm-up excluded",
+      "p50": 17.1791,
+      "p95": 30.4569,
+      "maximum": 41.4702
+    }
+  },
+  "by_mutation_evaluator_only": {
+    "control_correct": {
+      "runs": 20,
+      "confirmed_errors": 0,
+      "confirmed_detected": 0
+    },
+    "control_reordered_set": {
+      "runs": 20,
+      "confirmed_errors": 0,
+      "confirmed_detected": 0
+    },
+    "exclusive_threshold": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "threshold_changed": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "funding_overbroad": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "audience_flipped": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "usage_limit_changed": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "wrong_channel": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "end_extended": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "fixed_amount_changed": {
+      "runs": 10,
+      "confirmed_errors": 10,
+      "confirmed_detected": 10
+    },
+    "rate_changed": {
+      "runs": 10,
+      "confirmed_errors": 10,
+      "confirmed_detected": 10
+    },
+    "cap_weakened": {
+      "runs": 10,
+      "confirmed_errors": 10,
+      "confirmed_detected": 10
+    }
+  },
+  "failure_or_miss_count": 0,
+  "options": {
+    "max_cases": 200,
+    "time_limit_ms": 2000,
+    "seed": 20261126
+  }
+}

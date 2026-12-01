@@ -1,0 +1,109 @@
+{
+  "case": "matched_case",
+  "text": "Cần ốp cho thiết bị mẫu C, tối đa 350k mỗi món.",
+  "expected_slots": {
+    "device_id": "device_c"
+  },
+  "expected_slots_correct": true,
+  "extraction_mode": "rules",
+  "model_error": null,
+  "extraction_required": false,
+  "extraction_passed": true,
+  "slots": {
+    "device_id": {
+      "value": "device_c",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_matched_case",
+          "start": 0,
+          "end": 47
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "product_type": {
+      "value": "case",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_matched_case",
+          "start": 0,
+          "end": 47
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "use_case": {
+      "value": "protection",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_matched_case",
+          "start": 0,
+          "end": 47
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": 350000,
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_matched_case",
+          "start": 27,
+          "end": 38
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_comparison": {
+      "value": "lte",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_matched_case",
+          "start": 27,
+          "end": 38
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_scope": {
+      "value": "per_item",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_matched_case",
+          "start": 39,
+          "end": 46
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [],
+  "draft_complete": false,
+  "business_unchanged": true,
+  "question_contract_correct": false,
+  "result": {
+    "state": "failed",
+    "error": "local_model_missing",
+    "replayed": false
+  },
+  "draft_passed": false,
+  "passed": false
+}

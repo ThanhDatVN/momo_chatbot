@@ -1,0 +1,16 @@
+{
+  "origin": "human_session_form_not_observation",
+  "reviewer": null,
+  "role": null,
+  "case_id": null,
+  "method": null,
+  "order": null,
+  "input_hash": null,
+  "started_at": null,
+  "elapsed_seconds": null,
+  "fields_changed": null,
+  "confirmations": null,
+  "completed": null,
+  "limitations_understood": null,
+  "notes": null
+}

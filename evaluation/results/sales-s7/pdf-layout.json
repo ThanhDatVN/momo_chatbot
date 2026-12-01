@@ -1,0 +1,800 @@
+[
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      762.85,
+      555,
+      802
+    ],
+    "text": "Trợ lý bán hàng",
+    "size": 29
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      739.3000000000001,
+      555,
+      756.85
+    ],
+    "text": "Hướng dẫn tự thử cho Ban giám khảo",
+    "size": 13
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      709.8000000000001,
+      555,
+      723.3000000000001
+    ],
+    "text": "BẢN CHUẨN BỊ - CHƯA CÓ URL PUBLIC",
+    "size": 10
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      660.3000000000001,
+      555,
+      700.8000000000001
+    ],
+    "text": "URL public và tài khoản demo online: chưa có. Local trong phiên hiện tại: http://127.0.0.1:53599/sales-consult, chỉ truy cập trên máy chạy backend. Xem README để chạy từ source. Đội phải bổ sung URL hoạt động và kiểm từ mạng ngoài trước khi nộp.",
+    "size": 10.1
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      631.5050000000001,
+      555,
+      647.3000000000001
+    ],
+    "text": "1  Tạo một ca riêng",
+    "size": 11.7
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      599.5050000000001,
+      555,
+      626.5050000000001
+    ],
+    "text": "Mở Tạo demo báo giá; mỗi lần tạo workspace synthetic mới. Xem thẻ nhu cầu/câu nguồn, chọn C20 A + C-C. Không dùng dữ liệu khách thật hoặc chia sẻ token cửa hàng.",
+    "size": 10.1
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      570.7100000000002,
+      555,
+      586.5050000000001
+    ],
+    "text": "2  Tính và xem báo giá",
+    "size": 11.7
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      525.2100000000002,
+      555,
+      565.7100000000002
+    ],
+    "text": "Chọn vùng A, voucher phần trăm; bấm Điền ngữ cảnh giả lập và chủ động dùng policy synthetic. Tính tổng 320.000đ gồm hàng, ship và giảm. Xem điều kiện, tick đã xem rồi xác nhận một đơn nháp; chưa giữ hàng/thanh toán.",
+    "size": 10.1
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      496.41500000000013,
+      555,
+      512.2100000000002
+    ],
+    "text": "3  Thử nhánh giá thay đổi",
+    "size": 11.7
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      464.41500000000013,
+      555,
+      491.41500000000013
+    ],
+    "text": "Bấm Demo tăng giá rồi Kiểm tra lại: 320.000đ thành 330.000đ, chênh +10.000đ. Phải xem và duyệt lại bản mới. Demo hết hàng chặn tạo nháp.",
+    "size": 10.1
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      435.6200000000001,
+      555,
+      451.41500000000013
+    ],
+    "text": "4  Thử thiếu dữ liệu hoặc khách đổi ý",
+    "size": 11.7
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      403.6200000000001,
+      555,
+      430.6200000000001
+    ],
+    "text": "Góc thử: need_model hiện câu cần hỏi và lý do; wrong_case hiện không có ốp phù hợp; correct_model/lower_budget giữ lịch sử sửa. Sao chép câu hỏi chưa đồng nghĩa đã gửi.",
+    "size": 10.1
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      374.8250000000001,
+      555,
+      390.6200000000001
+    ],
+    "text": "5  Chăm sóc và bàn giao",
+    "size": 11.7
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      329.3250000000001,
+      555,
+      369.8250000000001
+    ],
+    "text": "Từ nháp mở Chăm sóc / bàn giao cùng ca. Điền người ghi, vấn đề, lý do, việc tiếp theo; chọn câu nguồn rồi lưu phiếu. Nhận việc, tạo task thủ công có owner/hạn. Copy phiếu chưa gửi; task nội bộ không cấp quyền liên hệ khách.",
+    "size": 10.1
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      300.5300000000001,
+      555,
+      316.3250000000001
+    ],
+    "text": "Lỗi và phạm vi",
+    "size": 11.7
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      255.0300000000001,
+      555,
+      295.5300000000001
+    ],
+    "text": "Reload giữ nội dung/quote/diff/case. Lỗi hoặc 409: tải lại, đối chiếu rồi thử lại; không reset DB. Demo hiện chạy Rules/fallback, chưa model thật, reviewer hoặc người ngoài. Không gửi tin, giữ tồn, thanh toán, hoàn tiền hay xác minh carrier. Facts/policy demo còn chờ review.",
+    "size": 10.1
+  },
+  {
+    "page": "guide",
+    "bbox": [
+      40,
+      19.0,
+      555,
+      40
+    ],
+    "text": "PREPARED_INCOMPLETE • Sales S7 • 28/11/2026 • Đối chiếu: techday.momo.vn/content/exam.json và thể lệ chính thức. Guide này chưa thay URL public hoặc MP4 quay thật.",
+    "size": 8
+  },
+  {
+    "page": 1,
+    "bbox": [
+      54,
+      356,
+      844,
+      478
+    ],
+    "text": "Trợ lý<br/>bán hàng",
+    "size": 55
+  },
+  {
+    "page": 1,
+    "bbox": [
+      57,
+      262,
+      857,
+      326
+    ],
+    "text": "Tư vấn, báo giá và bàn giao<br/>cho cửa hàng bán lẻ nhỏ",
+    "size": 25
+  },
+  {
+    "page": 1,
+    "bbox": [
+      57,
+      211.05,
+      857,
+      234
+    ],
+    "text": "Sales S7 · 28/11/2026",
+    "size": 17
+  },
+  {
+    "page": 1,
+    "bbox": [
+      57,
+      169.75,
+      857,
+      194.05
+    ],
+    "text": "PREPARED_INCOMPLETE",
+    "size": 18
+  },
+  {
+    "page": 1,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "Bản local synthetic; model thật, review và URL public còn mở",
+    "size": 9.5
+  },
+  {
+    "page": 2,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Vấn đề và căn cứ thiết kế",
+    "size": 31
+  },
+  {
+    "page": 2,
+    "bbox": [
+      54,
+      375,
+      906,
+      433
+    ],
+    "text": "Chất lượng trả lời phụ thuộc dữ liệu sản phẩm và policy đầy đủ. Shopify Inbox yêu cầu nhân viên kiểm lại câu trả lời AI trước khi gửi.",
+    "size": 21
+  },
+  {
+    "page": 2,
+    "bbox": [
+      54,
+      299,
+      906,
+      357
+    ],
+    "text": "Đơn nháp, phí, giảm và thanh toán là các bước riêng. Gorgias mô tả bàn giao sang người khi AI không thể hoặc không nên xử lý.",
+    "size": 21
+  },
+  {
+    "page": 2,
+    "bbox": [
+      54,
+      223,
+      906,
+      281
+    ],
+    "text": "Đội chọn kiểm các ca thiếu thông tin, khách sửa yêu cầu, giá/tồn đổi và bàn giao thiếu ngữ cảnh. Chưa có phỏng vấn shop hoặc tần suất vấn đề thực đo.",
+    "size": 21
+  },
+  {
+    "page": 2,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "Nguồn: Shopify Help Center; Gorgias AI Agent. Đây là căn cứ thiết kế, chưa là khảo sát thị trường",
+    "size": 9.5
+  },
+  {
+    "page": 3,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Một ca người bán xử lý xuyên suốt",
+    "size": 31
+  },
+  {
+    "page": 3,
+    "bbox": [
+      54,
+      399.25,
+      114,
+      433
+    ],
+    "text": "01",
+    "size": 25
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      405,
+      900,
+      433
+    ],
+    "text": "Hôm nay và nhu cầu",
+    "size": 22
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      376,
+      900,
+      400
+    ],
+    "text": "Mở đúng khách/ca; thấy dữ kiện đã biết, thiếu và câu nguồn. Khách sửa thì giữ lịch sử.",
+    "size": 18
+  },
+  {
+    "page": 3,
+    "bbox": [
+      54,
+      321.25,
+      114,
+      355
+    ],
+    "text": "02",
+    "size": 25
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      327,
+      900,
+      355
+    ],
+    "text": "Lựa chọn có lý do",
+    "size": 22
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      298,
+      900,
+      322
+    ],
+    "text": "Pass / fail / unknown theo facts và hard constraints. Không tự nới budget để có kết quả.",
+    "size": 18
+  },
+  {
+    "page": 3,
+    "bbox": [
+      54,
+      243.25,
+      114,
+      277
+    ],
+    "text": "03",
+    "size": 25
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      249,
+      900,
+      277
+    ],
+    "text": "Báo giá và đơn nháp",
+    "size": 22
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      220,
+      900,
+      244
+    ],
+    "text": "Tính hàng, phí, giảm bằng code; kiểm phiên bản, xem diff và duyệt lại trước chốt.",
+    "size": 18
+  },
+  {
+    "page": 3,
+    "bbox": [
+      54,
+      165.25,
+      114,
+      199
+    ],
+    "text": "04",
+    "size": 25
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      171,
+      900,
+      199
+    ],
+    "text": "Bàn giao và task",
+    "size": 22
+  },
+  {
+    "page": 3,
+    "bbox": [
+      135,
+      142,
+      900,
+      166
+    ],
+    "text": "Giữ vấn đề, điều shop xác nhận, phần chưa rõ, người nhận và bước tiếp theo.",
+    "size": 18
+  },
+  {
+    "page": 3,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "Luồng đã chạy: S5/S6 DOM + HTTP. Copy chưa gửi; draft chưa giữ hàng/thanh toán",
+    "size": 9.5
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Báo giá khi dữ liệu thay đổi",
+    "size": 31
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54,
+      215.5,
+      906,
+      433
+    ],
+    "type": "data_table"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54,
+      178.5,
+      906,
+      201.5
+    ],
+    "text": "Demo C20 A + C-C, vùng A, voucher 10% trần 30.000đ; ngữ cảnh và policy synthetic được chọn rõ.",
+    "size": 17
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54,
+      137.5,
+      906,
+      160.5
+    ],
+    "text": "Chênh +10.000đ phải xem/duyệt lại. Confirm kiểm server và idempotency; kết quả là một đơn nháp.",
+    "size": 17
+  },
+  {
+    "page": 4,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "Fixture giả lập S3/S5/S6; không phải báo giá hàng thật hoặc biên nhận thanh toán",
+    "size": 9.5
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Kiến trúc và phần AI thực hiện",
+    "size": 31
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54,
+      375,
+      906,
+      433
+    ],
+    "text": "Trình duyệt HTML/JS/CSS → FastAPI/Pydantic → service → SQLite bền. Bearer kiểm theo workspace; CAS/transaction giữ state, receipt và audit.",
+    "size": 21
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54,
+      299,
+      906,
+      357
+    ],
+    "text": "AI adapter đề xuất slot nhu cầu kèm span nguồn. Validator kiểm trước khi cập nhật; assistant draft chưa gửi không thành fact khách.",
+    "size": 21
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54,
+      223,
+      906,
+      281
+    ],
+    "text": "Code tính tiền VND, lọc constraint, kiểm quyền và revalidate. AI không tự duyệt policy, hoàn tiền hoặc xác nhận đã trả.",
+    "size": 21
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54,
+      147,
+      906,
+      205
+    ],
+    "text": "Bằng chứng hiện tại: Rules/test double/fallback. Chưa có provider/model thật, token/cost/latency hoặc chất lượng AI thực đo.",
+    "size": 21
+  },
+  {
+    "page": 5,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "Code app/sales + app/storage; model gate S6 NOT_RUN. AI core còn cần chứng minh theo đề thi",
+    "size": 9.5
+  },
+  {
+    "page": 6,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Nguồn dữ liệu và phạm vi quyền",
+    "size": 31
+  },
+  {
+    "page": 6,
+    "bbox": [
+      54,
+      191.5,
+      906,
+      433
+    ],
+    "type": "data_table"
+  },
+  {
+    "page": 6,
+    "bbox": [
+      54,
+      154.5,
+      906,
+      177.5
+    ],
+    "text": "Expected/labels nằm ngoài runtime và prompt; Docker chỉ copy 15 input cần thiết.",
+    "size": 17
+  },
+  {
+    "page": 6,
+    "bbox": [
+      54,
+      113.5,
+      906,
+      136.5
+    ],
+    "text": "Khai báo Codex/ChatGPT, thư viện và tài sản nền. Không có API merchant/payment/kênh gửi tin nội bộ MoMo.",
+    "size": 17
+  },
+  {
+    "page": 6,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "Data card, source registry, ASSETS.md; không có DB cá nhân, token hoặc secrets trong ZIP",
+    "size": 9.5
+  },
+  {
+    "page": 7,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Kết quả kỹ thuật đã chạy",
+    "size": 31
+  },
+  {
+    "page": 7,
+    "bbox": [
+      54,
+      193.0,
+      906,
+      433
+    ],
+    "type": "data_table"
+  },
+  {
+    "page": 7,
+    "bbox": [
+      54,
+      156.0,
+      906,
+      179.0
+    ],
+    "text": "Candidate giải nén: 40 scenario, quote/nháp/case/task, kill/restart và backup/restore qua.",
+    "size": 17
+  },
+  {
+    "page": 7,
+    "bbox": [
+      54,
+      115.0,
+      906,
+      138.0
+    ],
+    "text": "SF12/SF36 còn partial; F10 chưa triển khai. Không suy doanh thu hoặc thời gian người bán từ test.",
+    "size": 17
+  },
+  {
+    "page": 7,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "evaluation/results/sales-s6/report.json và coverage-execution.json; local, chưa container/cloud",
+    "size": 9.5
+  },
+  {
+    "page": 8,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Baseline và giới hạn đánh giá",
+    "size": 31
+  },
+  {
+    "page": 8,
+    "bbox": [
+      54,
+      302.5,
+      906,
+      433
+    ],
+    "type": "data_table"
+  },
+  {
+    "page": 8,
+    "bbox": [
+      54,
+      242.5,
+      906,
+      288.5
+    ],
+    "text": "Chỉ so constraint retrieval và tiền trước event; 5 khác biệt ở constraint. Baseline chưa là LLM/người bán, không so với full workflow như cùng task.",
+    "size": 17
+  },
+  {
+    "page": 8,
+    "bbox": [
+      54,
+      178.5,
+      906,
+      224.5
+    ],
+    "text": "8 dev + 4 family-held-out trong S6 đã tiêu thụ; 4 ca reserved chưa chạy. Cùng agent viết expected, chưa review độc lập hoặc holdout toàn cục.",
+    "size": 17
+  },
+  {
+    "page": 8,
+    "bbox": [
+      54,
+      137.5,
+      906,
+      160.5
+    ],
+    "text": "Claim-rate free-text, công sửa, thời gian người dùng và hỏi thừa/bỏ sót thực tế còn null.",
+    "size": 17
+  },
+  {
+    "page": 8,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "paired-evaluation.json; input/expected chốt trước output, tách runtime. Không claim ưu thế thị trường",
+    "size": 9.5
+  },
+  {
+    "page": 9,
+    "bbox": [
+      54,
+      455,
+      906,
+      493
+    ],
+    "text": "Các cổng trước khi chốt bài",
+    "size": 31
+  },
+  {
+    "page": 9,
+    "bbox": [
+      54,
+      215.5,
+      906,
+      433
+    ],
+    "type": "data_table"
+  },
+  {
+    "page": 9,
+    "bbox": [
+      54,
+      155.5,
+      906,
+      201.5
+    ],
+    "text": "Guide 1 A4, slide 9 trang và source ZIP là bản chuẩn bị Sales. Hoàn tất cổng, quay thật, kiểm link/tài khoản và hash rồi đội tự nộp.",
+    "size": 17
+  },
+  {
+    "page": 9,
+    "bbox": [
+      54,
+      91.5,
+      906,
+      137.5
+    ],
+    "text": "Hạn 03/12/2026 23:59:59 GMT+7; duy trì truy cập đến hết 11/12, không đổi bài sau hạn. Chưa submit hoặc chấp nhận điều khoản.",
+    "size": 17
+  },
+  {
+    "page": 9,
+    "bbox": [
+      54,
+      46,
+      906,
+      58
+    ],
+    "text": "Thể lệ + exam.json chính thức, đối chiếu 28/11/2026; PREPARED_INCOMPLETE",
+    "size": 9.5
+  }
+]

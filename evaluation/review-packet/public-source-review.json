@@ -1,0 +1,211 @@
+{
+  "origin": "review_tasks_only_not_gold",
+  "tasks": [
+    {
+      "task_id": "review_vpbank_2026",
+      "source_id": "vpbank_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/dac-quyen-khi-thanh-toan-bang-nguon-tien-vpbank-8496",
+      "questions": [
+        "Exact time bounds/timezone require confirmation",
+        "Notice audience must be supplied",
+        "Real identity/history is unavailable"
+      ],
+      "draft_policy_ids": [
+        "vpbank_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_guardian_2026",
+      "source_id": "guardian_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/giam-them-10-toi-da-100000d-tren-app-guardian-vn-8591",
+      "questions": [
+        "No minimum amount stated; null is not zero",
+        "Rounding and stacking calculation order are not specified",
+        "Remaining budget unavailable",
+        "Exact time bounds/timezone require confirmation"
+      ],
+      "draft_policy_ids": [
+        "guardian_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_accident_voucher_2026",
+      "source_id": "accident_voucher_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/mua-bao-hiem-tai-nan-tiet-kiem-hon-9123",
+      "questions": [
+        "Identity/bank-link condition wording differs between sections; do not resolve automatically",
+        "Restricted audience definition unavailable",
+        "Rounding and remaining budget unavailable",
+        "Exact time bounds/timezone require confirmation"
+      ],
+      "draft_policy_ids": [
+        "accident_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_fpt_2026",
+      "source_id": "fpt_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/thanh-toan-hoa-don-dich-vu-fpt-nhap-ma-mmfpt-giam-9149",
+      "questions": [
+        "Confirm unsupported mechanism/external dependencies; do not assign final eligibility"
+      ],
+      "draft_policy_ids": [],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_sme_qr_2026",
+      "source_id": "sme_qr_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/hoan-ngay-10000d-khi-quet-momoqr-9106",
+      "questions": [
+        "Confirm unsupported mechanism/external dependencies; do not assign final eligibility"
+      ],
+      "draft_policy_ids": [],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_nestle_stamps_2026",
+      "source_id": "nestle_stamps_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/tich-tem-san-qua-hoan-tien-tong-cong-den-135k-9118",
+      "questions": [
+        "Confirm unsupported mechanism/external dependencies; do not assign final eligibility"
+      ],
+      "draft_policy_ids": [],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_shopping_referral_2026",
+      "source_id": "shopping_referral_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/gioi-thieu-ban-moi-vao-hoan-tien-mua-sam-nhan-9114",
+      "questions": [
+        "Confirm unsupported mechanism/external dependencies; do not assign final eligibility"
+      ],
+      "draft_policy_ids": [],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_google_play_first_2026",
+      "source_id": "google_play_first_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/lan-dau-thanh-toan-google-play-qua-momo-nhan-ngay-9147",
+      "questions": [
+        "No end date stated",
+        "Remaining budget and prior program-voucher usage unavailable",
+        "Identity and first-service-use scope require review"
+      ],
+      "draft_policy_ids": [
+        "google_play_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_concung_2026",
+      "source_id": "concung_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/don-tet-cung-con-cung-uu-dai-lon-khi-dung-vi-tra-8454",
+      "questions": [
+        "Excluded products/catalog must be supplied",
+        "Shared limit across both coupons, not a separate limit per code",
+        "Identity, payment-source eligibility and budget unavailable",
+        "Same catalog and shared-limit dependencies as concung_general_seed",
+        "Do not infer first-use history from registration date",
+        "Identity and budget unavailable"
+      ],
+      "draft_policy_ids": [
+        "concung_general_seed",
+        "concung_first_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_satrafoods_2026",
+      "source_id": "satrafoods_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/khai-truong-satrafoods-becamex-binh-duong-giam-30-8618",
+      "questions": [
+        "No minimum amount stated; null is not zero",
+        "Rounding and remaining budget unavailable",
+        "Exact time bounds require confirmation"
+      ],
+      "draft_policy_ids": [
+        "satrafoods_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_hotel_first_2026",
+      "source_id": "hotel_first_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/lan-dau-dat-khach-san-giam-den-500000d-cho-ban-moi-8443",
+      "questions": [
+        "No end date stated",
+        "First-service-use is not equivalent to new MoMo user",
+        "Rounding, source-price basis and voucher inventory require review"
+      ],
+      "draft_policy_ids": [
+        "hotel_first_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    },
+    {
+      "task_id": "review_tammi_2026",
+      "source_id": "tammi_2026",
+      "source_url": "https://www.momo.vn/tin-tuc/khuyen-mai/chon-momo-thanh-toan-cac-tien-ich-tren-ung-dung-9081",
+      "questions": [
+        "Audience described broadly in offer table but restricted in terms; preserve both",
+        "Do not merge first-link benefit with MMTAMMI code benefit",
+        "Rounding, exact start time and remaining budget unavailable"
+      ],
+      "draft_policy_ids": [
+        "tammi_code_seed"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "field_reviews": [],
+      "instructions": "Open original source, supply permitted text/quotes and field review; summaries/HTML retrieval dates are not business approval"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "initial_synthetic_acceptance": "initial-synthetic-checks.json",
+  "initial_real_acceptance": "real/initial-checks.json",
+  "resolved_during_development": [
+    "Preserved the existing one-primary-action journey contract; removed a second data-primary marker.",
+    "Restored disabled state for stale AI suggestion buttons after the main page action reset.",
+    "Ignored old asynchronous reads after generation/case changes and rechecked edited text/review after copy freshness lookup.",
+    "Observed real-model invalid slot values, duplicate slot proposals and invented quote evidence. Tightened per-field JSON Schema, full latest-message quote enum and one suggestion; kept server validation strict.",
+    "Withheld offers pending necessary checks and included only revalidated quote data/policy periods.",
+    "Explicit provider=None opts out of environment-selected AI; standard runners strip local model environment settings. Final regression repeated after this isolation fix."
+  ],
+  "real_acceptance_scope": {
+    "assistant_attempts": 4,
+    "ui_generated": true,
+    "additional_api_generated": 1,
+    "additional_api_blocked": 2,
+    "need_extraction_additional_calls": 1,
+    "need_extraction_outcome": "fallback_requires_review",
+    "paid_api_charge_microusd": 0
+  },
+  "limits": [
+    "Natural language claims still need seller review; ID/schema/amount/action guards are incomplete semantic verification.",
+    "Automatic need extraction remains partial; no visual, real shop, external human or cloud acceptance.",
+    "Native Ollama and all prior demo servers stay running. Final AI demo uses current source; earlier A1 candidate is kept separately.",
+    "Legacy launcher metadata mode describes default rules profile processing; live sales_ai_configured and /api/sales-ai/status describe the new local assistant."
+  ],
+  "source_changed_after_final_acceptance": []
+}

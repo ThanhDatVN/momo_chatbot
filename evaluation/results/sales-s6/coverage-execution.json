@@ -1,0 +1,684 @@
+{
+  "designed": 36,
+  "implemented_scope": 32,
+  "full_technical": 30,
+  "partial": 2,
+  "not_implemented": 4,
+  "reviewed_passed": 0,
+  "rows": [
+    {
+      "id": "SF01",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again",
+          "status": "passed",
+          "machine_ms": 459.7913
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF02",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again",
+          "status": "passed",
+          "machine_ms": 459.7913
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF03",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf03_correction_keeps_history_and_invalidates_dependencies",
+          "status": "passed",
+          "machine_ms": 364.1582
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF04",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf04_budget_scopes_never_turn_unit_price_into_known_total",
+          "status": "passed",
+          "machine_ms": 608.9068
+        },
+        {
+          "test": "tests.test_quotes.QuoteTests.test_needs_correction_after_quote_blocks_old_selection_and_over_budget",
+          "status": "passed",
+          "machine_ms": 381.2335
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF05",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf05_assistant_draft_cannot_become_customer_fact",
+          "status": "passed",
+          "machine_ms": 526.4862
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF06",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf06_stop_preserves_opt_out_and_does_not_ask_or_recommend",
+          "status": "passed",
+          "machine_ms": 244.8049
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF07",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf07_hard_fail_case_model_is_excluded_with_evidence",
+          "status": "passed",
+          "machine_ms": 250.1229
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF08",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready",
+          "status": "passed",
+          "machine_ms": 581.1902
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF09",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf09_has_cable_prevents_unnecessary_bundle",
+          "status": "passed",
+          "machine_ms": 265.8228
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF10",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint",
+          "status": "passed",
+          "machine_ms": 260.6891
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF11",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready",
+          "status": "passed",
+          "machine_ms": 581.1902
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF12",
+      "priority": "P0",
+      "declared_status": "PARTIAL",
+      "execution": "CHECKS_PASSED_WITH_SCOPE_GAP",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint",
+          "status": "passed",
+          "machine_ms": 260.6891
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility.",
+        "Original budget fixture lacks scope and includes unknown-price items. The no-match test explicitly uses per_item and deactivates unknown-price offers; review this clarification before claiming the original case fully passed."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF13",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_fixed_threshold_below_and_exact_have_independent_decimal_totals",
+          "status": "passed",
+          "machine_ms": 365.5568
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF14",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_all_18_cases_at_service_and_api_match_independent_decimal",
+          "status": "passed",
+          "machine_ms": 2149.8622
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF15",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_unknown_shipping_predicate_and_pending_policy_never_confirm",
+          "status": "passed",
+          "machine_ms": 474.4179
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF16",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_explicit_voucher_removal_creates_reviewable_version_not_unknown_zero",
+          "status": "passed",
+          "machine_ms": 943.4142
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF17",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_context_version_tax_fee_unknown_quantity_overflow_and_client_money_rejected",
+          "status": "passed",
+          "machine_ms": 535.2681
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF18",
+      "priority": "P1",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_f07_finite_comparison_uses_payable_and_reports_addon_as_increase",
+          "status": "passed",
+          "machine_ms": 391.0384
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product.",
+        "Finite comparison of seller-selected quotes only; arithmetic add-on fixture makes no compatibility claim. No automatic cart optimization."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF19",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_price_change_at_confirm_creates_new_quote_diff_and_requires_new_ack",
+          "status": "passed",
+          "machine_ms": 351.9627
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF20",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_native_consultation_quote_and_unrelated_contact_preserve_business_validity",
+          "status": "passed",
+          "machine_ms": 1154.67
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF21",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_stock_policy_expiry_context_and_missing_inputs_are_revalidated",
+          "status": "passed",
+          "machine_ms": 729.916
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF22",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry",
+          "status": "passed",
+          "machine_ms": 311.7331
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF23",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry",
+          "status": "passed",
+          "machine_ms": 311.7331
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF24",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_quotes.QuoteTests.test_concurrent_same_key_returns_same_order_and_two_keys_cannot_double_confirm",
+          "status": "passed",
+          "machine_ms": 494.1999
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF25",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_care.CareTests.test_wrong_order_and_missing_order_do_not_invent_or_leak",
+          "status": "passed",
+          "machine_ms": 420.1256
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF26",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_care.CareTests.test_workspace_customer_order_conversation_case_and_gap_isolation",
+          "status": "passed",
+          "machine_ms": 428.0995
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF27",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_care.CareTests.test_missing_carrier_and_manual_events_never_become_shipping_or_payment_truth",
+          "status": "passed",
+          "machine_ms": 297.6057
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF28",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_care.CareTests.test_policy_at_purchase_differs_from_current_and_snapshot_survives_changes",
+          "status": "passed",
+          "machine_ms": 294.1031
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF29",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_care.CareTests.test_refund_handoff_has_context_and_separates_request_agreement_and_draft",
+          "status": "passed",
+          "machine_ms": 386.9794
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF30",
+      "priority": "P0",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_care.CareTests.test_lifecycle_requires_owner_and_explicit_resolution_reopen_keeps_context",
+          "status": "passed",
+          "machine_ms": 607.4475
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF31",
+      "priority": "P1",
+      "declared_status": "NOT_IMPLEMENTED_0.2",
+      "execution": "NOT_IMPLEMENTED",
+      "tests": [],
+      "scope_gap": [
+        "Cần F10 lite extraction và reviewer role/evidence.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case.",
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF32",
+      "priority": "P1",
+      "declared_status": "NOT_IMPLEMENTED_0.2",
+      "execution": "NOT_IMPLEMENTED",
+      "tests": [],
+      "scope_gap": [
+        "Cần fixture unsent role và service task.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case.",
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF33",
+      "priority": "P1",
+      "declared_status": "NOT_IMPLEMENTED_0.2",
+      "execution": "NOT_IMPLEMENTED",
+      "tests": [],
+      "scope_gap": [
+        "Cần task time window và xác nhận thủ công.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case.",
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF34",
+      "priority": "P1",
+      "declared_status": "NOT_IMPLEMENTED_0.2",
+      "execution": "NOT_IMPLEMENTED",
+      "tests": [],
+      "scope_gap": [
+        "Cần fixture internal vs outbound và service task.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case.",
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF35",
+      "priority": "P1",
+      "declared_status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "execution": "CHECKS_PASSED",
+      "tests": [
+        {
+          "test": "tests.test_care.CareTests.test_gaps_dedupe_observations_require_review_and_never_change_policy",
+          "status": "passed",
+          "machine_ms": 449.9397
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks.",
+        "Advanced grouping across cases and publication into shared retrieval remain outside this implementation."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    },
+    {
+      "id": "SF36",
+      "priority": "P0",
+      "declared_status": "PARTIAL",
+      "execution": "CHECKS_PASSED_WITH_SCOPE_GAP",
+      "tests": [
+        {
+          "test": "tests.test_consultation.ConsultationTests.test_timeout_quota_and_unconfigured_fallback_keep_messages_and_shared_ledger",
+          "status": "passed",
+          "machine_ms": 401.6593
+        }
+      ],
+      "scope_gap": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility.",
+        "S6 still needs real provider/latency/quota and integrated reply-draft UX evidence. S2 covers proposal faults, stored messages, local draft reload and 409."
+      ],
+      "reason": null,
+      "review_status": "pending",
+      "reviewer": null
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,508 @@
+{
+  "python": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.5",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "MIT",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/annotated-doc-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Homepage, https://github.com/fastapi/annotated-doc",
+        "Documentation, https://github.com/fastapi/annotated-doc",
+        "Repository, https://github.com/fastapi/annotated-doc",
+        "Issues, https://github.com/fastapi/annotated-doc/issues",
+        "Changelog, https://github.com/fastapi/annotated-doc/release-notes.md"
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "MIT",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/annotated-types-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Homepage, https://github.com/annotated-types/annotated-types",
+        "Source, https://github.com/annotated-types/annotated-types",
+        "Changelog, https://github.com/annotated-types/annotated-types/releases"
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.15.1",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "MIT",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/anyio-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Documentation, https://anyio.readthedocs.io/en/latest/",
+        "Changelog, https://anyio.readthedocs.io/en/stable/versionhistory.html",
+        "Source code, https://github.com/agronholm/anyio",
+        "Issue tracker, https://github.com/agronholm/anyio/issues"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.7.22",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": null,
+      "declared_license": "MPL-2.0",
+      "license_files": [
+        "third_party/licenses/certifi-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Source, https://github.com/certifi/python-certifi"
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.5.0",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "BSD-3-Clause",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/click-LICENSE.txt.txt"
+      ],
+      "project_urls": [
+        "Changes, https://click.palletsprojects.com/page/changes/",
+        "Chat, https://discord.gg/pallets",
+        "Documentation, https://click.palletsprojects.com/",
+        "Donate, https://palletsprojects.com/donate",
+        "Source, https://github.com/pallets/click/"
+      ]
+    },
+    {
+      "name": "fastapi",
+      "version": "0.141.1",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "MIT",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/fastapi-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Homepage, https://github.com/fastapi/fastapi",
+        "Documentation, https://fastapi.tiangolo.com/",
+        "Repository, https://github.com/fastapi/fastapi",
+        "Issues, https://github.com/fastapi/fastapi/issues",
+        "Changelog, https://fastapi.tiangolo.com/release-notes/"
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": null,
+      "declared_license": "MIT",
+      "license_files": [
+        "third_party/licenses/h11-LICENSE.txt.txt"
+      ],
+      "project_urls": []
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "BSD-3-Clause",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/httpcore-LICENSE.md.txt"
+      ],
+      "project_urls": [
+        "Documentation, https://www.encode.io/httpcore",
+        "Homepage, https://www.encode.io/httpcore/",
+        "Source, https://github.com/encode/httpcore"
+      ]
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": null,
+      "declared_license": "BSD-3-Clause",
+      "license_files": [
+        "third_party/licenses/httpx-LICENSE.md.txt"
+      ],
+      "project_urls": [
+        "Changelog, https://github.com/encode/httpx/blob/master/CHANGELOG.md",
+        "Documentation, https://www.python-httpx.org",
+        "Homepage, https://github.com/encode/httpx",
+        "Source, https://github.com/encode/httpx"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.19",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "BSD-3-Clause",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/idna-LICENSE.md.txt"
+      ],
+      "project_urls": [
+        "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "Issue tracker, https://github.com/kjd/idna/issues",
+        "Source, https://github.com/kjd/idna"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.13.5",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "MIT",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/pydantic-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Homepage, https://github.com/pydantic/pydantic",
+        "Documentation, https://docs.pydantic.dev",
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Source, https://github.com/pydantic/pydantic",
+        "Changelog, https://docs.pydantic.dev/latest/changelog/"
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.46.5",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "MIT",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/pydantic-core-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Homepage, https://github.com/pydantic",
+        "Source, https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+      ]
+    },
+    {
+      "name": "starlette",
+      "version": "1.6.0",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "BSD-3-Clause",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/starlette-LICENSE.md.txt"
+      ],
+      "project_urls": [
+        "Homepage, https://github.com/Kludex/starlette",
+        "Documentation, https://starlette.dev/",
+        "Changelog, https://starlette.dev/release-notes/",
+        "Funding, https://github.com/sponsors/Kludex",
+        "Source, https://github.com/Kludex/starlette"
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "PSF-2.0",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/typing-extensions-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Bug Tracker, https://github.com/python/typing_extensions/issues",
+        "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation, https://typing-extensions.readthedocs.io/",
+        "Home, https://github.com/python/typing_extensions",
+        "Q & A, https://github.com/python/typing/discussions",
+        "Repository, https://github.com/python/typing_extensions"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "MIT",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/typing-inspection-LICENSE.txt"
+      ],
+      "project_urls": [
+        "Homepage, https://github.com/pydantic/typing-inspection",
+        "Documentation, https://pydantic.github.io/typing-inspection/dev/",
+        "Source, https://github.com/pydantic/typing-inspection",
+        "Changelog, https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md"
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.52.4",
+      "role": "Python runtime/test dependency pinned in requirements.lock",
+      "license_expression": "BSD-3-Clause",
+      "declared_license": null,
+      "license_files": [
+        "third_party/licenses/uvicorn-LICENSE.md.txt"
+      ],
+      "project_urls": [
+        "Changelog, https://uvicorn.dev/release-notes",
+        "Funding, https://github.com/sponsors/encode",
+        "Homepage, https://uvicorn.dev/",
+        "Source, https://github.com/Kludex/uvicorn"
+      ]
+    }
+  ],
+  "npm": [
+    {
+      "name": "@asamuzakjp/css-color",
+      "version": "3.2.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "@csstools/color-helpers",
+      "version": "5.1.0",
+      "license": "MIT-0",
+      "role": "DOM test only"
+    },
+    {
+      "name": "@csstools/css-calc",
+      "version": "2.1.4",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "@csstools/css-color-parser",
+      "version": "3.1.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "@csstools/css-parser-algorithms",
+      "version": "3.0.5",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "@csstools/css-tokenizer",
+      "version": "3.0.4",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "agent-base",
+      "version": "7.1.4",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "cssstyle",
+      "version": "4.6.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "data-urls",
+      "version": "5.0.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "decimal.js",
+      "version": "10.6.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "entities",
+      "version": "6.0.1",
+      "license": "BSD-2-Clause",
+      "role": "DOM test only"
+    },
+    {
+      "name": "html-encoding-sniffer",
+      "version": "4.0.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "http-proxy-agent",
+      "version": "7.0.2",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "https-proxy-agent",
+      "version": "7.0.6",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "iconv-lite",
+      "version": "0.6.3",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "is-potential-custom-element-name",
+      "version": "1.0.1",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "jsdom",
+      "version": "26.1.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "lru-cache",
+      "version": "10.4.3",
+      "license": "ISC",
+      "role": "DOM test only"
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "nwsapi",
+      "version": "2.2.28",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "parse5",
+      "version": "7.3.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "punycode",
+      "version": "2.3.1",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "rrweb-cssom",
+      "version": "0.8.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "saxes",
+      "version": "6.0.0",
+      "license": "ISC",
+      "role": "DOM test only"
+    },
+    {
+      "name": "symbol-tree",
+      "version": "3.2.4",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "tldts",
+      "version": "6.1.86",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "tldts-core",
+      "version": "6.1.86",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "tough-cookie",
+      "version": "5.1.2",
+      "license": "BSD-3-Clause",
+      "role": "DOM test only"
+    },
+    {
+      "name": "tr46",
+      "version": "5.1.1",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "w3c-xmlserializer",
+      "version": "5.0.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "webidl-conversions",
+      "version": "7.0.0",
+      "license": "BSD-2-Clause",
+      "role": "DOM test only"
+    },
+    {
+      "name": "whatwg-encoding",
+      "version": "3.1.1",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "whatwg-mimetype",
+      "version": "4.0.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "whatwg-url",
+      "version": "14.2.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "ws",
+      "version": "8.23.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    },
+    {
+      "name": "xml-name-validator",
+      "version": "5.0.0",
+      "license": "Apache-2.0",
+      "role": "DOM test only"
+    },
+    {
+      "name": "xmlchars",
+      "version": "2.2.0",
+      "license": "MIT",
+      "role": "DOM test only"
+    }
+  ],
+  "other_assets": [
+    {
+      "name": "CPython 3.11 / python:3.11-slim",
+      "role": "runtime/container base",
+      "source": "https://www.python.org/psf/license/"
+    },
+    {
+      "name": "Caddy 2.10.2",
+      "role": "TLS reverse proxy prepared, not deployed",
+      "license": "Apache-2.0",
+      "source": "https://github.com/caddyserver/caddy/blob/v2.10.2/LICENSE"
+    },
+    {
+      "name": "ReportLab / pypdf",
+      "role": "PDF authoring only; requirements-artifacts.lock"
+    }
+  ]
+}

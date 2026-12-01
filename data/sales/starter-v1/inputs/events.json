@@ -1,0 +1,45 @@
+[
+  {
+    "at": "2026-11-27T10:02:00+07:00",
+    "id": "event_price",
+    "kind": "price_changed",
+    "new_vnd": 230000,
+    "old_vnd": 220000,
+    "product_id": "charger_c20_a",
+    "version": 2
+  },
+  {
+    "at": "2026-11-27T10:03:00+07:00",
+    "id": "event_stock",
+    "kind": "stock_changed",
+    "new_quantity": 0,
+    "product_id": "charger_c20_a",
+    "version": 3
+  },
+  {
+    "at": "2026-11-28T00:00:00+07:00",
+    "from": "returns_v1",
+    "id": "event_policy",
+    "kind": "policy_revised",
+    "to": "returns_v2"
+  },
+  {
+    "at": "2026-11-27T10:10:00+07:00",
+    "id": "event_expiry",
+    "kind": "quote_time_advanced"
+  },
+  {
+    "at": "2026-11-27T10:05:00+07:00",
+    "can_contact": false,
+    "customer_id": "customer_demo_2",
+    "id": "event_contact",
+    "kind": "contact_preference_changed"
+  },
+  {
+    "at": "2026-11-27T10:06:00+07:00",
+    "id": "event_repeat",
+    "idempotency_key": "fixture_confirm_1",
+    "kind": "duplicate_confirm_request",
+    "repeat_count": 2
+  }
+]

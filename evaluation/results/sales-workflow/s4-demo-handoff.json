@@ -1,0 +1,726 @@
+{
+  "version": 11,
+  "case": {
+    "id": "case_671efa8d276d4674b2afec159c33001e",
+    "shop_id": "shop_demo",
+    "origin": "synthetic",
+    "source_ids": [
+      "care_source_01efa0059406d65e295c3414"
+    ],
+    "review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "customer_id": "customer_demo_1",
+    "conversation_id": "care_demo",
+    "order_id": "order_demo_1",
+    "policy_ids": [
+      "returns_v1"
+    ],
+    "status": "assigned",
+    "owner": "Lan · demo",
+    "issue": "Khách báo sạc lỗi và muốn hoàn tiền",
+    "next_action": "Lan đối chiếu thông tin lỗi bổ sung",
+    "unknowns": [
+      "Chưa có ảnh lỗi được đối chiếu",
+      "Policy cần người phù hợp kiểm tra trước khi quyết định quyền lợi.",
+      "Chưa có sự kiện hãng vận chuyển được xác minh.",
+      "Chưa có sự kiện thanh toán từ nhà cung cấp được xác minh."
+    ],
+    "evidence": [
+      {
+        "message_id": "care_request",
+        "start": 0,
+        "end": 75
+      },
+      {
+        "message_id": "care_staff",
+        "start": 0,
+        "end": 82
+      }
+    ],
+    "actions_taken": [
+      "Đã đối chiếu returns_v1 lúc mua và phân biệt v2 hiện tại"
+    ],
+    "history": [
+      {
+        "at": "2026-11-28T02:46:13.057164Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "new",
+        "reason": "Hoàn tiền cần người có quyền quyết định",
+        "action": "create",
+        "previous_status": null,
+        "owner": null,
+        "next_action": "Đối chiếu policy lúc mua và ảnh lỗi, giao người duyệt",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.083663Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "assigned",
+        "reason": "s4_demo_assign",
+        "action": "assign",
+        "previous_status": "new",
+        "owner": "Lan · demo",
+        "next_action": "Đối chiếu policy lúc mua và ảnh lỗi, giao người duyệt",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.106277Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "waiting_customer",
+        "reason": "Cần xác minh lỗi trước quyết định",
+        "action": "waiting_customer",
+        "previous_status": "assigned",
+        "owner": "Lan · demo",
+        "next_action": "Khách gửi ảnh lỗi",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.134393Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "waiting_customer",
+        "reason": "Đã đối chiếu returns_v1 lúc mua và phân biệt v2 hiện tại",
+        "action": "record_action",
+        "previous_status": "waiting_customer",
+        "owner": "Lan · demo",
+        "next_action": "Khách gửi ảnh lỗi",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.161136Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "waiting_shop",
+        "reason": "Cần người duyệt quyền lợi",
+        "action": "waiting_shop",
+        "previous_status": "waiting_customer",
+        "owner": "Lan · demo",
+        "next_action": "Người phụ trách shop kiểm tra ảnh",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.188003Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "resolved",
+        "reason": "Thao tác demo: người phụ trách xác nhận công việc đã giải quyết; không thực hiện hoàn tiền",
+        "action": "resolve",
+        "previous_status": "waiting_shop",
+        "owner": "Lan · demo",
+        "next_action": "Người phụ trách shop kiểm tra ảnh",
+        "work_confirmed": true
+      },
+      {
+        "at": "2026-11-28T02:46:13.226696Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "assigned",
+        "reason": "Khách bổ sung lỗi mới trong demo",
+        "action": "reopen",
+        "previous_status": "resolved",
+        "owner": "Lan · demo",
+        "next_action": "Lan đối chiếu thông tin lỗi bổ sung",
+        "work_confirmed": false
+      }
+    ],
+    "issue_kind": "refund",
+    "created_at": "2026-11-28T02:46:13.057164Z",
+    "updated_at": "2026-11-28T02:46:13.226696Z",
+    "customer_request": "Sạc ở đơn order_demo_1 bị lỗi. Mình muốn hoàn tiền, shop kiểm tra giúp nhé.",
+    "shop_agreements": [
+      {
+        "message_id": "care_staff",
+        "start": 0,
+        "end": 82
+      }
+    ],
+    "handoff_reason": "Hoàn tiền cần người có quyền quyết định",
+    "escalation_reasons": [
+      "policy_review_required",
+      "human_approval_required"
+    ],
+    "order_snapshot": {
+      "id": "order_demo_1",
+      "shop_id": "shop_demo",
+      "origin": "synthetic",
+      "source_ids": [
+        "orders"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "customer_id": "customer_demo_1",
+      "kind": "historical_synthetic",
+      "created_at": "2026-11-27T01:00:00Z",
+      "status": "delivered_synthetic",
+      "quote_id": null,
+      "policy_id": "returns_v1",
+      "lines": [
+        {
+          "product_id": "charger_c20_b",
+          "quantity": 1,
+          "unit_price_vnd": 200000
+        }
+      ],
+      "payment_status": "simulated_not_provider_verified",
+      "stock_reserved": false,
+      "events": [
+        {
+          "at": "2026-11-27T01:00:00Z",
+          "kind": "synthetic_order_created",
+          "source": "team_fixture",
+          "id": null,
+          "origin": "unknown",
+          "recorded_at": null,
+          "actor": null,
+          "note": null,
+          "source_id": null
+        },
+        {
+          "at": "2026-11-27T02:00:00Z",
+          "kind": "synthetic_manual_delivery_record",
+          "source": "team_fixture",
+          "id": null,
+          "origin": "unknown",
+          "recorded_at": null,
+          "actor": null,
+          "note": null,
+          "source_id": null
+        }
+      ],
+      "quote_snapshot": null,
+      "confirmation_actor": null,
+      "confirmed_at": null,
+      "amount_basis": "historical_record",
+      "payable_vnd": null,
+      "purchase_policy_snapshots": []
+    },
+    "policy_context": {
+      "topic": "returns",
+      "basis": "historical_interval",
+      "at": "2026-11-27T01:00:00+00:00",
+      "captured_at": "2026-11-28T02:46:13.057164+00:00",
+      "applicable": [
+        {
+          "id": "returns_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "returns",
+          "text": "Fixture: xem xét đổi trong 7 ngày; cần kiểm tra đơn, tình trạng và người phụ trách duyệt.",
+          "effective_from": "2026-10-31T17:00:00Z",
+          "effective_to": "2026-11-27T17:00:00Z"
+        }
+      ],
+      "current_reference": [
+        {
+          "id": "returns_v2",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 2,
+          "topic": "returns",
+          "text": "Fixture: điều kiện đổi khác bản trước; không tự áp bản này cho đơn cũ.",
+          "effective_from": "2026-11-27T17:00:00Z",
+          "effective_to": null
+        }
+      ],
+      "human_decision_required": true
+    },
+    "resolution": null
+  },
+  "handoff": {
+    "case_id": "case_671efa8d276d4674b2afec159c33001e",
+    "customer_id": "customer_demo_1",
+    "conversation_id": "care_demo",
+    "customer_need": "Sạc ở đơn order_demo_1 bị lỗi. Mình muốn hoàn tiền, shop kiểm tra giúp nhé.",
+    "issue": "Khách báo sạc lỗi và muốn hoàn tiền",
+    "issue_kind": "refund",
+    "shop_agreed": [
+      {
+        "span": {
+          "message_id": "care_staff",
+          "start": 0,
+          "end": 82
+        },
+        "role": "staff",
+        "at": "2026-11-28T02:05:00Z",
+        "source_id": null,
+        "conversation_source_ids": [
+          "conversations"
+        ],
+        "text": "Shop đã nhận yêu cầu và sẽ kiểm tra đơn cùng policy lúc mua. Chưa duyệt hoàn tiền."
+      }
+    ],
+    "evidence": [
+      {
+        "span": {
+          "message_id": "care_request",
+          "start": 0,
+          "end": 75
+        },
+        "role": "customer",
+        "at": "2026-11-28T02:00:00Z",
+        "source_id": null,
+        "conversation_source_ids": [
+          "conversations"
+        ],
+        "text": "Sạc ở đơn order_demo_1 bị lỗi. Mình muốn hoàn tiền, shop kiểm tra giúp nhé."
+      },
+      {
+        "span": {
+          "message_id": "care_staff",
+          "start": 0,
+          "end": 82
+        },
+        "role": "staff",
+        "at": "2026-11-28T02:05:00Z",
+        "source_id": null,
+        "conversation_source_ids": [
+          "conversations"
+        ],
+        "text": "Shop đã nhận yêu cầu và sẽ kiểm tra đơn cùng policy lúc mua. Chưa duyệt hoàn tiền."
+      }
+    ],
+    "order_at_handoff": {
+      "id": "order_demo_1",
+      "shop_id": "shop_demo",
+      "origin": "synthetic",
+      "source_ids": [
+        "orders"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "customer_id": "customer_demo_1",
+      "kind": "historical_synthetic",
+      "created_at": "2026-11-27T01:00:00Z",
+      "status": "delivered_synthetic",
+      "quote_id": null,
+      "policy_id": "returns_v1",
+      "lines": [
+        {
+          "product_id": "charger_c20_b",
+          "quantity": 1,
+          "unit_price_vnd": 200000
+        }
+      ],
+      "payment_status": "simulated_not_provider_verified",
+      "stock_reserved": false,
+      "events": [
+        {
+          "at": "2026-11-27T01:00:00Z",
+          "kind": "synthetic_order_created",
+          "source": "team_fixture",
+          "id": null,
+          "origin": "unknown",
+          "recorded_at": null,
+          "actor": null,
+          "note": null,
+          "source_id": null
+        },
+        {
+          "at": "2026-11-27T02:00:00Z",
+          "kind": "synthetic_manual_delivery_record",
+          "source": "team_fixture",
+          "id": null,
+          "origin": "unknown",
+          "recorded_at": null,
+          "actor": null,
+          "note": null,
+          "source_id": null
+        }
+      ],
+      "quote_snapshot": null,
+      "confirmation_actor": null,
+      "confirmed_at": null,
+      "amount_basis": "historical_record",
+      "payable_vnd": null,
+      "purchase_policy_snapshots": []
+    },
+    "order_now": {
+      "id": "order_demo_1",
+      "kind": "historical_synthetic",
+      "origin": "synthetic",
+      "created_at": "2026-11-27T01:00:00Z",
+      "recorded_status": "delivered_synthetic",
+      "recorded_payment_status": "simulated_not_provider_verified",
+      "source_ids": [
+        "orders",
+        "care_source_01efa0059406d65e295c3414"
+      ],
+      "shipping_verified": null,
+      "payment_verified": null,
+      "events": [
+        {
+          "at": "2026-11-27T01:00:00Z",
+          "kind": "synthetic_order_created",
+          "source": "team_fixture",
+          "id": null,
+          "origin": "unknown",
+          "recorded_at": null,
+          "actor": null,
+          "note": null,
+          "source_id": null,
+          "display_origin": "synthetic"
+        },
+        {
+          "at": "2026-11-27T02:00:00Z",
+          "kind": "synthetic_manual_delivery_record",
+          "source": "team_fixture",
+          "id": null,
+          "origin": "unknown",
+          "recorded_at": null,
+          "actor": null,
+          "note": null,
+          "source_id": null,
+          "display_origin": "synthetic"
+        },
+        {
+          "at": "2026-11-27T04:00:00Z",
+          "kind": "customer_report",
+          "source": "Nhân viên ghi thông tin giả lập",
+          "id": "event_0879be10a7af4c3ab2029d9c4ec44fed",
+          "origin": "manual",
+          "recorded_at": "2026-11-28T02:46:13.251490Z",
+          "actor": "Nhân viên demo synthetic",
+          "note": "Khách báo lại đã nhận; không là tracking hãng vận chuyển",
+          "source_id": "care_source_01efa0059406d65e295c3414",
+          "display_origin": "manual"
+        }
+      ],
+      "is_purchase": true,
+      "stock_reserved": false
+    },
+    "policy_at_handoff": {
+      "topic": "returns",
+      "basis": "historical_interval",
+      "at": "2026-11-27T01:00:00+00:00",
+      "captured_at": "2026-11-28T02:46:13.057164+00:00",
+      "applicable": [
+        {
+          "id": "returns_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "returns",
+          "text": "Fixture: xem xét đổi trong 7 ngày; cần kiểm tra đơn, tình trạng và người phụ trách duyệt.",
+          "effective_from": "2026-10-31T17:00:00Z",
+          "effective_to": "2026-11-27T17:00:00Z"
+        }
+      ],
+      "current_reference": [
+        {
+          "id": "returns_v2",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 2,
+          "topic": "returns",
+          "text": "Fixture: điều kiện đổi khác bản trước; không tự áp bản này cho đơn cũ.",
+          "effective_from": "2026-11-27T17:00:00Z",
+          "effective_to": null
+        }
+      ],
+      "human_decision_required": true
+    },
+    "policy_now": {
+      "topic": "returns",
+      "basis": "historical_interval",
+      "at": "2026-11-27T01:00:00+00:00",
+      "captured_at": "2026-11-28T02:47:00.560812+00:00",
+      "applicable": [
+        {
+          "id": "returns_v1",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 1,
+          "topic": "returns",
+          "text": "Fixture: xem xét đổi trong 7 ngày; cần kiểm tra đơn, tình trạng và người phụ trách duyệt.",
+          "effective_from": "2026-10-31T17:00:00Z",
+          "effective_to": "2026-11-27T17:00:00Z"
+        }
+      ],
+      "current_reference": [
+        {
+          "id": "returns_v2",
+          "shop_id": "shop_demo",
+          "origin": "synthetic",
+          "source_ids": [
+            "shop"
+          ],
+          "review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          "version": 2,
+          "topic": "returns",
+          "text": "Fixture: điều kiện đổi khác bản trước; không tự áp bản này cho đơn cũ.",
+          "effective_from": "2026-11-27T17:00:00Z",
+          "effective_to": null
+        }
+      ],
+      "human_decision_required": true
+    },
+    "known": [
+      "Đã đối chiếu đơn và khách trong workspace."
+    ],
+    "actions_taken": [
+      "Đã đối chiếu returns_v1 lúc mua và phân biệt v2 hiện tại"
+    ],
+    "missing": [
+      "Chưa có ảnh lỗi được đối chiếu",
+      "Policy cần người phù hợp kiểm tra trước khi quyết định quyền lợi.",
+      "Chưa có sự kiện hãng vận chuyển được xác minh.",
+      "Chưa có sự kiện thanh toán từ nhà cung cấp được xác minh."
+    ],
+    "handoff_reason": "Hoàn tiền cần người có quyền quyết định",
+    "escalation_reasons": [
+      "policy_review_required",
+      "human_approval_required"
+    ],
+    "next_action": "Lan đối chiếu thông tin lỗi bổ sung",
+    "owner": "Lan · demo",
+    "status": "assigned",
+    "resolution": null,
+    "history": [
+      {
+        "at": "2026-11-28T02:46:13.057164Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "new",
+        "reason": "Hoàn tiền cần người có quyền quyết định",
+        "action": "create",
+        "previous_status": null,
+        "owner": null,
+        "next_action": "Đối chiếu policy lúc mua và ảnh lỗi, giao người duyệt",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.083663Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "assigned",
+        "reason": "s4_demo_assign",
+        "action": "assign",
+        "previous_status": "new",
+        "owner": "Lan · demo",
+        "next_action": "Đối chiếu policy lúc mua và ảnh lỗi, giao người duyệt",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.106277Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "waiting_customer",
+        "reason": "Cần xác minh lỗi trước quyết định",
+        "action": "waiting_customer",
+        "previous_status": "assigned",
+        "owner": "Lan · demo",
+        "next_action": "Khách gửi ảnh lỗi",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.134393Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "waiting_customer",
+        "reason": "Đã đối chiếu returns_v1 lúc mua và phân biệt v2 hiện tại",
+        "action": "record_action",
+        "previous_status": "waiting_customer",
+        "owner": "Lan · demo",
+        "next_action": "Khách gửi ảnh lỗi",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.161136Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "waiting_shop",
+        "reason": "Cần người duyệt quyền lợi",
+        "action": "waiting_shop",
+        "previous_status": "waiting_customer",
+        "owner": "Lan · demo",
+        "next_action": "Người phụ trách shop kiểm tra ảnh",
+        "work_confirmed": false
+      },
+      {
+        "at": "2026-11-28T02:46:13.188003Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "resolved",
+        "reason": "Thao tác demo: người phụ trách xác nhận công việc đã giải quyết; không thực hiện hoàn tiền",
+        "action": "resolve",
+        "previous_status": "waiting_shop",
+        "owner": "Lan · demo",
+        "next_action": "Người phụ trách shop kiểm tra ảnh",
+        "work_confirmed": true
+      },
+      {
+        "at": "2026-11-28T02:46:13.226696Z",
+        "actor": "Nhân viên demo synthetic",
+        "status": "assigned",
+        "reason": "Khách bổ sung lỗi mới trong demo",
+        "action": "reopen",
+        "previous_status": "resolved",
+        "owner": "Lan · demo",
+        "next_action": "Lan đối chiếu thông tin lỗi bổ sung",
+        "work_confirmed": false
+      }
+    ],
+    "sources": [
+      {
+        "id": "shop",
+        "origin": "synthetic",
+        "locator": "data/sales/starter-v1/inputs/shop.json",
+        "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+        "observed_at": "2026-11-27T03:00:00Z"
+      },
+      {
+        "id": "orders",
+        "origin": "synthetic",
+        "locator": "data/sales/starter-v1/inputs/historical-orders.json",
+        "sha256": "ce2226b9cab8a20260959e480b142b2da38ba2ae69fedb46d86efe73bfe1b966",
+        "observed_at": "2026-11-27T03:00:00Z"
+      },
+      {
+        "id": "conversations",
+        "origin": "synthetic",
+        "locator": "data/sales/starter-v1/inputs/conversations.json",
+        "sha256": "5a8002b7ebd6cb85d683b53e55f7992a60bf81f1b0ea5eaf2eb541e0a8435824",
+        "observed_at": "2026-11-27T03:00:00Z"
+      },
+      {
+        "id": "care_source_01efa0059406d65e295c3414",
+        "origin": "synthetic",
+        "locator": "seller_desk_manual:care_demo",
+        "sha256": null,
+        "observed_at": "2026-11-28T02:46:13.057164Z"
+      }
+    ],
+    "no_refund_or_outbound_action": true
+  },
+  "gaps": [
+    {
+      "id": "gap_462c963cbfb249dcb359c16e5b76cc6b",
+      "shop_id": "shop_demo",
+      "origin": "synthetic",
+      "source_ids": [
+        "care_source_01efa0059406d65e295c3414"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "customer_id": "customer_demo_1",
+      "conversation_id": "care_demo",
+      "case_id": "case_671efa8d276d4674b2afec159c33001e",
+      "entity_type": "policy",
+      "entity_id": "returns_v1",
+      "field": "fault_evidence",
+      "question": "Cần bằng chứng lỗi nào trước khi xét?",
+      "evidence": [
+        {
+          "message_id": "care_request",
+          "start": 0,
+          "end": 75
+        }
+      ],
+      "dependency": "Quyết định quyền lợi",
+      "owner": "Lan · demo",
+      "status": "proposed",
+      "observation_ids": [
+        "s4_demo_gap"
+      ],
+      "proposed_value": null,
+      "reviewed_source_ids": [],
+      "history": [
+        {
+          "at": "2026-11-28T02:46:13.285154Z",
+          "actor": "Nhân viên demo synthetic",
+          "status": "proposed",
+          "reason": "Cần bằng chứng lỗi nào trước khi xét?"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_d4f7dabd55384aa7810cca7b77d6fa4b",
+      "shop_id": "shop_demo",
+      "origin": "synthetic",
+      "source_ids": [
+        "care_source_01efa0059406d65e295c3414"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "customer_id": "customer_demo_1",
+      "conversation_id": "care_demo",
+      "case_id": "case_671efa8d276d4674b2afec159c33001e",
+      "status": "confirmed",
+      "title": "Đối chiếu ảnh lỗi bổ sung",
+      "owner": "Lan · demo",
+      "due_at": "2026-11-29T09:00:00Z",
+      "due_window": null,
+      "timezone": "Asia/Saigon",
+      "internal_only": true,
+      "evidence": [
+        {
+          "message_id": "care_request",
+          "start": 0,
+          "end": 75
+        }
+      ],
+      "confirmed_by": "Nhân viên demo synthetic",
+      "confirmed_at": "2026-11-28T02:46:13.315402Z",
+      "source_kind": "manual_internal",
+      "history": [
+        {
+          "action": "manual_create",
+          "at": "2026-11-28T02:46:13.315402+00:00",
+          "actor": "Nhân viên demo synthetic"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-27T07:30:12.584309+07:00",
+  "local_links_checked": 210,
+  "link_errors": [],
+  "source_hash_errors": [],
+  "live_http_statuses": {
+    "/": 200,
+    "/promotions": 200,
+    "/assets/sales.js": 200,
+    "/assets/sales.css": 200,
+    "/ready": 200,
+    "/health": 200
+  },
+  "app_version": "0.3.0",
+  "sales_home_served": true,
+  "public_url": null,
+  "document_sha256": {
+    "HANDOFF.md": "ed30a6de20b32cae603adec58d6645d0542d222a75270ef07ec16b4a497b9550",
+    "README.md": "a1a9967cb945f3e112de27e7a2f6091ede5f8a02de457fbe61bbd5bbffa52372",
+    "topic/sales-local-implementation.md": "2bd6bc3865992e937435dd509d5692ee3c2b022b5dafc154f45b0d03fb283743",
+    "topic/sales-assistant.md": "0022421e562371cd397286446e6ee4571d02097782297c07ad4d6a67e2c5296d",
+    "topic/sales-feature-spec.md": "08a260ab5ac741086d2beac04f3785eb8527a8202b033e09c4997905214a03e8",
+    "topic/execution-plan.md": "fcc5a4fa373528858a45683df031db116974d786e1c53dd737756ac07971e4e4",
+    "topic/submission-checklist.md": "4f662deb46fc3ced83791b688c136b76097004f285187bf71bdd7f25f82aba58"
+  }
+}

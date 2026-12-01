@@ -1,0 +1,17 @@
+{
+  "old_package_version": "promotion-0.1.0-m6m7-prep.1",
+  "old_scope": "promotion verifier, superseded by Sales",
+  "reusable": [
+    "font/layout helpers after revalidation",
+    "license inventory with Sales additions",
+    "backup/replay utilities"
+  ],
+  "not_usable_as_Sales_submission": [
+    "old promotion guide",
+    "old promotion slides",
+    "old source archive and manifest",
+    "no real MP4"
+  ],
+  "old_files_untouched": true,
+  "new_destination": "output/sales-s7"
+}

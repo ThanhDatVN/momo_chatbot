@@ -1,0 +1,31 @@
+{
+  "ui_revision": "sales-experience-0.1",
+  "passed": true,
+  "kind": "jsdom_actual_HTTP_synthetic_not_human_or_visual_QA",
+  "scenarios": {
+    "stylesheet_served_and_accessible_controls_have_unique_ids": true,
+    "explicit_synthetic_catalog": true,
+    "home_uses_real_workspace_counts_and_explicit_checklist": true,
+    "scenario_fills_draft_without_calling_model_and_can_undo": true,
+    "template_undo_preserves_subsequent_user_edits": true,
+    "accent_insensitive_search_and_missing_data_filter": true,
+    "comparison_keeps_unknowns_and_restores_focus": true,
+    "customer_created_without_invented_contact_consent": true,
+    "catalog_recommendation_and_budget": true,
+    "advice_to_followup_is_manual_not_a_created_promise": true,
+    "server_priced_draft_order_no_payment": true,
+    "internal_followup_can_be_completed": true,
+    "missing_policy_kept_unknown_no_refund_promise": true,
+    "human_can_edit_reply_without_overwriting_original": true,
+    "catalog_change_stales_advice_preserves_order_snapshot": true,
+    "reload_restores_records_and_unsaved_text": true,
+    "overdue_tasks_and_home_queue_use_actual_saved_tasks": true,
+    "comparison_limit_is_three_and_does_not_drop_existing_choices": true,
+    "zero_price_is_known_and_cart_add_respects_known_stock": true,
+    "catalog_shortcut_focuses_search": true,
+    "private_export_without_access_token": true
+  },
+  "requests": 13,
+  "client_errors": [],
+  "real_model_calls": 0
+}

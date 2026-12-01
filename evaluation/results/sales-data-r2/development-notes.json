@@ -1,0 +1,6 @@
+{
+  "initial_focused_tests": "12 API +10 DOM pass after correcting one test expectation",
+  "test_expectation_correction": "A quote draft is not a purchase. Care uses draft_reference_only/current_reference, while immutable quote_snapshot retains the previous policy text. No production behavior changed to satisfy the incorrect purchase-policy assertion.",
+  "source_changed_during_acceptance": false,
+  "previous_archives_rebuilt": false
+}

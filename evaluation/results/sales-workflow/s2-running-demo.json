@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-28T01:15:06.324523+07:00",
+  "demo_url": "http://127.0.0.1:53833/sales-consult",
+  "ready": true,
+  "authenticated_state_readback": true,
+  "conversation_id": "conv_e00d39ce5f964231ae84875f1ce7e5e5",
+  "profile_revision": 1,
+  "state": "ready_for_quote",
+  "choices": 3,
+  "payable_remains_unknown": true,
+  "exact_original_s1_receipt_replayed_on_disposable_copy_without_change": true,
+  "user_and_s1_files_unchanged_since_task_start": true,
+  "read_only_existing_server_status": {
+    "user": 200,
+    "s1": 200
+  },
+  "real_model_calls": 0,
+  "actual_api_charge_microusd": 0
+}

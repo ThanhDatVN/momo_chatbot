@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scenarios": {
+    "enable_lost_response_recovers_new_owner_and_disables_shared_key": true,
+    "manager_can_edit_but_cannot_approve": true,
+    "reviewer_approval_is_bound_to_provisioned_identity": true,
+    "seller_can_record_conversation_but_not_manage_data_or_review": true,
+    "owner_revocation_blocks_existing_member_key": true,
+    "switching_credentials_does_not_display_previous_owners_handoff": true,
+    "owner_rotation_lost_response_recovers_using_replacement_key": true,
+    "definitive_rejection_can_be_corrected_without_discarding_unknown_commits": true
+  },
+  "real_model_calls": 0,
+  "visual_browser_qa": false,
+  "real_identity_verification": false
+}

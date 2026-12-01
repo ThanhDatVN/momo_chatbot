@@ -1,0 +1,194 @@
+[
+  {
+    "client_key": "charger_c20_a",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Sạc mẫu C20 A",
+      "price_vnd": 220000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 8
+    }
+  },
+  {
+    "client_key": "charger_c20_b",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Sạc mẫu C20 B",
+      "price_vnd": 200000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 4
+    }
+  },
+  {
+    "client_key": "charger_c30",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Sạc mẫu C30",
+      "price_vnd": 280000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 3
+    }
+  },
+  {
+    "client_key": "charger_a",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Sạc mẫu cổng A",
+      "price_vnd": 99000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 6
+    }
+  },
+  {
+    "client_key": "cable_cc",
+    "product": {
+      "active": true,
+      "category": "cable",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Cáp mẫu C–C",
+      "price_vnd": 110000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 10
+    }
+  },
+  {
+    "client_key": "cable_cl",
+    "product": {
+      "active": true,
+      "category": "cable",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Cáp mẫu C–Lightning",
+      "price_vnd": 99000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 6
+    }
+  },
+  {
+    "client_key": "cable_fraction",
+    "product": {
+      "active": true,
+      "category": "cable",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Cáp mẫu giá lẻ",
+      "price_vnd": 100005,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 7
+    }
+  },
+  {
+    "client_key": "cable_unknown",
+    "product": {
+      "active": true,
+      "category": "cable",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Cáp mẫu thiếu thông số",
+      "price_vnd": 29000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 4
+    }
+  },
+  {
+    "client_key": "charger_price_unknown",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Sạc mẫu chờ báo giá",
+      "price_vnd": null,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 2
+    }
+  },
+  {
+    "client_key": "charger_sold_out",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Sạc mẫu hết hàng",
+      "price_vnd": 150000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 0
+    }
+  },
+  {
+    "client_key": "charger_stock_unknown",
+    "product": {
+      "active": true,
+      "category": "charger",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Sạc mẫu chưa xác nhận tồn",
+      "price_vnd": 180000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": null
+    }
+  },
+  {
+    "client_key": "battery",
+    "product": {
+      "active": true,
+      "category": "battery",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Pin dự phòng mẫu",
+      "price_vnd": 300000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 3
+    }
+  },
+  {
+    "client_key": "case_13",
+    "product": {
+      "active": true,
+      "category": "case",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Ốp mẫu cho thiết bị L",
+      "price_vnd": 20000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 8
+    }
+  },
+  {
+    "client_key": "case_15",
+    "product": {
+      "active": true,
+      "category": "case",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Ốp mẫu cho thiết bị C",
+      "price_vnd": 20000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 8
+    }
+  },
+  {
+    "client_key": "protector",
+    "product": {
+      "active": true,
+      "category": "accessory",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Miếng bảo vệ mẫu",
+      "price_vnd": 15000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 9
+    }
+  },
+  {
+    "client_key": "inactive",
+    "product": {
+      "active": false,
+      "category": "accessory",
+      "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+      "name": "Phụ kiện mẫu ngừng bán",
+      "price_vnd": 19000,
+      "source_note": "SYNTHETIC: chỉ kiểm thử, không phải sản phẩm/giá/tồn thực.",
+      "stock": 5
+    }
+  }
+]

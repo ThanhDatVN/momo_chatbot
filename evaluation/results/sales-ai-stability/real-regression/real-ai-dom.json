@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "model": "qwen3:4b",
+  "real_local_calls": 2,
+  "need_extraction_mode": "ai",
+  "need_calls": [
+    {
+      "id": "call_4c65e2aa272d4500934e992709c3a9e5",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "a1a041218f795c26650586d17f48f8b57e0a22776c944db8958e3642dbb7d1c0",
+      "status": "success",
+      "latency_ms": 13305,
+      "input_tokens": 490,
+      "output_tokens": 210,
+      "charge_microusd": 0,
+      "usage_known": true
+    }
+  ],
+  "word_budget_vnd": 200000,
+  "model_result": true,
+  "call": {
+    "id": "call_cf7ce5307347497db19e82dea340e487",
+    "provider": "ollama",
+    "model": "qwen3:4b",
+    "model_result": true,
+    "prompt_hash": "7f00aa245c9fced8b6993f9c721e175c034e79ee55d66fd530199114b33eaf79",
+    "status": "sales_ai_success",
+    "latency_ms": 9576,
+    "input_tokens": 1333,
+    "output_tokens": 110,
+    "charge_microusd": 0,
+    "usage_known": true
+  },
+  "timing": {
+    "load_ms": 8,
+    "prompt_ms": 1289,
+    "generation_ms": 7009
+  },
+  "summary": "Khách cần ốp cho thiết bị mẫu C, ngân sách tối đa 200.000 VND/món, ưu tiên dễ bỏ túi. Hệ thống có sản phẩm giả lập cho kiểm thử.",
+  "reply": "Shop có lựa chọn để bạn tham khảo trong phần sản phẩm. Mình cần đối chiếu dữ kiện và lập báo giá trước khi xác nhận.",
+  "citations": [
+    "c3"
+  ],
+  "source_count": 8,
+  "preview_kept_business_exact": true,
+  "explicit_review_before_copy": true,
+  "no_outbound_message": true,
+  "paid_api_calls": 0,
+  "visual_browser_qa": false,
+  "limit": "One synthetic UI journey with an actual local model; not human review or business response quality acceptance."
+}

@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:52090/sales-consult",
+  "pid": 8888,
+  "statuses": {
+    "/sales-consult": 200,
+    "/assets/sales-consult.css": 200,
+    "/assets/sales-shell.css": 200,
+    "/assets/sales-ai.css": 200,
+    "/assets/sales-workspace.js": 200,
+    "/assets/sales-consult.js": 200,
+    "/assets/sales-quotes.js": 200,
+    "/assets/sales-scenarios.js": 200,
+    "/assets/sales-journey.js": 200,
+    "/assets/sales-ai.js": 200,
+    "/ready": 200,
+    "/api/workspace": 200,
+    "/api/sales-ai/status": 200
+  },
+  "served_assets_match_source": {
+    "/assets/sales-consult.css": true,
+    "/assets/sales-shell.css": true,
+    "/assets/sales-ai.css": true,
+    "/assets/sales-workspace.js": true,
+    "/assets/sales-consult.js": true,
+    "/assets/sales-quotes.js": true,
+    "/assets/sales-scenarios.js": true,
+    "/assets/sales-journey.js": true,
+    "/assets/sales-ai.js": true
+  },
+  "model_status": {
+    "configured": true,
+    "provider": "ollama",
+    "model": "qwen3:4b",
+    "local_only": true,
+    "ready": true,
+    "reason": null,
+    "expected_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "model_result": true,
+    "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+  },
+  "sales_ai_configured": true,
+  "unauthorized_status": 404,
+  "database_verification": {
+    "format": "sales-runtime-verification-1",
+    "integrity": "ok",
+    "projects": 0,
+    "sales_workspaces": 0,
+    "legacy_sales_workspaces": 0,
+    "other_projects": 0,
+    "authorization_joins": "ok",
+    "sales_graphs": "ok",
+    "http_quota_buckets": 2,
+    "charged_or_reserved_microusd": 0,
+    "managed_workspaces": 0,
+    "history_entries": 0,
+    "history_chains": 0,
+    "ai_requests": 0
+  },
+  "visual_browser_qa": false
+}

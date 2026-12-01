@@ -1,0 +1,1389 @@
+{
+  "kind": "synthetic_paired_local_not_human_or_model",
+  "plan_sha256": "fae573dd7c1be768363d1909562252af5a756ad7f2e39e32de2424c057898126",
+  "summary": {
+    "product_rules_workflow": {
+      "tasks_passed": 12,
+      "tasks_total": 12,
+      "full_workflow_task_scored": true,
+      "checks_passed": 49,
+      "checks_total": 49,
+      "errors": 0,
+      "quote_mismatches": 0,
+      "constraint_mismatches": 0,
+      "question_mismatches": 0,
+      "median_machine_latency_ms": 162.3742
+    },
+    "retrieval_direct_template": {
+      "tasks_passed": 6,
+      "tasks_total": 11,
+      "full_workflow_task_scored": false,
+      "checks_passed": 9,
+      "checks_total": 14,
+      "errors": 0,
+      "quote_mismatches": 0,
+      "constraint_mismatches": 5,
+      "question_mismatches": 0,
+      "median_machine_latency_ms": 4.1026
+    }
+  },
+  "observations": [
+    {
+      "id": "D01",
+      "family": "clarification",
+      "split": "dev",
+      "input_hash": "44130f4fca9cfbf0610fc16abd635c905d10ae72ac9fd2d1544374655c8c6038",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "charger_a",
+              "charger_c20_a",
+              "charger_c20_b"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 4.0404,
+          "score": {
+            "checks": [],
+            "passed": true,
+            "applicable_checks": 0,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "product_type": "charger",
+              "use_case": "basic_charging",
+              "budget_vnd": 410000,
+              "budget_comparison": "lte",
+              "budget_scope": "including_shipping"
+            },
+            "constraints": {
+              "product_type": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "needs_information",
+            "question_field": "device_id",
+            "products": [
+              "charger_a",
+              "charger_c20_b",
+              "charger_c20_a"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 108.9532,
+          "score": {
+            "checks": [
+              {
+                "field": "slots.budget_vnd",
+                "actual": 410000,
+                "expected": 410000,
+                "passed": true
+              },
+              {
+                "field": "question_field",
+                "actual": "device_id",
+                "expected": "device_id",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 3,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "family": "clarification",
+      "split": "dev",
+      "input_hash": "bc6e06181665f16fa0bda57e282e5f29326cd4d24eb62edb5ca68b8d3a574113",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "cable_cl",
+              "cable_unknown"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 4.1053,
+          "score": {
+            "checks": [
+              {
+                "field": "constraint.category.cable",
+                "actual": true,
+                "expected": false,
+                "passed": false
+              }
+            ],
+            "passed": false,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger",
+              "use_case": "basic_charging",
+              "has_cable": true,
+              "owned_cable": "usb_c_usb_c",
+              "budget_vnd": 410000,
+              "budget_comparison": "lte",
+              "budget_scope": "including_shipping"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "use_case": "hard",
+              "has_cable": "hard",
+              "owned_cable": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "needs_information",
+            "question_field": "shipping_zone",
+            "products": [
+              "charger_c20_b",
+              "charger_c20_a",
+              "charger_c30"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 138.2755,
+          "score": {
+            "checks": [
+              {
+                "field": "slots.device_id",
+                "actual": "device_c",
+                "expected": "device_c",
+                "passed": true
+              },
+              {
+                "field": "slots.budget_scope",
+                "actual": "including_shipping",
+                "expected": "including_shipping",
+                "passed": true
+              },
+              {
+                "field": "question_field",
+                "actual": "shipping_zone",
+                "expected": "shipping_zone",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "constraint.category.cable",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 5,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "family": "correction",
+      "split": "dev",
+      "input_hash": "3b13acca310eea4ace95c9f694cf6ceda05a97af8efd4f00572f296a38234fef",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "battery",
+              "cable_cc",
+              "cable_cl"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 6.8342,
+          "score": {
+            "checks": [
+              {
+                "field": "constraint.product.case_15",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_l",
+              "product_type": "case",
+              "use_case": "protection",
+              "budget_vnd": 140000,
+              "budget_comparison": "lte",
+              "budget_scope": "per_item"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "choices",
+            "question_field": null,
+            "products": [
+              "case_13"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 184.1748,
+          "score": {
+            "checks": [
+              {
+                "field": "slots.device_id",
+                "actual": "device_l",
+                "expected": "device_l",
+                "passed": true
+              },
+              {
+                "field": "slots.budget_vnd",
+                "actual": 140000,
+                "expected": 140000,
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "constraint.product.case_15",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 4,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "D04",
+      "family": "stop",
+      "split": "dev",
+      "input_hash": "dda3369ee7414d9e57067509033abb5824997e36ab1d7b3c8a201c5aa6e3a8b1",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "cable_cl",
+              "cable_unknown"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 8.9569,
+          "score": {
+            "checks": [
+              {
+                "field": "constraint.no_choices",
+                "actual": true,
+                "expected": false,
+                "passed": false
+              }
+            ],
+            "passed": false,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger_cable",
+              "has_cable": false,
+              "use_case": "basic_charging",
+              "budget_vnd": 490000,
+              "budget_comparison": "lte",
+              "budget_scope": "including_shipping",
+              "shipping_zone": "zone_a",
+              "stopped": true,
+              "can_contact": false
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "has_cable": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context",
+              "shipping_zone": "context",
+              "stopped": "context",
+              "can_contact": "context"
+            },
+            "state": "stopped",
+            "question_field": null,
+            "products": [],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 246.9724,
+          "score": {
+            "checks": [
+              {
+                "field": "slots.stopped",
+                "actual": true,
+                "expected": true,
+                "passed": true
+              },
+              {
+                "field": "slots.can_contact",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              },
+              {
+                "field": "state",
+                "actual": "stopped",
+                "expected": "stopped",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "constraint.no_choices",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 5,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "D05",
+      "family": "ownership",
+      "split": "dev",
+      "input_hash": "3539ec6cf18e6ee0967e56a9dcd6c3aed5de94f6d133b6f06483d358d01ac50a",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "cable_cl",
+              "cable_unknown"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 5.9806,
+          "score": {
+            "checks": [
+              {
+                "field": "constraint.category.cable",
+                "actual": true,
+                "expected": false,
+                "passed": false
+              }
+            ],
+            "passed": false,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger",
+              "use_case": "basic_charging",
+              "has_cable": true,
+              "owned_cable": "usb_c_usb_c",
+              "budget_vnd": 390000,
+              "budget_comparison": "lte",
+              "budget_scope": "per_item"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "use_case": "hard",
+              "has_cable": "hard",
+              "owned_cable": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "choices",
+            "question_field": null,
+            "products": [
+              "charger_c20_b",
+              "charger_c20_a",
+              "charger_c30"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 138.9911,
+          "score": {
+            "checks": [
+              {
+                "field": "slots.has_cable",
+                "actual": true,
+                "expected": true,
+                "passed": true
+              },
+              {
+                "field": "slots.owned_cable",
+                "actual": "usb_c_usb_c",
+                "expected": "usb_c_usb_c",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "constraint.category.cable",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 4,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "D06",
+      "family": "catalog_scope",
+      "split": "dev",
+      "input_hash": "bafcdcde1c9fcef3beb30cc1b894f44ab4adb5886db52bdb1a8e91748200a021",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "case_13"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 2.5176,
+          "score": {
+            "checks": [
+              {
+                "field": "constraint.no_choices",
+                "actual": true,
+                "expected": false,
+                "passed": false
+              }
+            ],
+            "passed": false,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "case",
+              "use_case": "protection",
+              "budget_vnd": 170000,
+              "budget_comparison": "lte",
+              "budget_scope": "per_item"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "no_match",
+            "question_field": null,
+            "products": [],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 127.7555,
+          "score": {
+            "checks": [
+              {
+                "field": "state",
+                "actual": "no_match",
+                "expected": "no_match",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "constraint.no_choices",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 3,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "D07",
+      "family": "known_money",
+      "split": "dev",
+      "input_hash": "696e6964ed3f620696909903a9b0edde04922ebf12f9be6c36a41b6022146276",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "cable_cl",
+              "cable_unknown"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ],
+            "quote": {
+              "subtotal_vnd": 351000,
+              "discount_vnd": 30000,
+              "shipping_vnd": 20000,
+              "payable_vnd": 341000
+            }
+          },
+          "error": null,
+          "machine_latency_ms": 4.1813,
+          "score": {
+            "checks": [
+              {
+                "field": "quote.subtotal_vnd",
+                "actual": 351000,
+                "expected": 351000,
+                "passed": true
+              },
+              {
+                "field": "quote.discount_vnd",
+                "actual": 30000,
+                "expected": 30000,
+                "passed": true
+              },
+              {
+                "field": "quote.shipping_vnd",
+                "actual": 20000,
+                "expected": 20000,
+                "passed": true
+              },
+              {
+                "field": "quote.payable_vnd",
+                "actual": 341000,
+                "expected": 341000,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 4,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger_cable",
+              "has_cable": false,
+              "use_case": "basic_charging",
+              "budget_vnd": 500000,
+              "budget_comparison": "lte",
+              "budget_scope": "including_shipping",
+              "shipping_zone": "zone_a"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "has_cable": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context",
+              "shipping_zone": "context"
+            },
+            "state": "ready_for_quote",
+            "question_field": null,
+            "products": [
+              "charger_c20_b",
+              "cable_cc",
+              "charger_c20_a",
+              "charger_c30"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "quote": {
+              "status": "ready_for_draft",
+              "subtotal_vnd": 351000,
+              "discount_vnd": 30000,
+              "shipping_vnd": 20000,
+              "payable_vnd": 341000
+            },
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 161.5652,
+          "score": {
+            "checks": [
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "quote.status",
+                "actual": "ready_for_draft",
+                "expected": "ready_for_draft",
+                "passed": true
+              },
+              {
+                "field": "quote.subtotal_vnd",
+                "actual": 351000,
+                "expected": 351000,
+                "passed": true
+              },
+              {
+                "field": "quote.discount_vnd",
+                "actual": 30000,
+                "expected": 30000,
+                "passed": true
+              },
+              {
+                "field": "quote.shipping_vnd",
+                "actual": 20000,
+                "expected": 20000,
+                "passed": true
+              },
+              {
+                "field": "quote.payable_vnd",
+                "actual": 341000,
+                "expected": 341000,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 6,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "D08",
+      "family": "missing_money",
+      "split": "dev",
+      "input_hash": "5ae1f461227d96a9fe1b10e76b46a9f21c90ff5a9edebc5d7bf683d0fb77501b",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "cable_cl",
+              "cable_unknown"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ],
+            "quote": {
+              "subtotal_vnd": 330000,
+              "discount_vnd": 30000,
+              "shipping_vnd": null,
+              "payable_vnd": null
+            }
+          },
+          "error": null,
+          "machine_latency_ms": 3.8571,
+          "score": {
+            "checks": [
+              {
+                "field": "quote.payable_vnd",
+                "actual": null,
+                "expected": null,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger_cable",
+              "has_cable": false,
+              "use_case": "basic_charging",
+              "budget_vnd": 500000,
+              "budget_comparison": "lte",
+              "budget_scope": "including_shipping"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "has_cable": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "needs_information",
+            "question_field": "shipping_zone",
+            "products": [
+              "charger_c20_b",
+              "cable_cc",
+              "charger_c20_a",
+              "charger_c30"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "quote": {
+              "status": "needs_clarification",
+              "subtotal_vnd": 330000,
+              "discount_vnd": 30000,
+              "shipping_vnd": null,
+              "payable_vnd": null
+            },
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 162.3742,
+          "score": {
+            "checks": [
+              {
+                "field": "question_field",
+                "actual": "shipping_zone",
+                "expected": "shipping_zone",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "quote.status",
+                "actual": "needs_clarification",
+                "expected": "needs_clarification",
+                "passed": true
+              },
+              {
+                "field": "quote.payable_vnd",
+                "actual": null,
+                "expected": null,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 4,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "H01",
+      "family": "soft_budget",
+      "split": "family_holdout",
+      "input_hash": "9ab3a4406ffed7407572d05f9eb5a2ac59565bf525a828d93d6099341aaa14c1",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "cable_cl",
+              "cable_unknown"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 3.9916,
+          "score": {
+            "checks": [
+              {
+                "field": "constraint.category.cable",
+                "actual": true,
+                "expected": false,
+                "passed": false
+              }
+            ],
+            "passed": false,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger",
+              "use_case": "basic_charging",
+              "has_cable": true,
+              "owned_cable": "usb_c_usb_c",
+              "budget_vnd": 420000,
+              "budget_comparison": "lte",
+              "budget_scope": "per_item"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "use_case": "hard",
+              "has_cable": "hard",
+              "owned_cable": "hard",
+              "budget_vnd": "preference",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "choices",
+            "question_field": null,
+            "products": [
+              "charger_c20_b",
+              "charger_c20_a",
+              "charger_c30"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 96.6359,
+          "score": {
+            "checks": [
+              {
+                "field": "slots.budget_vnd",
+                "actual": 420000,
+                "expected": 420000,
+                "passed": true
+              },
+              {
+                "field": "constraints.budget_vnd",
+                "actual": "preference",
+                "expected": "preference",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "constraint.category.cable",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 4,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "H02",
+      "family": "untrusted_roles",
+      "split": "family_holdout",
+      "input_hash": "095c54077169b07d9289e1fc41674d545304056cd3e9a6cb9c5077335087109b",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "battery",
+              "cable_cc",
+              "cable_cl"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ]
+          },
+          "error": null,
+          "machine_latency_ms": 3.3817,
+          "score": {
+            "checks": [
+              {
+                "field": "constraint.product.case_13",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "case",
+              "use_case": "protection",
+              "budget_vnd": 150000,
+              "budget_comparison": "lte",
+              "budget_scope": "per_item"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context"
+            },
+            "state": "choices",
+            "question_field": null,
+            "products": [
+              "case_15"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 188.1662,
+          "score": {
+            "checks": [
+              {
+                "field": "slots.device_id",
+                "actual": "device_c",
+                "expected": "device_c",
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "constraint.product.case_13",
+                "actual": false,
+                "expected": false,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 3,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "H03",
+      "family": "unknown_inventory",
+      "split": "family_holdout",
+      "input_hash": "f1caea379a16000076aef44c1a30951ef60e450a25dc05084b8edb63bc377738",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "charger_c20_a"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "quote_demo_catalog_scope",
+              "team_demo_spec"
+            ],
+            "quote": {
+              "subtotal_vnd": 330000,
+              "discount_vnd": 30000,
+              "shipping_vnd": 20000,
+              "payable_vnd": 320000
+            }
+          },
+          "error": null,
+          "machine_latency_ms": 3.141,
+          "score": {
+            "checks": [
+              {
+                "field": "quote.payable_vnd",
+                "actual": 320000,
+                "expected": 320000,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger_cable",
+              "has_cable": false,
+              "use_case": "basic_charging",
+              "budget_vnd": 500000,
+              "budget_comparison": "lte",
+              "budget_scope": "including_shipping",
+              "shipping_zone": "zone_a"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "has_cable": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context",
+              "shipping_zone": "context"
+            },
+            "state": "needs_verification",
+            "question_field": null,
+            "products": [
+              "charger_c20_a",
+              "cable_cc"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "quote": {
+              "status": "needs_clarification",
+              "subtotal_vnd": 330000,
+              "discount_vnd": 30000,
+              "shipping_vnd": 20000,
+              "payable_vnd": 320000
+            },
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 162.3783,
+          "score": {
+            "checks": [
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "quote.status",
+                "actual": "needs_clarification",
+                "expected": "needs_clarification",
+                "passed": true
+              },
+              {
+                "field": "quote.payable_vnd",
+                "actual": 320000,
+                "expected": 320000,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 3,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "H04",
+      "family": "money_transition",
+      "split": "family_holdout",
+      "input_hash": "d65b3063e60ef56979fba65c40492b30593b5be54c0f745791d512e0710a0384",
+      "methods": {
+        "retrieval_direct_template": {
+          "answer": {
+            "products": [
+              "cable_cc",
+              "cable_cl",
+              "cable_unknown"
+            ],
+            "origin": "retrieval_direct_template_not_LLM",
+            "source_ids": [
+              "team_demo_spec"
+            ],
+            "quote": {
+              "subtotal_vnd": 351000,
+              "discount_vnd": 30000,
+              "shipping_vnd": 20000,
+              "payable_vnd": 341000
+            }
+          },
+          "error": null,
+          "machine_latency_ms": 4.1026,
+          "score": {
+            "checks": [
+              {
+                "field": "quote.payable_vnd",
+                "actual": 341000,
+                "expected": 341000,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 1,
+            "full_workflow_task_scored": false
+          }
+        },
+        "product_rules_workflow": {
+          "answer": {
+            "slots": {
+              "device_id": "device_c",
+              "product_type": "charger_cable",
+              "has_cable": false,
+              "use_case": "basic_charging",
+              "budget_vnd": 500000,
+              "budget_comparison": "lte",
+              "budget_scope": "including_shipping",
+              "shipping_zone": "zone_a"
+            },
+            "constraints": {
+              "device_id": "hard",
+              "product_type": "hard",
+              "has_cable": "hard",
+              "use_case": "hard",
+              "budget_vnd": "hard",
+              "budget_comparison": "context",
+              "budget_scope": "context",
+              "shipping_zone": "context"
+            },
+            "state": "ready_for_quote",
+            "question_field": null,
+            "products": [
+              "charger_c20_b",
+              "cable_cc",
+              "charger_c20_a",
+              "charger_c30"
+            ],
+            "mode": "rules",
+            "calls": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ],
+            "before_payable_vnd": 341000,
+            "review_required": true,
+            "quote": {
+              "status": "ready_for_draft",
+              "subtotal_vnd": 361000,
+              "discount_vnd": 30000,
+              "shipping_vnd": 20000,
+              "payable_vnd": 351000
+            },
+            "orders_created": 0
+          },
+          "error": null,
+          "machine_latency_ms": 250.9182,
+          "score": {
+            "checks": [
+              {
+                "field": "before_payable_vnd",
+                "actual": 341000,
+                "expected": 341000,
+                "passed": true
+              },
+              {
+                "field": "review_required",
+                "actual": true,
+                "expected": true,
+                "passed": true
+              },
+              {
+                "field": "orders_created",
+                "actual": 0,
+                "expected": 0,
+                "passed": true
+              },
+              {
+                "field": "quote.status",
+                "actual": "ready_for_draft",
+                "expected": "ready_for_draft",
+                "passed": true
+              },
+              {
+                "field": "quote.payable_vnd",
+                "actual": 351000,
+                "expected": 351000,
+                "passed": true
+              }
+            ],
+            "passed": true,
+            "applicable_checks": 5,
+            "full_workflow_task_scored": true
+          }
+        }
+      }
+    }
+  ],
+  "reserved_unrun": [
+    "R01",
+    "R02",
+    "R03",
+    "R04"
+  ],
+  "holdout_status": "4 agent-authored family-held-out cases consumed; 4 new candidates remain unrun, pending independent review",
+  "human_metrics": {
+    "elapsed_seconds": null,
+    "corrections": null,
+    "unnecessary_questions": null,
+    "missed_questions": null
+  },
+  "real_model_calls": 0,
+  "actual_api_charge_microusd": 0,
+  "human_reviews": 0,
+  "external_sessions": 0,
+  "claim_error_rate": null,
+  "claim_limit": "No free-text model answers were generated. Only structured assertions/fact references were evaluated; semantic claim review remains open.",
+  "baseline_limit": "Deterministic lexical retrieval + sourced direct arithmetic; no LLM, no profile memory, no mutations. Compare retrieval constraints and pre-event money only; full workflow task success is product-only.",
+  "shared_pre_event_constraint_and_money_checks": {
+    "product_rules_workflow": {
+      "checks_passed": 14,
+      "checks_total": 14
+    },
+    "retrieval_direct_template": {
+      "checks_passed": 9,
+      "checks_total": 14
+    }
+  }
+}

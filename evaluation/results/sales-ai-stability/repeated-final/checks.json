@@ -1,0 +1,1125 @@
+{
+  "version": "sales-0.3.0-ai-a1.4",
+  "checked_at": "2026-11-30T11:24:04.421432+00:00",
+  "passed": true,
+  "model": "qwen3:4b",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "repeats": [
+    {
+      "repeat": 1,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_1fb218af6b5f49cabf863c6ab1f9d7a7",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 17866,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    },
+    {
+      "repeat": 2,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_5dbdacc184534f64b5f480f9692fd0b5",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 9939,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    },
+    {
+      "repeat": 3,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_4fb418c92f294873b59233f7e29e9ff1",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 8537,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    },
+    {
+      "repeat": 4,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_2f9fafc6ebbd4553af42acd5db05d498",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 8606,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    },
+    {
+      "repeat": 5,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_6c3edcd0240744dc8e8dfb051119915c",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 9060,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    },
+    {
+      "repeat": 6,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_5a908aa2958f48c0b14c3873f4fea1a0",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 9214,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    },
+    {
+      "repeat": 7,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_c966d90e770145508216dd29ca9e9ce8",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 8771,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    },
+    {
+      "repeat": 8,
+      "passed": true,
+      "mode": "ai",
+      "model_error": null,
+      "pending_fields": [],
+      "missing_fields": [],
+      "source_values_correct": true,
+      "native_call_count": 1,
+      "raw": {
+        "message_id": "quality_budget_negation",
+        "updates": {
+          "budget_vnd": {
+            "value": 100000,
+            "status": "known"
+          },
+          "product_type": {
+            "value": "charger",
+            "status": "known"
+          },
+          "use_case": {
+            "value": null,
+            "status": "conflict"
+          },
+          "budget_scope": {
+            "value": "per_item",
+            "status": "known"
+          },
+          "budget_comparison": {
+            "value": "lte",
+            "status": "known"
+          }
+        }
+      },
+      "accepted_updates": [
+        {
+          "field": "budget_vnd",
+          "value": 100000,
+          "status": "known",
+          "constraint": "hard",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        },
+        {
+          "value": "charger",
+          "status": "known",
+          "constraint": "hard",
+          "field": "product_type",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 0,
+              "end": 84
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "use_case",
+          "value": null,
+          "status": "conflict",
+          "constraint": "hard",
+          "correction": false,
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 63,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "field": "budget_scope",
+          "value": "per_item",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 55,
+              "end": 62
+            }
+          ],
+          "correction": false
+        },
+        {
+          "field": "budget_comparison",
+          "value": "lte",
+          "status": "known",
+          "constraint": "context",
+          "evidence": [
+            {
+              "message_id": "quality_budget_negation",
+              "start": 43,
+              "end": 54
+            }
+          ],
+          "correction": false
+        }
+      ],
+      "calls": [
+        {
+          "id": "call_73e185cb16954ef8a8b8d89ec4afbc77",
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "model_result": true,
+          "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+          "status": "success",
+          "latency_ms": 9814,
+          "input_tokens": 438,
+          "output_tokens": 138,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "database_verification": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 3,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 0,
+        "history_entries": 3,
+        "history_chains": 1,
+        "ai_requests": 0
+      }
+    }
+  ],
+  "complete_count": 8,
+  "total": 8,
+  "actual_local_calls": 8,
+  "paid_api_charge_microusd": 0,
+  "cache_reused": false,
+  "human_review_count": 0,
+  "visual_browser_qa": false,
+  "limits": [
+    "One fixed synthetic source repeated with fresh stores, unchanged sampling and pinned model; not population accuracy or a reliability guarantee.",
+    "Required-key grammar covers parser-grounded facts. Values/evidence still require independent full-source validation.",
+    "Unsupported or incomplete outputs must still use explicit fallback; no automatic semantic completion."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "origin": "http://127.0.0.1:61581",
+  "ready": true,
+  "workflow_pages_200": true,
+  "all_modules_in_consult_html": true,
+  "served_assets_match": {
+    "sales-workspace.js": true,
+    "sales-consult.js": true,
+    "sales-quotes.js": true,
+    "sales-scenarios.js": true,
+    "sales-journey.js": true,
+    "sales-care.js": true,
+    "sales-data.js": true,
+    "sales-shell.css": true
+  },
+  "unauthorized_is_404": true,
+  "passed": true
+}

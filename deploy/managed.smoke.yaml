@@ -1,0 +1,18 @@
+name: momo-managed-smoke
+services:
+  app:
+    image: momo-managed:contest
+    build:
+      context: ..
+      dockerfile: Dockerfile.managed
+    init: true
+    restart: unless-stopped
+    ports: ["127.0.0.1:62301:8000"]
+    volumes: [state:/state]
+    mem_limit: 7g
+    cpus: 4
+    stop_grace_period: 60s
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+volumes:
+  state:

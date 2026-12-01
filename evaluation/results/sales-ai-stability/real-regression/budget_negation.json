@@ -1,0 +1,319 @@
+{
+  "case": "budget_negation",
+  "text": "Củ sạc đang xem giá 350k nhưng tôi chỉ chi tối đa 100k mỗi món, không cần sạc nhanh.",
+  "expected_slots": {
+    "budget_vnd": 100000,
+    "budget_scope": "per_item"
+  },
+  "expected_constraints": {},
+  "expected_statuses": {},
+  "expected_slots_correct": true,
+  "extraction_mode": "ai",
+  "model_error": null,
+  "extraction_required": true,
+  "extraction_passed": true,
+  "slots": {
+    "product_type": {
+      "value": "charger",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 0,
+          "end": 84
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "use_case": {
+      "value": null,
+      "status": "conflict",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 63,
+          "end": 83
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": 100000,
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 43,
+          "end": 54
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_comparison": {
+      "value": "lte",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 43,
+          "end": 54
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_scope": {
+      "value": "per_item",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 55,
+          "end": 62
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [
+    {
+      "id": "call_456c7d7f7f244f7aa3ed32f5770c8f9a",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "f811b2124a2bd3304c7116721620735137dd127ef5d95eaba6fe18a544ac2d12",
+      "status": "success",
+      "latency_ms": 8970,
+      "input_tokens": 438,
+      "output_tokens": 138,
+      "charge_microusd": 0,
+      "usage_known": true
+    }
+  ],
+  "draft_complete": true,
+  "business_unchanged": true,
+  "question_contract_correct": true,
+  "result": {
+    "state": "complete",
+    "run": {
+      "workspace_id": "sales_import_8478d948845ac003f1a74cbcfd79ca08",
+      "conversation_id": "conv_ac1b88f64f4c47f9a68f995c223c09d7",
+      "workspace_version": 3,
+      "author": {
+        "id": null,
+        "credential_id": null,
+        "name": null,
+        "role": "owner",
+        "managed": false
+      },
+      "context_hash": "30b61c6bf2f9f7556f621451224fbf187328b464649c4ecdb591e8baeaaeb85c",
+      "created_at": "2026-11-30T11:25:10.426883+00:00",
+      "valid_until": "2026-11-30T11:40:03.683416+00:00",
+      "source_cards": [
+        {
+          "id": "c1",
+          "kind": "message",
+          "label": "quality_budget_negation",
+          "value": {
+            "message_id": "quality_budget_negation",
+            "role": "customer",
+            "text": "Củ sạc đang xem giá 350k nhưng tôi chỉ chi tối đa 100k mỗi món, không cần sạc nhanh."
+          },
+          "source_ids": [
+            "source_c5eee8ed6d0247808899d199f4cee8ad"
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "profile",
+          "label": "Nhu cầu hiện tại",
+          "value": {
+            "product_type": {
+              "value": "charger",
+              "status": "known",
+              "constraint": "hard"
+            },
+            "use_case": {
+              "value": null,
+              "status": "conflict",
+              "constraint": "hard"
+            },
+            "budget_vnd": {
+              "value": 100000,
+              "status": "known",
+              "constraint": "hard"
+            },
+            "budget_comparison": {
+              "value": "lte",
+              "status": "known",
+              "constraint": "context"
+            },
+            "budget_scope": {
+              "value": "per_item",
+              "status": "known",
+              "constraint": "context"
+            }
+          },
+          "source_ids": [
+            "source_c5eee8ed6d0247808899d199f4cee8ad"
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "decision",
+          "label": "Kết quả kiểm tra bằng code",
+          "value": {
+            "state": "needs_information",
+            "question": {
+              "field": "use_case",
+              "text": "Bạn cần dùng phụ kiện vào việc gì?",
+              "reason": "Câu gốc có phủ định hoặc nhiều chức năng; cần xác nhận chức năng thực sự muốn dùng."
+            },
+            "reasons": [],
+            "warnings": [
+              "Dữ liệu demo giả lập, facts/policy còn chờ review.",
+              "Tiền hàng chỉ tham khảo; chưa là báo giá, chưa giữ tồn hoặc thanh toán."
+            ]
+          },
+          "source_ids": []
+        },
+        {
+          "id": "c4",
+          "kind": "device",
+          "label": "device_c",
+          "value": {
+            "id": "device_c",
+            "name": "device_c"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "device",
+          "label": "device_l",
+          "value": {
+            "id": "device_l",
+            "name": "device_l"
+          },
+          "source_ids": [
+            "shop"
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "device",
+          "label": "iPhone 13",
+          "value": {
+            "id": "ref_iphone13",
+            "name": "iPhone 13"
+          },
+          "source_ids": [
+            "apple_iphone13"
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "device",
+          "label": "iPhone 15",
+          "value": {
+            "id": "ref_iphone15",
+            "name": "iPhone 15"
+          },
+          "source_ids": [
+            "apple_iphone15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shop",
+          "origin": "synthetic",
+          "locator": "data/sales/starter-v1/inputs/shop.json",
+          "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86",
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone13",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-us/111872 | Lightning device and bundled USB-C to Lightning cable; not store inventory",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "apple_iphone15",
+          "origin": "public",
+          "locator": "https://support.apple.com/en-mide/111831 | USB-C device and model-specific charging conditions; no generic guarantee for every adapter",
+          "sha256": null,
+          "observed_at": "2026-11-27T03:00:00Z"
+        },
+        {
+          "id": "source_c5eee8ed6d0247808899d199f4cee8ad",
+          "origin": "synthetic",
+          "locator": "seller_desk:conv_ac1b88f64f4c47f9a68f995c223c09d7",
+          "sha256": null,
+          "observed_at": "2026-11-30T11:24:54.549004Z"
+        }
+      ],
+      "origin": "synthetic",
+      "omitted_records": 0,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "model_fingerprint": {
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "model_result": true,
+        "transport": "local-sales-json-1",
+        "input_rate": "0",
+        "output_rate": "0"
+      },
+      "call": {
+        "id": "call_00ce58886da0446d84a9e4ae8b749d76",
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "model_result": true,
+        "prompt_hash": "ce55f46c2e76dff34be2c451bc81e95111bb53da18816434847975ac6c7299e7",
+        "status": "sales_ai_success",
+        "latency_ms": 6716,
+        "input_tokens": 1100,
+        "output_tokens": 81,
+        "charge_microusd": 0,
+        "usage_known": true
+      },
+      "summary": "Khách hàng chỉ chi tối đa 100k cho củ sạc, không cần sạc nhanh",
+      "next_question": "Bạn cần dùng phụ kiện vào việc gì?",
+      "reply": "Bạn cần dùng phụ kiện vào việc gì?",
+      "citations": [
+        "c3"
+      ],
+      "suggestions": [],
+      "reply_basis": "clarification",
+      "human_review_required": true,
+      "sent": false,
+      "prompt_version": "sales-assist-a1.2",
+      "schema_hash": "6f672abf84a8ccb4cb5ea9e3b232a43f69777a7afda2c3fff43a1bc53991d347",
+      "timing": {
+        "load_ms": 9,
+        "prompt_ms": 819,
+        "generation_ms": 4648
+      }
+    },
+    "stale": false,
+    "current_version": 3,
+    "replayed": false
+  },
+  "draft_passed": true,
+  "passed": true
+}

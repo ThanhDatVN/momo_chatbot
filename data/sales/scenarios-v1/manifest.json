@@ -1,0 +1,49 @@
+{
+  "dataset_id": "sales-scenarios-v1",
+  "origin": "team_authored_synthetic",
+  "at": "2026-11-28T10:00:00+07:00",
+  "generator_sha256": "468926c3b7e7df998ffc42682c67c9f06cc6325e230638ae26b657b7b03e88ed",
+  "counts": {
+    "scenarios": 40,
+    "consultation_quote": 32,
+    "care_inputs_only": 8,
+    "extra_skus": 12,
+    "extra_customers": 9,
+    "extra_shipping_zones": 4,
+    "extra_promotions": 4,
+    "extra_historical_orders": 8
+  },
+  "review_status": "pending_human_review",
+  "human_approved": 0,
+  "labels_in_runtime": false,
+  "files": {
+    "inputs/catalog.json": {
+      "sha256": "4c17f099bffb6a15e2e1474a85e77e1d5f3230010639fc52ad1b71109269d8c3",
+      "bytes": 2984
+    },
+    "inputs/customers.json": {
+      "sha256": "37535222804f4055fee154727d92a6e2df9d6c76448bd28805c180e7fc442032",
+      "bytes": 1340
+    },
+    "inputs/historical-orders.json": {
+      "sha256": "87e4f135cdbfd6c0b2e7d2da2b0eb7b01842ea89f960611d69bd0c9a23fb49d6",
+      "bytes": 4579
+    },
+    "inputs/promotions.json": {
+      "sha256": "efd61f8934de47b514559b234f540e6b5b1b5fd1efb3ab0c8efc7698a590ef67",
+      "bytes": 2857
+    },
+    "inputs/scenarios.json": {
+      "sha256": "83d79acba2e6e8495bb218af535304a93ff62d29b056e70abd9e03fb8d6f97d4",
+      "bytes": 53493
+    },
+    "inputs/shipping.json": {
+      "sha256": "0adf1850bc56cf92f4018ac2cd2ed6e8f53a77c12fe13e062dfcba9e37484403",
+      "bytes": 372
+    },
+    "labels/behavior.json": {
+      "sha256": "3dafb88d15949bfb4476e370a7a667c7591e74cf03a64daf8e4456cef057ee5b",
+      "bytes": 13221
+    }
+  }
+}

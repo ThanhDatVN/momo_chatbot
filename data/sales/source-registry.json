@@ -1,0 +1,23 @@
+{
+  "schema_version": "sales-source-notes-0.1",
+  "observed_date": "2026-11-27",
+  "timezone": "Asia/Saigon",
+  "collection_method": "Official pages opened with web research; team-authored factual notes only",
+  "content_hash": null,
+  "snapshot_limit": "No complete HTML/PDF snapshot retained; these notes cannot reconstruct historical source text",
+  "rights": "Public access is not an open dataset license. No full articles, product images, customer data or shop credentials are redistributed.",
+  "review_status": "pending_human_review",
+  "sources": [
+    {"id":"apple_adapter20","url":"https://www.apple.com/shop/product/mwvv3am/a/20w-usb-c-power-adapter","kind":"manufacturer_product","scope":"Apple 20W USB-C adapter; cable sold separately; no shop price/stock inferred"},
+    {"id":"apple_cable60","url":"https://www.apple.com/shop/product/mw493am/a/60w-usb-c-charge-cable-1-m","kind":"manufacturer_product","scope":"1 m USB-C cable, up to 60 W and USB 2 data; not a video capability certificate"},
+    {"id":"apple_cable_lightning","url":"https://www.apple.com/shop/product/muq93am/a/usb-c-to-lightning-cable-1-m","kind":"manufacturer_product","scope":"1 m USB-C to Lightning cable; no universal charging-speed guarantee"},
+    {"id":"anker_a2637_eu","url":"https://www.anker.com/eu-en/products/a2637","kind":"manufacturer_product","scope":"EU A2637 Nano Pro 20W; regional model and explicit limitations matter"},
+    {"id":"anker_a2147_us","url":"https://www.anker.com/products/a2147","kind":"manufacturer_product","scope":"A2147 30W, one USB-C port; no shop inventory/price inferred"},
+    {"id":"apple_iphone13","url":"https://support.apple.com/en-us/111872","kind":"manufacturer_device_spec","scope":"Lightning device and bundled USB-C to Lightning cable; not store inventory"},
+    {"id":"apple_iphone15","url":"https://support.apple.com/en-mide/111831","kind":"manufacturer_device_spec","scope":"USB-C device and model-specific charging conditions; no generic guarantee for every adapter"},
+    {"id":"usb_if_terms","url":"https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf","kind":"standards_body_guidance","scope":"USB-C connector is distinct from USB PD and data capabilities"},
+    {"id":"shopify_product_export","url":"https://help.shopify.com/en/manual/products/import-export/export-products","kind":"data_acquisition_guide","scope":"Shop owner can export product CSV; not a public product/customer dataset"},
+    {"id":"sapo_product_export","url":"https://help.sapo.vn/xuat-file-san-pham","kind":"data_acquisition_guide","scope":"Owner-exported product/variant/branch inventory fields; stock and sellable quantity differ"},
+    {"id":"sapo_order_export","url":"https://help.sapo.vn/xuat-file-don-hang","kind":"data_acquisition_guide","scope":"Owner-exported order lines and amounts; remove contact data and preserve order-line joins"}
+  ]
+}

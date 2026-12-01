@@ -1,0 +1,51 @@
+{
+  "execution_status": "not_run_in_app",
+  "note": "Scenario instructions, not a recording or precomputed product response. Full workflow needs new services.",
+  "origin": "team_authored_synthetic",
+  "steps": [
+    {
+      "action": "load_fictional_catalog_and_shop_policy_in_isolated_demo_workspace",
+      "step": 1
+    },
+    {
+      "action": "consult",
+      "conversation_id": "c_e9acca67976b",
+      "step": 2
+    },
+    {
+      "action": "calculate_quote",
+      "quote_case_id": "q_4037474d3f80",
+      "step": 3
+    },
+    {
+      "action": "inject_event_then_revalidate",
+      "event_id": "event_price",
+      "expected_new_payable_vnd": 330000,
+      "step": 4
+    },
+    {
+      "action": "inject_stock_change_then_choose_valid_alternative",
+      "event_id": "event_stock",
+      "expected_replacement_payable_vnd": 300000,
+      "replacement_product_id": "charger_c20_b",
+      "step": 5
+    },
+    {
+      "action": "confirm_draft_twice_with_same_key",
+      "event_id": "event_repeat",
+      "expected_draft_count": 1,
+      "step": 6
+    },
+    {
+      "action": "open_support_case_from_fictional_history",
+      "order_id": "order_demo_1",
+      "policy_id": "returns_v1",
+      "step": 7
+    },
+    {
+      "action": "propose_task_for_review",
+      "conversation_id": "c_7ceb2ff0bd90",
+      "step": 8
+    }
+  ]
+}

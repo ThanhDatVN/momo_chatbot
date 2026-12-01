@@ -1,0 +1,193 @@
+{
+  "split": "test",
+  "dataset_role": "synthetic_regression_already_seen_not_fresh_holdout",
+  "counts": {
+    "runs": 210,
+    "status:no_mismatch_found_in_scope": 32,
+    "stop:completed": 210,
+    "truth:equivalent": 40,
+    "legacy_kind:equivalent": 40,
+    "generated_engine_results": 47530,
+    "generated_engine_correct": 47530,
+    "detected": 170,
+    "scoped_false_pass": 0,
+    "false_alarm_control": 0,
+    "known_error_returned_no_mismatch": 0,
+    "witnesses": 1667,
+    "valid_witnesses": 1667,
+    "uncomparable_cases": 4846,
+    "executed_cases": 23765,
+    "invalid_witnesses": 0,
+    "replay_ok": 1667,
+    "replay_fail": 0,
+    "status:mismatch_found": 170,
+    "truth:determinate_error": 170,
+    "legacy_kind:behavior_change": 170,
+    "confirmed_detected": 170,
+    "legacy_detected": 170,
+    "status:inconclusive": 8
+  },
+  "engine": {
+    "correct_outcomes": {
+      "numerator": 534,
+      "denominator": 534,
+      "rate": 1.0
+    },
+    "latency": {
+      "count": 534,
+      "unit": "ms",
+      "method": "nearest rank, no warm-up excluded",
+      "p50": 0.062,
+      "p95": 0.0784,
+      "maximum": 0.1359
+    },
+    "unknown_recall": {
+      "numerator": 143,
+      "denominator": 143,
+      "rate": 1.0
+    },
+    "unknown_precision": {
+      "numerator": 143,
+      "denominator": 143,
+      "rate": 1.0
+    },
+    "unsupported_recall": {
+      "numerator": 20,
+      "denominator": 20,
+      "rate": 1.0
+    }
+  },
+  "search": {
+    "confirmed_determinate_error_recall": {
+      "numerator": 170,
+      "denominator": 170,
+      "rate": 1.0
+    },
+    "legacy_behaviour_change_detection": {
+      "numerator": 170,
+      "denominator": 170,
+      "rate": 1.0
+    },
+    "false_alarm_equivalent_control": {
+      "numerator": 0,
+      "denominator": 40,
+      "rate": 0.0
+    },
+    "scoped_false_pass": {
+      "numerator": 0,
+      "denominator": 32,
+      "rate": 0.0
+    },
+    "known_error_returned_no_mismatch": {
+      "numerator": 0,
+      "denominator": 170,
+      "rate": 0.0
+    },
+    "witness_validity": {
+      "numerator": 1667,
+      "denominator": 1667,
+      "rate": 1.0
+    },
+    "witness_replay": {
+      "numerator": 1667,
+      "denominator": 1667,
+      "rate": 1.0
+    },
+    "generated_outcome_correctness": {
+      "numerator": 47530,
+      "denominator": 47530,
+      "rate": 1.0
+    },
+    "latency": {
+      "count": 210,
+      "unit": "ms",
+      "method": "nearest rank, no warm-up excluded",
+      "p50": 18.7021,
+      "p95": 34.9423,
+      "maximum": 53.2072
+    }
+  },
+  "by_mutation_evaluator_only": {
+    "control_correct": {
+      "runs": 20,
+      "confirmed_errors": 0,
+      "confirmed_detected": 0
+    },
+    "control_reordered_set": {
+      "runs": 20,
+      "confirmed_errors": 0,
+      "confirmed_detected": 0
+    },
+    "exclusive_threshold": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "threshold_changed": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "funding_overbroad": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "audience_flipped": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "usage_limit_changed": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "wrong_channel": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "end_extended": {
+      "runs": 20,
+      "confirmed_errors": 20,
+      "confirmed_detected": 20
+    },
+    "fixed_amount_changed": {
+      "runs": 10,
+      "confirmed_errors": 10,
+      "confirmed_detected": 10
+    },
+    "rate_changed": {
+      "runs": 10,
+      "confirmed_errors": 10,
+      "confirmed_detected": 10
+    },
+    "cap_weakened": {
+      "runs": 10,
+      "confirmed_errors": 10,
+      "confirmed_detected": 10
+    }
+  },
+  "failure_or_miss_count": 0,
+  "options": {
+    "max_cases": 200,
+    "time_limit_ms": 2000,
+    "seed": 20261126
+  },
+  "identity": {
+    "evaluator_version": "promotion-evaluation-0.1",
+    "engine_version": "promotion-engine-0.1.0",
+    "probe_version": "promotion-probes-0.2.0",
+    "dataset_manifest_sha256": "f8b5232c8954a99f783fcb36acf9fb3bf8070150baa87fb13a08718befcb2d7f",
+    "input_label_sha256": {
+      "inputs/test/candidate_configs.jsonl": "a010dc5e939accd601f830091d36df73d04b44d5bfb168e327c2a247e4881c74",
+      "inputs/test/documents.jsonl": "e700660fe77a69f0bfa935ef9a7e188d1179bd5987e018212d8484d93d6e4695",
+      "inputs/test/transactions.jsonl": "3f7794b81dfaba97ac1198f30c1d77a85da3c86b4a7b9dcf6613ad9dd2ab776c",
+      "labels/test/candidate_labels.jsonl": "b05538c866812ee169e9ab41a3aaeb71bea0114c65e9a28003ad373ac0535112",
+      "labels/test/expected.jsonl": "ad6256b4b6ed979712c61721c3100ba437aa4d4f9aafd209337b0833dd665dd0",
+      "labels/test/references.jsonl": "db484cf773ea788884419542d3d2447dbb7f782714f8f7e46b68512cefaf5f41"
+    },
+    "implementation_sha256": "04335118ff6d43b87b5e2ee11455307d16ff7f2ccf88b9146993ef73b216b692"
+  }
+}

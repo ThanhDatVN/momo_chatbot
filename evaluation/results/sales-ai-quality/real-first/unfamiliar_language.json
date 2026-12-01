@@ -1,0 +1,51 @@
+{
+  "case": "unfamiliar_language",
+  "text": "Cái củ để nạp pin, càng bé càng dễ cất túi, máy iPhone 15, dây hai đầu C đã có, tầm hai trăm ngàn.",
+  "expected_slots": {},
+  "expected_slots_correct": true,
+  "extraction_mode": "rules",
+  "model_error": null,
+  "extraction_required": false,
+  "extraction_passed": true,
+  "slots": {
+    "device_id": {
+      "value": "ref_iphone15",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_unfamiliar_language",
+          "start": 0,
+          "end": 98
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": null,
+      "status": "conflict",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_unfamiliar_language",
+          "start": 79,
+          "end": 97
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [],
+  "draft_complete": false,
+  "business_unchanged": true,
+  "question_contract_correct": false,
+  "result": {
+    "state": "failed",
+    "error": "local_model_missing",
+    "replayed": false
+  },
+  "draft_passed": false,
+  "passed": false
+}

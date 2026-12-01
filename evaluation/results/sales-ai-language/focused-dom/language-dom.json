@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scenarios": {
+    "budget_and_exact_customer_source_are_visible": true,
+    "adjacent_correction_opens_existing_form_with_focus": true,
+    "over_budget_quote_cannot_confirm_in_ui": true,
+    "reload_keeps_source_block_and_unsent_text": true,
+    "ambiguous_budget_asks_and_explicit_answer_resolves": true,
+    "negated_fast_charging_keeps_correct_function": true,
+    "word_money_and_soft_pocket_preference_keep_original_sources": true,
+    "declined_compact_preference_is_cleared_in_ui": true
+  },
+  "errors": [],
+  "real_model_calls": 0,
+  "visual_browser_qa": false
+}

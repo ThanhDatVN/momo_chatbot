@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-28T01:13:07.968727+07:00",
+  "local_links_checked": 248,
+  "missing_links": [],
+  "schema_matches_code": true,
+  "tested_source_files_verified": 107,
+  "source_changed_since_test": [],
+  "protected_files_still_unchanged": true,
+  "coverage_counts": {
+    "designed": 36,
+    "product_passed": 0,
+    "technical_passed_review_pending": 10,
+    "partial": 3,
+    "not_implemented_0_2": 23,
+    "P0": 30,
+    "P1": 6
+  },
+  "human_approved": 0,
+  "document_sha256": {
+    "HANDOFF.md": "8db0db90000df91b53986da77c191f720459b49d63ac146e36ed1b8ed65cf7a9",
+    "README.md": "63f83e9b797b3a37fed3c383a3ae28a49f2440b3e567a5a3aecfd416a673a065",
+    "topic/sales-s2-consultation.md": "2867f3b347a3916036f985cd83233a91155c7a3ff003957c296a33ce6f49f55a",
+    "topic/sales-local-implementation.md": "147e42c657a9e02a421c595722f9c144d066ff5a2503f189164147061ff08165",
+    "topic/sales-improvement-roadmap.md": "f5a2dfed3034db81cb3f315abdc5ce1c2e337b37e3964e47f4a4dcc9373ff803",
+    "topic/sales-assistant.md": "b6175b38e6cc04ff85dbc7640d5c59baba79c073945aa163098bfa6022a82e87",
+    "topic/sales-feature-spec.md": "e4c1e96bec14aac0b0cca3e4f2e74e21272fba7b53b89b4582ac5c9ca1a0deb5",
+    "topic/sales-workflow-contract.md": "a2de4ac4406f95084608e9d66420d4d5038aaa395403781ae2b1c50e89d23a27",
+    "topic/sales-milestone-prompts.md": "73a2093db904f263df76049e84ff0d59645be1dd666cd41a140ea857c3939f96",
+    "data/sales/README.md": "e767d71aa5010b2bc402cf7d6a1771d986b6a0e86a86916441c86755f4eac13f",
+    "evaluation/sales-workflow/coverage.md": "d9a19183107d3b9ec1139454f8fcc631b8999a202a54924e7713e885994a24fa"
+  }
+}

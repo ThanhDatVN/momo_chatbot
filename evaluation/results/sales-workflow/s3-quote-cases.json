@@ -1,0 +1,543 @@
+{
+  "passed": true,
+  "expected_method": "Independent Decimal validator, no runtime or engine calls; computed before output",
+  "case_count": 18,
+  "cases": [
+    {
+      "case_id": "q_4037474d3f80",
+      "input_sha256": "a9fc7a21dbc7890ba515ab69fa0c51ebe66a0a423f79f99fe081d62f19ccd982",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_1f64847ea585",
+      "input_sha256": "9de1c91d101437c63c958add7228967e1b746274d23479728c4378928827e928",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 300000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 300000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 300000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_9a5f23af78bd",
+      "input_sha256": "ca5324d7a865feb79a4fb3c1ac061618b43b58af2c353c314f67dc05e8a5d6a8",
+      "expected_decimal": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": null,
+        "reasons": [
+          "shipping_unknown"
+        ]
+      },
+      "service_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": null,
+        "reasons": [
+          "shipping_unknown"
+        ]
+      },
+      "api_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": null,
+        "reasons": [
+          "shipping_unknown"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_d8ce24eb9158",
+      "input_sha256": "59d3cf6e0aa445702b9b085701b5cc93c3bee1ff13a0e4e13ead6497813531ca",
+      "expected_decimal": {
+        "status": "blocked",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": [
+          "hard_budget_exceeded"
+        ]
+      },
+      "service_actual": {
+        "status": "blocked",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": [
+          "hard_budget_exceeded"
+        ]
+      },
+      "api_actual": {
+        "status": "blocked",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": [
+          "hard_budget_exceeded"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_75c4bff585b6",
+      "input_sha256": "591e3e4aa5dc1a2e3062c7f192278660e3013903a56bdb27d730f1904ec5f8d7",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_80b6f120c63b",
+      "input_sha256": "083c200cc2eeb4d08ec049766bb814341d7823c0008d1b4b998bd2fc2c519225",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 220000,
+        "discount_vnd": 20000,
+        "payable_vnd": 220000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 220000,
+        "discount_vnd": 20000,
+        "payable_vnd": 220000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 220000,
+        "discount_vnd": 20000,
+        "payable_vnd": 220000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_f3457ab3e581",
+      "input_sha256": "496692bfa95b827e3109bea714b76d1e4b56d3005a9b27c06baf9373420792ba",
+      "expected_decimal": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 220000,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "promotion_flag_unknown"
+        ]
+      },
+      "service_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 220000,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "promotion_flag_unknown"
+        ]
+      },
+      "api_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 220000,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "promotion_flag_unknown"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_d204ef1030c8",
+      "input_sha256": "95ce726b802fa960c07bcd9a24b7a92394511ecf50ef9d02ba3dbfcb404d03c5",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 220000,
+        "discount_vnd": 0,
+        "payable_vnd": 240000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 220000,
+        "discount_vnd": 0,
+        "payable_vnd": 240000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 220000,
+        "discount_vnd": 0,
+        "payable_vnd": 240000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_bfcaf7fdf1b4",
+      "input_sha256": "b6c476af4a9541236b5e2b6b39eb4246523e001da39790a62adcdfb38f99f507",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_aed5e86bae28",
+      "input_sha256": "2d25e129e574b20a26d20d06e6f382aad5b8b55dfefa08e7362102b54c7132d6",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_08c8e347516e",
+      "input_sha256": "db956d6777b36d2923809a5a32aa95249467eaae52ad64be2db47df0db5115c2",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 0,
+        "payable_vnd": 350000,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_23140a6b3154",
+      "input_sha256": "facabcab0c2cf8bf0c7894d4262e361daca627dae4328792fca3c428bbdc1113",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "discount_vnd": 10001,
+        "payable_vnd": 110004,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "discount_vnd": 10001,
+        "payable_vnd": 110004,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "discount_vnd": 10001,
+        "payable_vnd": 110004,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_926824bd36af",
+      "input_sha256": "f47ee5c90aeb7bf0db900598e7bd41199e24f438f34caa7debf91bcf8b007eba",
+      "expected_decimal": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 100005,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "rounding_unknown"
+        ]
+      },
+      "service_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 100005,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "rounding_unknown"
+        ]
+      },
+      "api_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 100005,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "rounding_unknown"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_fc0b52a54e7f",
+      "input_sha256": "7f74f26e093d3013163c223fecfce17bce489c7f07df57344ce40888c9419a73",
+      "expected_decimal": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "discount_vnd": 10000,
+        "payable_vnd": 110005,
+        "reasons": []
+      },
+      "service_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "discount_vnd": 10000,
+        "payable_vnd": 110005,
+        "reasons": []
+      },
+      "api_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "discount_vnd": 10000,
+        "payable_vnd": 110005,
+        "reasons": []
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_717d91d5a564",
+      "input_sha256": "ec92f11cdb767810fd646f16655c42ca2ce4219017af4e8810ca48ba2cd3aefb",
+      "expected_decimal": {
+        "status": "blocked",
+        "subtotal_vnd": 150000,
+        "discount_vnd": 15000,
+        "payable_vnd": 155000,
+        "reasons": [
+          "insufficient_stock"
+        ]
+      },
+      "service_actual": {
+        "status": "blocked",
+        "subtotal_vnd": 150000,
+        "discount_vnd": 15000,
+        "payable_vnd": 155000,
+        "reasons": [
+          "insufficient_stock"
+        ]
+      },
+      "api_actual": {
+        "status": "blocked",
+        "subtotal_vnd": 150000,
+        "discount_vnd": 15000,
+        "payable_vnd": 155000,
+        "reasons": [
+          "insufficient_stock"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_806f2680c436",
+      "input_sha256": "606d35ec0cd782b33172efbd98ea1656c7b37e0c7fe888b934bf4f052ab94907",
+      "expected_decimal": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 180000,
+        "discount_vnd": 18000,
+        "payable_vnd": 182000,
+        "reasons": [
+          "stock_unknown"
+        ]
+      },
+      "service_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 180000,
+        "discount_vnd": 18000,
+        "payable_vnd": 182000,
+        "reasons": [
+          "stock_unknown"
+        ]
+      },
+      "api_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 180000,
+        "discount_vnd": 18000,
+        "payable_vnd": 182000,
+        "reasons": [
+          "stock_unknown"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_00ca34209cc4",
+      "input_sha256": "ecd6c12f77d2b6257336d50a3cb6351c524f619faf5c22d59486daac3439fd8f",
+      "expected_decimal": {
+        "status": "needs_clarification",
+        "subtotal_vnd": null,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "price_unknown"
+        ]
+      },
+      "service_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": null,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "price_unknown"
+        ]
+      },
+      "api_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": null,
+        "discount_vnd": null,
+        "payable_vnd": null,
+        "reasons": [
+          "price_unknown"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "case_id": "q_0f613e0b79c6",
+      "input_sha256": "61d2da7e76416b88a9ece64b2b50bcf71274d8ca2842f6814f85a8f416ccd78c",
+      "expected_decimal": {
+        "status": "stale",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": [
+          "quote_expired"
+        ]
+      },
+      "service_actual": {
+        "status": "stale",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": [
+          "quote_expired"
+        ]
+      },
+      "api_actual": {
+        "status": "stale",
+        "subtotal_vnd": 330000,
+        "discount_vnd": 30000,
+        "payable_vnd": 320000,
+        "reasons": [
+          "quote_expired"
+        ]
+      },
+      "http_status": 200,
+      "passed": true
+    }
+  ],
+  "human_review": "pending",
+  "holdout": false
+}

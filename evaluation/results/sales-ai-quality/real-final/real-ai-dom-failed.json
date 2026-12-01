@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "result": {
+    "state": "failed",
+    "error": "ai_money_requires_quote_workflow",
+    "replayed": false
+  },
+  "error": "AssertionError [ERR_ASSERTION]: {\"state\":\"failed\",\"error\":\"ai_money_requires_quote_workflow\",\"replayed\":false}\n+ actual - expected\n\n+ 'failed'\n- 'complete'\n\n    at C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\tests\\ai_real_dom.cjs:15:9"
+}

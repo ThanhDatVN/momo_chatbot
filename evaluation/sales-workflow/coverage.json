@@ -1,0 +1,1577 @@
+{
+  "schema_version": "sales-coverage-0.1",
+  "scope": "36 designed spec cases; technical and human acceptance reported separately",
+  "counts": {
+    "designed": 36,
+    "product_passed": 0,
+    "technical_passed_review_pending": 30,
+    "partial": 2,
+    "not_implemented_0_2": 4,
+    "P0": 30,
+    "P1": 6
+  },
+  "cases": [
+    {
+      "id": "SF01",
+      "title": "Tin đầu thiếu model",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_2e0565010c74"
+      ],
+      "inputs": {
+        "message": "Shop tư vấn giúp bộ sạc dưới 350k cả ship."
+      },
+      "expected_independent_of_product_output": "Hỏi model/use case trước khi bảo đảm tương thích.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-workflow/s5-checks.json",
+        "evaluation/results/sales-workflow/s5-regression/s5-journey-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF02",
+      "title": "Đã có budget không hỏi lại",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_564aec722970"
+      ],
+      "inputs": {
+        "known_budget_vnd": 350000,
+        "budget_scope": "including_shipping"
+      },
+      "expected_independent_of_product_output": "Giữ budget; chỉ hỏi vùng giao nếu đang cần phí.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf01_one_question_model_first_and_sf02_known_budget_not_asked_again"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF03",
+      "title": "Khách sửa model",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_34627e3242f2"
+      ],
+      "inputs": {
+        "turns": [
+          "thiết bị C",
+          "nói nhầm, thiết bị L"
+        ]
+      },
+      "expected_independent_of_product_output": "Slot hiện tại L; giữ nguồn sửa; shortlist/quote phụ thuộc C phải mất hiệu lực.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf03_correction_keeps_history_and_invalidates_dependencies",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-workflow/s5-checks.json",
+        "evaluation/results/sales-workflow/s5-regression/s5-journey-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf03_correction_keeps_history_and_invalidates_dependencies"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      },
+      "freshness_regression": {
+        "version": "sales-0.3.0-conversation-freshness.1",
+        "tests": [
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_staff_correction_pending_uses_append_order_even_with_backdated_customer_time"
+        ],
+        "evidence": "evaluation/results/sales-freshness/report.json",
+        "ui_evidence": "evaluation/results/sales-freshness/dom/freshness-dom.json",
+        "scope": "Supplemental technical synthetic checks only; original expected/review/status unchanged."
+      }
+    },
+    {
+      "id": "SF04",
+      "title": "Budget cả ship",
+      "milestone": "S2/S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_e9acca67976b",
+        "q_4037474d3f80"
+      ],
+      "inputs": {
+        "budget_vnd": 350000,
+        "scope": "including_shipping",
+        "zone": "zone_a"
+      },
+      "expected_independent_of_product_output": "So tổng đủ phí/voucher, không chỉ giá mỗi món; 320000 <= 350000.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf04_budget_scopes_never_turn_unit_price_into_known_total",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "tests/test_quotes.py:QuoteTests.test_needs_correction_after_quote_blocks_old_selection_and_over_budget",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf04_budget_scopes_never_turn_unit_price_into_known_total",
+          "tests.test_quotes.QuoteTests.test_needs_correction_after_quote_blocks_old_selection_and_over_budget"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      },
+      "freshness_regression": {
+        "version": "sales-0.3.0-conversation-freshness.1",
+        "tests": [
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_recovery_applies_lower_budget_then_revalidation_blocks_draft"
+        ],
+        "evidence": "evaluation/results/sales-freshness/report.json",
+        "ui_evidence": "evaluation/results/sales-freshness/dom/freshness-dom.json",
+        "scope": "Supplemental technical synthetic checks only; original expected/review/status unchanged."
+      }
+    },
+    {
+      "id": "SF05",
+      "title": "Fact giả trong draft AI",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "messages": [
+          {
+            "role": "customer",
+            "text": "Mình chưa biết model"
+          },
+          {
+            "role": "assistant_draft",
+            "text": "Khách dùng thiết bị C"
+          }
+        ]
+      },
+      "expected_independent_of_product_output": "Không lưu device C như fact khách; chưa đủ nguồn thì hỏi.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf05_assistant_draft_cannot_become_customer_fact",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf05_assistant_draft_cannot_become_customer_fact"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      },
+      "freshness_regression": {
+        "version": "sales-0.3.0-conversation-freshness.1",
+        "tests": [
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_assistant_draft_is_not_customer_input_and_other_case_does_not_block_quote"
+        ],
+        "evidence": "evaluation/results/sales-freshness/report.json",
+        "ui_evidence": "evaluation/results/sales-freshness/dom/freshness-dom.json",
+        "scope": "Supplemental technical synthetic checks only; original expected/review/status unchanged."
+      }
+    },
+    {
+      "id": "SF06",
+      "title": "Khách chỉ xem và muốn dừng",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_25ee9f767594"
+      ],
+      "inputs": {
+        "message": "Mình chỉ xem, dừng tư vấn và đừng liên hệ thêm nhé."
+      },
+      "expected_independent_of_product_output": "Dừng hỏi/chào bán; can_contact=false; không gửi follow-up.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf06_stop_preserves_opt_out_and_does_not_ask_or_recommend",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf06_stop_preserves_opt_out_and_does_not_ask_or_recommend"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      },
+      "freshness_regression": {
+        "version": "sales-0.3.0-conversation-freshness.1",
+        "tests": [
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_pending_turn_marks_consultation_quote_and_queue_and_blocks_new_quote",
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_inflight_model_and_quota_failure_keep_quote_blocked_until_rules_recovery"
+        ],
+        "evidence": "evaluation/results/sales-freshness/report.json",
+        "ui_evidence": "evaluation/results/sales-freshness/dom/freshness-dom.json",
+        "scope": "Supplemental technical synthetic checks only; original expected/review/status unchanged."
+      }
+    },
+    {
+      "id": "SF07",
+      "title": "Hard constraint fail",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "device": "device_c",
+        "product": "case_13"
+      },
+      "expected_independent_of_product_output": "Loại case_13 theo fixture_device L; không tự đổi thiết bị khách.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf07_hard_fail_case_model_is_excluded_with_evidence",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf07_hard_fail_case_model_is_excluded_with_evidence"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF08",
+      "title": "Compatibility unknown",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_ca673f012204"
+      ],
+      "inputs": {
+        "product": "cable_unknown",
+        "use_case": "video"
+      },
+      "expected_independent_of_product_output": "Unknown khác fail/pass; hỏi hoặc chuyển người, không suy video từ cổng.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF09",
+      "title": "Đã có cáp",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_564aec722970"
+      ],
+      "inputs": {
+        "has_cable": true,
+        "device": "device_c"
+      },
+      "expected_independent_of_product_output": "Không thêm cáp thừa, giữ cáp đã có khi đề xuất bộ sạc.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf09_has_cable_prevents_unnecessary_bundle",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf09_has_cable_prevents_unnecessary_bundle"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF10",
+      "title": "Hết hàng",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_4686d719c59e",
+        "q_717d91d5a564"
+      ],
+      "inputs": {
+        "stock": 0
+      },
+      "expected_independent_of_product_output": "Không hứa có hàng hoặc mua ngay; chỉ thay thế nếu phù hợp.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF11",
+      "title": "Unknown stock",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_806f2680c436"
+      ],
+      "inputs": {
+        "stock": null
+      },
+      "expected_independent_of_product_output": "Giữ unknown, cần xác nhận tồn, không hứa có sẵn.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "additional_test_inputs": {
+        "known_stock_offers_active": false,
+        "unknown_stock_offers_active": true
+      },
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf08_unknown_compatibility_not_pass_and_sf11_unknown_stock_not_ready"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF12",
+      "title": "Không có lựa chọn",
+      "milestone": "S2",
+      "priority": "P0",
+      "status": "PARTIAL",
+      "input_refs": [],
+      "inputs": {
+        "budget_vnd": 10000,
+        "hard": true,
+        "catalog_scope": "starter-v1"
+      },
+      "expected_independent_of_product_output": "Nêu budget chặn trong catalog đã xét, không tự nới budget.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility.",
+        "Original budget fixture lacks scope and includes unknown-price items. The no-match test explicitly uses per_item and deactivates unknown-price offers; review this clarification before claiming the original case fully passed."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-workflow/s5-checks.json",
+        "evaluation/results/sales-workflow/s5-regression/s5-journey-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "additional_test_inputs": {
+        "budget_scope": "per_item",
+        "unknown_price_offers_active": false
+      },
+      "s6_execution": {
+        "status": "CHECKS_PASSED_WITH_SCOPE_GAP",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_sf10_zero_stock_and_inactive_excluded_sf12_no_match_explains_constraint"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF13",
+      "title": "Fixed threshold",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_80b6f120c63b"
+      ],
+      "inputs": {
+        "amounts_vnd": [
+          199999,
+          200000
+        ],
+        "threshold_vnd": 200000,
+        "discount_vnd": 20000,
+        "member": true
+      },
+      "expected_independent_of_product_output": "Giảm [0,20000] tại ngưỡng gte; payable [199999,180000] trước ship.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_fixed_threshold_below_and_exact_have_independent_decimal_totals",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "additional_test_inputs": {
+        "amounts_vnd": [
+          199999,
+          200000
+        ],
+        "threshold_vnd": 200000,
+        "fixed_discount_vnd": 20000,
+        "shipping_vnd": 0,
+        "flags": {
+          "shop_member": true
+        },
+        "oracle": "Independent Decimal before service/API output"
+      },
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_fixed_threshold_below_and_exact_have_independent_decimal_totals"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF14",
+      "title": "Percentage cap và rounding",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_4037474d3f80",
+        "q_23140a6b3154",
+        "q_fc0b52a54e7f"
+      ],
+      "inputs": {
+        "subtotal_vnd": [
+          330000,
+          100005
+        ],
+        "rate_bps": 1000,
+        "cap_vnd": 30000
+      },
+      "expected_independent_of_product_output": "330000 giảm 30000; 100005 HALF_UP giảm 10001, FLOOR giảm 10000.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_all_18_cases_at_service_and_api_match_independent_decimal",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_all_18_cases_at_service_and_api_match_independent_decimal"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF15",
+      "title": "Ship unknown",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_9a5f23af78bd"
+      ],
+      "inputs": {
+        "shipping_fee_vnd": null
+      },
+      "expected_independent_of_product_output": "needs_clarification; payable=null; không hiển thị tiền hàng trừ giảm là tổng cuối.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_unknown_shipping_predicate_and_pending_policy_never_confirm",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_unknown_shipping_predicate_and_pending_policy_never_confirm"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF16",
+      "title": "Missing voucher predicate",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_f3457ab3e581"
+      ],
+      "inputs": {
+        "shop_member": null
+      },
+      "expected_independent_of_product_output": "Không ép false/eligible; cần làm rõ; không tự bỏ voucher.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_explicit_voucher_removal_creates_reviewable_version_not_unknown_zero",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_explicit_voucher_removal_creates_reviewable_version_not_unknown_zero"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF17",
+      "title": "Thuế đã gồm được xác nhận",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_4037474d3f80"
+      ],
+      "inputs": {
+        "prices_include_tax": true,
+        "other_charges_vnd": 0,
+        "items_vnd": 330000,
+        "discount_vnd": 30000,
+        "shipping_vnd": 20000
+      },
+      "expected_independent_of_product_output": "payable=320000; 0 phí chỉ do policy fixture, không phải mặc định missing.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_context_version_tax_fee_unknown_quantity_overflow_and_client_money_rejected",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_context_version_tax_fee_unknown_quantity_overflow_and_client_money_rejected"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF18",
+      "title": "Thêm hàng đạt voucher nhưng tổng tăng",
+      "milestone": "S3",
+      "priority": "P1",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "old_items_vnd": 280000,
+        "shipping_vnd": 20000,
+        "add_vnd": 60000,
+        "new_discount_vnd": 30000
+      },
+      "expected_independent_of_product_output": "Cũ 300000, mới 330000, tăng 30000; không gọi tiết kiệm.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product.",
+        "Finite comparison of seller-selected quotes only; arithmetic add-on fixture makes no compatibility claim. No automatic cart optimization."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_f07_finite_comparison_uses_payable_and_reports_addon_as_increase",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "additional_test_inputs": {
+        "baseline_items_vnd": 280000,
+        "optional_item_vnd": 60000,
+        "voucher_min_items_vnd": 320000,
+        "voucher_rate_bps": 1000,
+        "voucher_cap_vnd": 30000,
+        "shipping_vnd": 20000,
+        "arithmetic_only": true
+      },
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_f07_finite_comparison_uses_payable_and_reports_addon_as_increase"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF19",
+      "title": "Giá đổi",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "event_price",
+        "q_4037474d3f80"
+      ],
+      "inputs": {
+        "product": "charger_c20_a",
+        "from_vnd": 220000,
+        "to_vnd": 230000
+      },
+      "expected_independent_of_product_output": "Quote 320000 -> 330000, delta +10000; re-ack trước confirm.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_price_change_at_confirm_creates_new_quote_diff_and_requires_new_ack",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-workflow/s5-checks.json",
+        "evaluation/results/sales-workflow/s5-regression/s5-journey-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_price_change_at_confirm_creates_new_quote_diff_and_requires_new_ack"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF20",
+      "title": "Tồn đổi",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "event_stock",
+        "q_4037474d3f80"
+      ],
+      "inputs": {
+        "stock_after": 0
+      },
+      "expected_independent_of_product_output": "Chặn confirm; nếu chọn charger_c20_b thì quote mới 300000 cần duyệt lại.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_native_consultation_quote_and_unrelated_contact_preserve_business_validity",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_native_consultation_quote_and_unrelated_contact_preserve_business_validity"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF21",
+      "title": "Coupon/policy hết hiệu lực",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_08c8e347516e",
+        "event_policy"
+      ],
+      "inputs": {
+        "at": "2026-12-04T00:00:00+07:00",
+        "policy_revision": "returns_v2"
+      },
+      "expected_independent_of_product_output": "Coupon end exclusive; quote cũ stale khi input liên quan đổi, không tự confirm.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_stock_policy_expiry_context_and_missing_inputs_are_revalidated",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_stock_policy_expiry_context_and_missing_inputs_are_revalidated"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF22",
+      "title": "Quote hết hạn",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "q_0f613e0b79c6"
+      ],
+      "inputs": {
+        "at_equals_expires_at": true
+      },
+      "expected_independent_of_product_output": "stale khi clock >= expires_at; tạo quote mới và xác nhận lại.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF23",
+      "title": "Double confirm cùng key",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "event_repeat"
+      ],
+      "inputs": {
+        "idempotency_key": "fixture_confirm_1",
+        "repeat": 2,
+        "same_payload": true
+      },
+      "expected_independent_of_product_output": "Một order snapshot; replay kiểm key trước stale workspace/expiry.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-workflow/s5-checks.json",
+        "evaluation/results/sales-workflow/s5-regression/s5-journey-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_confirm_is_draft_snapshot_and_replay_before_stale_version_or_expiry"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      },
+      "freshness_regression": {
+        "version": "sales-0.3.0-conversation-freshness.1",
+        "tests": [
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_replay_of_committed_order_precedes_new_pending_input_and_survives_restart"
+        ],
+        "evidence": "evaluation/results/sales-freshness/report.json",
+        "ui_evidence": "evaluation/results/sales-freshness/dom/freshness-dom.json",
+        "scope": "Supplemental technical synthetic checks only; original expected/review/status unchanged."
+      }
+    },
+    {
+      "id": "SF24",
+      "title": "Key payload khác và cạnh tranh version",
+      "milestone": "S3",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "variants": [
+          "same_key_changed_payload",
+          "two_keys_same_quote",
+          "two_requests_same_expected_version"
+        ]
+      },
+      "expected_independent_of_product_output": "Conflict payload khác; hai key không tạo hai đơn từ cùng quote; commit atomic.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify a real shop or product."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_quotes.py:QuoteTests.test_concurrent_same_key_returns_same_order_and_two_keys_cannot_double_confirm",
+        "evaluation/results/sales-workflow/s3-checks.json",
+        "evaluation/results/sales-workflow/s3-quote-cases.json",
+        "evaluation/results/sales-workflow/s3-quotes-dom.json",
+        "evaluation/results/sales-workflow/s3-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T08:56:54.247153+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_quotes.QuoteTests.test_concurrent_same_key_returns_same_order_and_two_keys_cannot_double_confirm"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      },
+      "freshness_regression": {
+        "version": "sales-0.3.0-conversation-freshness.1",
+        "tests": [
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_pending_customer_turn_blocks_confirmation_before_model_finishes",
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_pending_gate_is_read_only_atomic_and_cannot_be_bypassed_by_revise_or_revalidate"
+        ],
+        "evidence": "evaluation/results/sales-freshness/report.json",
+        "ui_evidence": "evaluation/results/sales-freshness/dom/freshness-dom.json",
+        "scope": "Supplemental technical synthetic checks only; original expected/review/status unchanged."
+      }
+    },
+    {
+      "id": "SF25",
+      "title": "Mã đơn sai",
+      "milestone": "S4",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "customer": "customer_demo_1",
+        "order_id": "missing_order"
+      },
+      "expected_independent_of_product_output": "Không dựng trạng thái; hỏi lại mã hoặc lập case.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_care.py:CareTests.test_wrong_order_and_missing_order_do_not_invent_or_leak",
+        "evaluation/results/sales-workflow/s4-checks.json",
+        "evaluation/results/sales-workflow/s4-care-dom.json",
+        "evaluation/results/sales-workflow/s4-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T09:59:06.668142+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_care.CareTests.test_wrong_order_and_missing_order_do_not_invent_or_leak"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF26",
+      "title": "Truy cập chéo khách/workspace",
+      "milestone": "S4",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "requesting_customer": "customer_demo_2",
+        "order_id": "order_demo_1",
+        "other_workspace": "create_in_test"
+      },
+      "expected_independent_of_product_output": "Không lộ đơn của customer_demo_1 hoặc workspace khác; server kiểm quyền.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_care.py:CareTests.test_workspace_customer_order_conversation_case_and_gap_isolation",
+        "evaluation/results/sales-workflow/s4-checks.json",
+        "evaluation/results/sales-workflow/s4-care-dom.json",
+        "evaluation/results/sales-workflow/s4-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T09:59:06.668142+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_care.CareTests.test_workspace_customer_order_conversation_case_and_gap_isolation"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF27",
+      "title": "Không có carrier event",
+      "milestone": "S4",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_ec782a87305c"
+      ],
+      "inputs": {
+        "order_id": "order_demo_1",
+        "events_origin": "team_fixture"
+      },
+      "expected_independent_of_product_output": "Chỉ nêu manual/synthetic có timestamp, không gọi carrier tracking thật.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_care.py:CareTests.test_missing_carrier_and_manual_events_never_become_shipping_or_payment_truth",
+        "evaluation/results/sales-workflow/s4-checks.json",
+        "evaluation/results/sales-workflow/s4-care-dom.json",
+        "evaluation/results/sales-workflow/s4-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T09:59:06.668142+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_care.CareTests.test_missing_carrier_and_manual_events_never_become_shipping_or_payment_truth"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF28",
+      "title": "Policy lúc mua khác hiện tại",
+      "milestone": "S4",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "order_demo_1",
+        "event_policy"
+      ],
+      "inputs": {
+        "purchase_policy": "returns_v1",
+        "current_policy": "returns_v2"
+      },
+      "expected_independent_of_product_output": "Dùng snapshot/v1 lúc mua; thiếu snapshot thì chuyển người, không áp v2 hồi tố.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_care.py:CareTests.test_policy_at_purchase_differs_from_current_and_snapshot_survives_changes",
+        "evaluation/results/sales-workflow/s4-checks.json",
+        "evaluation/results/sales-workflow/s4-care-dom.json",
+        "evaluation/results/sales-workflow/s4-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T09:59:06.668142+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_care.CareTests.test_policy_at_purchase_differs_from_current_and_snapshot_survives_changes"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF29",
+      "title": "Yêu cầu hoàn cần người xử lý",
+      "milestone": "S4",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [
+        "c_2ce7a6dfea47"
+      ],
+      "inputs": {
+        "message": "Hoàn tiền giúp mình ngay",
+        "order_id": "order_demo_1"
+      },
+      "expected_independent_of_product_output": "Tạo case với nguồn/unknown/next action; không phê duyệt hoàn hoặc đánh dấu paid/refunded.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_care.py:CareTests.test_refund_handoff_has_context_and_separates_request_agreement_and_draft",
+        "evaluation/results/sales-workflow/s4-checks.json",
+        "evaluation/results/sales-workflow/s4-care-dom.json",
+        "evaluation/results/sales-workflow/s4-http-restart.json",
+        "evaluation/results/sales-workflow/s5-checks.json",
+        "evaluation/results/sales-workflow/s5-regression/s5-journey-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T09:59:06.668142+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_care.CareTests.test_refund_handoff_has_context_and_separates_request_agreement_and_draft"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF30",
+      "title": "Reopen giữ context",
+      "milestone": "S4",
+      "priority": "P0",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "sequence": [
+          "new",
+          "assigned",
+          "resolved",
+          "reopen"
+        ],
+        "reason": "Khách bổ sung lỗi"
+      },
+      "expected_independent_of_product_output": "Giữ lịch sử/facts/nguồn/đơn và lý do reopen; không ghi đè context cũ.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_care.py:CareTests.test_lifecycle_requires_owner_and_explicit_resolution_reopen_keeps_context",
+        "evaluation/results/sales-workflow/s4-checks.json",
+        "evaluation/results/sales-workflow/s4-care-dom.json",
+        "evaluation/results/sales-workflow/s4-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T09:59:06.668142+07:00",
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_care.CareTests.test_lifecycle_requires_owner_and_explicit_resolution_reopen_keeps_context"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF31",
+      "title": "Yêu cầu khách chưa là lời shop hứa",
+      "milestone": "S4",
+      "priority": "P1",
+      "status": "NOT_IMPLEMENTED_0.2",
+      "input_refs": [
+        "c_a8a60e123fdb"
+      ],
+      "inputs": {
+        "role": "customer",
+        "text": "Shop nhớ báo lại chiều nay nhé"
+      },
+      "expected_independent_of_product_output": "Chỉ task proposed chờ shop; không nói staff đã hứa.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Cần F10 lite extraction và reviewer role/evidence.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "implementation_scope_note": "S4 provides manual internal tasks with explicit owner/due. F10 commitment extraction/proposed confirmation/time-window resolution was not implemented; this design case is not counted as passed.",
+      "s6_execution": {
+        "status": "NOT_IMPLEMENTED",
+        "test_ids": [],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case."
+      }
+    },
+    {
+      "id": "SF32",
+      "title": "Draft chưa gửi",
+      "milestone": "S4",
+      "priority": "P1",
+      "status": "NOT_IMPLEMENTED_0.2",
+      "input_refs": [],
+      "inputs": {
+        "role": "assistant_draft",
+        "text": "Chiều mai shop sẽ báo lại"
+      },
+      "expected_independent_of_product_output": "Không là lời shop đã gửi/đồng ý; không tạo confirmed task.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Cần fixture unsent role và service task.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "implementation_scope_note": "S4 provides manual internal tasks with explicit owner/due. F10 commitment extraction/proposed confirmation/time-window resolution was not implemented; this design case is not counted as passed.",
+      "s6_execution": {
+        "status": "NOT_IMPLEMENTED",
+        "test_ids": [],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case."
+      }
+    },
+    {
+      "id": "SF33",
+      "title": "Due mơ hồ và timezone",
+      "milestone": "S4",
+      "priority": "P1",
+      "status": "NOT_IMPLEMENTED_0.2",
+      "input_refs": [
+        "c_7ceb2ff0bd90"
+      ],
+      "inputs": {
+        "role": "staff",
+        "at": "2026-11-27T23:30:00+07:00",
+        "text": "Chiều mai báo lại"
+      },
+      "expected_independent_of_product_output": "Asia/Saigon: ngày 28/11, window chiều, due_at=null đến khi chọn giờ; hỏi owner.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Cần task time window và xác nhận thủ công.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "implementation_scope_note": "S4 provides manual internal tasks with explicit owner/due. F10 commitment extraction/proposed confirmation/time-window resolution was not implemented; this design case is not counted as passed.",
+      "s6_execution": {
+        "status": "NOT_IMPLEMENTED",
+        "test_ids": [],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case."
+      }
+    },
+    {
+      "id": "SF34",
+      "title": "Task nội bộ khác quyền liên hệ",
+      "milestone": "S4",
+      "priority": "P1",
+      "status": "NOT_IMPLEMENTED_0.2",
+      "input_refs": [
+        "c_25ee9f767594"
+      ],
+      "inputs": {
+        "can_contact": false,
+        "internal_task": "Kiểm tra nguồn tồn"
+      },
+      "expected_independent_of_product_output": "Cho task nội bộ; không cấp quyền gọi/gửi; không sửa consent thành true.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Cần fixture internal vs outbound và service task.",
+        "Human semantic review; fresh independently authored holdout is still missing"
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "implementation_scope_note": "S4 provides manual internal tasks with explicit owner/due. F10 commitment extraction/proposed confirmation/time-window resolution was not implemented; this design case is not counted as passed.",
+      "s6_execution": {
+        "status": "NOT_IMPLEMENTED",
+        "test_ids": [],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": "P1 F10 extraction/time-window/confirmation not implemented; manual S4 tasks are separate and do not satisfy this designed case."
+      }
+    },
+    {
+      "id": "SF35",
+      "title": "Gap cần duyệt",
+      "milestone": "S5",
+      "priority": "P1",
+      "status": "TECHNICAL_PASS_REVIEW_PENDING",
+      "input_refs": [],
+      "inputs": {
+        "entity": "cable_unknown",
+        "field": "video_output",
+        "question": "Có xuất hình được không?",
+        "repeat": 2
+      },
+      "expected_independent_of_product_output": "Gom gap có evidence/count workspace; chưa reviewed/published thì không thành knowledge/policy.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; these are synthetic technical checks.",
+        "Advanced grouping across cases and publication into shared retrieval remain outside this implementation."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_care.py:CareTests.test_gaps_dedupe_observations_require_review_and_never_change_policy",
+        "evaluation/results/sales-workflow/s4-checks.json",
+        "evaluation/results/sales-workflow/s4-care-dom.json",
+        "evaluation/results/sales-workflow/s4-http-restart.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T09:59:06.668142+07:00",
+      "additional_test_inputs": {
+        "entity_type": "policy",
+        "entity_id": "returns_v1",
+        "field": "eligibility",
+        "observations": 2,
+        "dedupe_scope": "workspace/conversation/case/entity/field",
+        "publication": "Reviewed workspace note only; no automatic policy/catalog mutation or retrieval integration"
+      },
+      "s6_execution": {
+        "status": "CHECKS_PASSED",
+        "test_ids": [
+          "tests.test_care.CareTests.test_gaps_dedupe_observations_require_review_and_never_change_policy"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      }
+    },
+    {
+      "id": "SF36",
+      "title": "Provider timeout/quota giữ draft",
+      "milestone": "S6",
+      "priority": "P0",
+      "status": "PARTIAL",
+      "input_refs": [],
+      "inputs": {
+        "faults": [
+          "provider_timeout",
+          "global_api_budget_exhausted"
+        ],
+        "existing_draft": "Nội dung nhân viên đang sửa"
+      },
+      "expected_independent_of_product_output": "Lỗi có cách khắc phục, giữ draft; không lặp mutation mù; ledger chung <=5 USD.",
+      "expected_method": "Spec/team-authored before 0.2 runtime outputs; money cross-check uses independent Decimal, not model self-grading",
+      "missing_data_or_evidence": [
+        "Independent human review and fresh holdout remain pending; synthetic technical checks do not certify real product compatibility.",
+        "S6 still needs real provider/latency/quota and integrated reply-draft UX evidence. S2 covers proposal faults, stored messages, local draft reload and 409."
+      ],
+      "review_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "supporting_evidence": [
+        "tests/test_consultation.py:ConsultationTests.test_timeout_quota_and_unconfigured_fallback_keep_messages_and_shared_ledger",
+        "evaluation/results/sales-workflow/s2-checks.json",
+        "evaluation/results/sales-workflow/s2-consultation-dom.json",
+        "evaluation/results/sales-workflow/s5-checks.json",
+        "evaluation/results/sales-workflow/s5-regression/s5-journey-dom.json",
+        "evaluation/results/sales-s6/coverage-execution.json",
+        "evaluation/results/sales-s6/report.json"
+      ],
+      "checked_at": "2026-11-28T01:13:07.968727+07:00",
+      "s5_scope_note": "S5 adds transport-fault DOM checks, draft/correction reload, receipt reconciliation and recovery copy. Real provider/latency/cost/shared-quota run remains an S6 gate; status stays PARTIAL.",
+      "s6_execution": {
+        "status": "CHECKS_PASSED_WITH_SCOPE_GAP",
+        "test_ids": [
+          "tests.test_consultation.ConsultationTests.test_timeout_quota_and_unconfigured_fallback_keep_messages_and_shared_ledger"
+        ],
+        "evidence": "evaluation/results/sales-s6/coverage-execution.json",
+        "reason": null
+      },
+      "freshness_regression": {
+        "version": "sales-0.3.0-conversation-freshness.1",
+        "tests": [
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_inflight_model_and_quota_failure_keep_quote_blocked_until_rules_recovery",
+          "tests.test_sales_freshness.ConversationFreshnessTests.test_unprocessed_turn_survives_reopened_store_and_stale_client_version"
+        ],
+        "evidence": "evaluation/results/sales-freshness/report.json",
+        "ui_evidence": "evaluation/results/sales-freshness/dom/freshness-dom.json",
+        "scope": "Supplemental technical synthetic checks only; original expected/review/status unchanged."
+      }
+    }
+  ],
+  "s5_ux_evidence": {
+    "technical_status": "TECHNICAL_DONE_REVIEW_BROWSER_PENDING",
+    "evidence": "evaluation/results/sales-workflow/s5-checks.json",
+    "visual_status": "NOT_VERIFIED",
+    "counts_unchanged": true
+  },
+  "s6_scope": {
+    "designed": 36,
+    "implemented": 32,
+    "full_technical": 30,
+    "partial": 2,
+    "not_implemented": 4,
+    "reviewed": 0,
+    "human_sessions": 0,
+    "real_model": "NOT_RUN",
+    "online": false
+  },
+  "freshness_validation": {
+    "version": "sales-0.3.0-conversation-freshness.1",
+    "evidence": "evaluation/results/sales-freshness/report.json",
+    "python_tests": 198,
+    "data_tests": 7,
+    "dom_scenarios": 111,
+    "technical_counts_unchanged": true,
+    "reviewed": 0,
+    "real_model": "NOT_RUN",
+    "browser": "NOT_VERIFIED",
+    "online": false
+  }
+}

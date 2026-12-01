@@ -1,0 +1,47 @@
+{
+  "engine_outcome_failures": [],
+  "search_failures_or_misses": [
+    {
+      "id": "c_a8de9d141f9b6c34",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_cde79de3ece23cd1",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_315efaefc9e80930",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    }
+  ]
+}

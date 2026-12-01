@@ -1,0 +1,11 @@
+{
+  "initial_api_checks": "15 initial tests passed; final API suite has 16 including managed seller quote/order confirmation.",
+  "managed_recovery_initial_assertion": "Compared GET case with the pre-normalization create response; changed the assertion to compare with the actual persisted case. Business data hash already matched; no care behavior changed to satisfy this assertion.",
+  "additional_identity_edge": "Review and care receipt fingerprints now include principal ID in managed workspaces; two different members with the same name cannot replay each others actor-bound operations. Focused 16 API tests passed after this change.",
+  "browser_key_scope": "Pending/handoff now use workspace plus credential fingerprint. Owner rotation replay remains supported, and joining another member on the same browser does not display the previous owners key handoff. Eight HTTP/DOM cases passed after this change.",
+  "baseline_evidence": "Prior successful checks retained as initial-checks-before-principal-receipts.json and checks-before-browser-key-scope.json; checks.json is the final authoritative acceptance.",
+  "real_model_calls": 0,
+  "real_members_provisioned": false,
+  "previous_archives_rebuilt": false,
+  "existing_user_databases_mutated": false
+}

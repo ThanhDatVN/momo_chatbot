@@ -1,0 +1,91 @@
+{
+  "counts": {
+    "catalog_skus": 16,
+    "conversations": 12,
+    "customers": 3,
+    "events": 6,
+    "historical_orders": 1,
+    "promotions": 2,
+    "quote_cases": 18,
+    "review_tasks": 45,
+    "shipping_zones": 4,
+    "shop_policies": 8
+  },
+  "created_for_date": "2026-11-27",
+  "dataset_version": "sales-data-starter-0.1",
+  "files": {
+    "app-product-payloads.json": {
+      "bytes": 7080,
+      "sha256": "f0a0e0bc376de4ea982057bdbafadd5b9c21564a9ce76c572ac1fdc2372863b1"
+    },
+    "app-reference-product-payloads.json": {
+      "bytes": 2935,
+      "sha256": "b42cd1e1b0182beb59ca3d7d12ab740bb3cdface4324b72f48f3f448512f30a3"
+    },
+    "demo-recipe.json": {
+      "bytes": 1338,
+      "sha256": "39e3ca7d57f4f8e456160000c94c92eed50af61f0543b5b75f291818035b7a94"
+    },
+    "inputs/catalog.json": {
+      "bytes": 8252,
+      "sha256": "2f5f2d6838bb110be7e8cd16450b2b75d702c7dc740ec25abb9d34af8d153228"
+    },
+    "inputs/conversations.json": {
+      "bytes": 5261,
+      "sha256": "5a8002b7ebd6cb85d683b53e55f7992a60bf81f1b0ea5eaf2eb541e0a8435824"
+    },
+    "inputs/customers.json": {
+      "bytes": 535,
+      "sha256": "89fb7b1644595fa76cb9950cf8a8c214b9ff2317bc3716125440c5c21f35d064"
+    },
+    "inputs/events.json": {
+      "bytes": 1002,
+      "sha256": "6cda5072f187c41ae701734cbcbb0523e64964e33131442c506942b587ddb14c"
+    },
+    "inputs/historical-orders.json": {
+      "bytes": 712,
+      "sha256": "ce2226b9cab8a20260959e480b142b2da38ba2ae69fedb46d86efe73bfe1b966"
+    },
+    "inputs/promotions.json": {
+      "bytes": 1691,
+      "sha256": "153c8599ed01057a64b311b49a1f31952db9001d0a9f985abfd4d09fb524beec"
+    },
+    "inputs/quote-cases.json": {
+      "bytes": 22435,
+      "sha256": "f5abcf49bcadbf87ee4084d2d350d0274bcfb08383452732f3f81736044f3e73"
+    },
+    "inputs/shipping.json": {
+      "bytes": 207,
+      "sha256": "5b3c76bf2f5369dc584b52a37a16373fe4af73165e94b5589d15281383deb75e"
+    },
+    "inputs/shop.json": {
+      "bytes": 1827,
+      "sha256": "50f70bd7b667c9bf1067e14c4594a23d6ddeb4e1dea4e671bfebc2a05a0b8c86"
+    },
+    "labels/conversations.json": {
+      "bytes": 5366,
+      "sha256": "1c9666c45ae7fce82794a24b4e0ad609ee78e436a888000c45502417aa9c7bc4"
+    },
+    "labels/quotes.json": {
+      "bytes": 7426,
+      "sha256": "df35e63e2042482aff62037e95ad2cd4d3ef0b6893d6c6532bc7ae2f78886e91"
+    },
+    "review-queue.json": {
+      "bytes": 6744,
+      "sha256": "4e6f4afc89459e6d8bcb252a46a929c344cc4d5c657424d34c826353b64d373d"
+    }
+  },
+  "generator_sha256": "a654a897073269f757c672e27898339809002bcc5477ac1e35a839df26a7426f",
+  "human_approved_records": 0,
+  "limitations": [
+    "Known development/demo fixtures, not a sealed holdout or real shop distribution",
+    "Arithmetic validation is not model/product/business approval",
+    "No automatic app import, customer messages, payments, inventory reservation or outbound sending",
+    "Current app accepts product payloads only after caller maps server-generated IDs; full workflow adapter is not implemented"
+  ],
+  "origin": "team_authored_synthetic_workflow; public reference facts are a separate pending corpus",
+  "reference_note_hashes": {
+    "reference-facts.json": "73e02f6fcb377ce8eada2c1b8c19306cc74e8f544cab922a5c41372aed4d879d",
+    "source-registry.json": "575e1cbf49c086a5d182fd2b04849eabaa0a90cad14f4c24aa9b6e8ae2aa8d18"
+  }
+}

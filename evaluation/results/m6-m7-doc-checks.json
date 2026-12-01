@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-27T06:49:11.955195+07:00",
+  "local_links_checked": 209,
+  "link_errors": [],
+  "m6_runtime_hash_errors": [],
+  "local_server_ready": true,
+  "public_url": null,
+  "document_sha256": {
+    "HANDOFF.md": "3823aab8f3147ffd7e8180d71e86bd40a9919e56ff2404dc352516ba8417c998",
+    "README.md": "cfc0357c198a958714d120dc5e7d5da648a6979de3854f6d6fc470bbd6ad1bbe",
+    "topic/execution-plan.md": "9e8959f476e771aea65c2baf8ed19c79528ee54bf32dda855922647dd0789161",
+    "topic/competition.md": "a45ee34e4d12d57e5e8a479f733f564b3c94566a6c921b0767ab031a4283f7fe",
+    "topic/implementation-contract.md": "cf2a8886354d8c114520edbb7598e27bc052142c3fb6091f270f6b8348d65216",
+    "topic/operations.md": "938c7e7a48d41fdd09c4a2c45d9b12aef3561b26a8616ad5ab9c1524a86ccc51",
+    "topic/submission-checklist.md": "987deda07e9a90eb36de916cd9d357f6bf71008c2f86d16221faa8e9b5d04bbd",
+    "THIRD_PARTY_NOTICES.md": "7b420a5e027f1acf7c4650d5ad24f2f98e2544215239c7454fbef3b70750e4c8"
+  }
+}

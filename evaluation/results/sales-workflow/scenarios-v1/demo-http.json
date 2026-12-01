@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:56958/sales-consult",
+  "ready_http": 200,
+  "served_source_matches": {
+    "/sales-consult": true,
+    "/assets/sales-consult.js": true
+  },
+  "scenario_count": 40,
+  "consultation_quote_count": 32,
+  "care_input_only_count": 8,
+  "actual_http_import_analyze_quote": true,
+  "sample_quote_status": "needs_clarification",
+  "missing_predicate_keeps_discount_and_payable_null": true,
+  "unauthorized_quote_read_http": 404,
+  "protected_files_unchanged": true,
+  "runtime_source_hashes_match_acceptance": true,
+  "real_model_calls": 0,
+  "visual_browser_qa": "NOT_VERIFIED"
+}

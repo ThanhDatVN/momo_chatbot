@@ -1,0 +1,4 @@
+# Local container verification only. Never use this override on the public host.
+services:
+  ollama:
+    ports: ["127.0.0.1:62300:8000"]

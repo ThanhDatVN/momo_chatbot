@@ -1,0 +1,15 @@
+{
+  "initial_regression_failure": "Consultation UI test expected the previous English Fallback rules label; updated only the label assertion after the Vietnamese UI copy change. Business assertions retained.",
+  "runner_failure": "Windows cp1252 console could not print a Vietnamese assertion. R3 runner now sets UTF-8 stdout; initial logs retained in initial-attempt/.",
+  "focused_test_corrections": [
+    "Empty-state label case assertion corrected.",
+    "DOM source button explicitly focused before programmatic click to model keyboard entry; Escape checks restoration to that focused button."
+  ],
+  "behavior_refinements": [
+    "Quote context omitted when no promotion; prior explicit inputs can be reused when choosing a voucher again.",
+    "Custom funding options populated before restoring a quote form.",
+    "A selected customer without a conversation cannot fall back to another customers care case."
+  ],
+  "real_model_calls": 0,
+  "previous_archives_rebuilt": false
+}

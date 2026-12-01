@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:56111/sales-consult",
+  "ready_status": 200,
+  "html_status": 200,
+  "served_js_matches": true,
+  "auth_status": 404,
+  "mode": "rules_only_no_paid_calls"
+}

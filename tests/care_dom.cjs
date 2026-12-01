@@ -1,0 +1,50 @@
+"use strict";
+// Disposable real HTTP + jsdom integration. No visual or human review claim.
+const {JSDOM}=require("jsdom"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
+const base=process.env.PROMOTION_TEST_URL,scenarios={},errors=[];
+if(!/^http:\/\/127\.0\.0\.1:\d+$/.test(base))throw Error("Disposable localhost server required");
+const el=(d,id)=>d.window.document.getElementById(id);
+async function wait(fn,label){const end=Date.now()+15000;while(Date.now()<end){if(fn())return;await new Promise(r=>setTimeout(r,15));}throw Error("Timeout "+label);}
+async function page(saved={}){const d=new JSDOM(await(await fetch(base+"/sales-care")).text(),{url:base+"/sales-care",runScripts:"outside-only",pretendToBeVisual:true});
+ d.window.fetch=(url,opts)=>fetch(new URL(url,base),opts);Object.entries(saved).forEach(([k,v])=>d.window.localStorage.setItem(k,v));d.window.addEventListener("error",e=>errors.push(e.message));
+ await require("./load_sales_ui.cjs")(d.window,base);if(saved["sales.workflow.active"])await wait(()=>!el(d,"new-care-demo").disabled,"restore");return d;}
+function input(d,id,value){const n=el(d,id);if(n.type==="checkbox")n.checked=value;else n.value=value;n.dispatchEvent(new d.window.Event("input",{bubbles:true}));}
+async function click(d,id){assert(!el(d,id).disabled,id+" disabled");el(d,id).click();await wait(()=>!el(d,"new-care-demo").disabled,id);}
+async function submit(d,id){el(d,id).dispatchEvent(new d.window.Event("submit",{bubbles:true,cancelable:true}));await wait(()=>!el(d,"new-care-demo").disabled,id);}
+function storage(d){return Object.fromEntries(Object.keys(d.window.localStorage).map(k=>[k,d.window.localStorage.getItem(k)]));}
+async function current(d){const a=JSON.parse(d.window.localStorage.getItem("sales.workflow.active")),headers={Authorization:"Bearer "+a.token,"Content-Type":"application/json"};return {a,headers,data:await(await fetch(base+"/api/sales/"+a.id,{headers})).json()};}
+async function action(d,kind,note,extra={}){input(d,"case-action",kind);input(d,"case-note",note);for(const [id,v] of Object.entries(extra))input(d,id,v);await submit(d,"care-action-form");}
+(async()=>{let d=await page();d.window.localStorage.setItem("sales.active","legacy_sentinel");await click(d,"new-care-demo");
+ assert.match(el(d,"care-customer").textContent,/customer_demo_1/);assert.equal(el(d,"care-order").value,"order_demo_1");
+ assert.match(el(d,"care-order-summary").textContent,/Đơn lịch sử giả lập/);assert.match(el(d,"care-order-summary").textContent,/Chưa có sự kiện hãng vận chuyển/);
+ assert.match(el(d,"care-policy-summary").textContent,/returns_v1/);assert.match(el(d,"care-policy-summary").textContent,/returns_v2/);scenarios.synthetic_history_missing_carrier_and_historical_policy=true;
+ input(d,"care-order","wrong_code");await click(d,"care-lookup");assert.match(el(d,"care-status").textContent,/Không tìm thấy/);assert.equal(el(d,"care-order").value,"wrong_code");scenarios.wrong_code_retained_without_leak=true;
+ input(d,"care-order","order_demo_1");await click(d,"care-lookup");input(d,"care-actor","Nhân viên demo");input(d,"care-kind","refund");input(d,"care-issue","Khách báo lỗi và muốn hoàn tiền");input(d,"care-reason","Cần người có quyền kiểm tra hoàn tiền");input(d,"care-next","Đối chiếu điều kiện v1 và ảnh lỗi");input(d,"care-unknowns","Chưa có ảnh lỗi");
+ const checks=d.window.document.querySelectorAll("[data-agreement]");assert.equal(checks.length,1);checks[0].click();
+ const fetcher=d.window.fetch;let lost=false;d.window.fetch=async(url,opts)=>{const r=await fetcher(url,opts);if(String(url).endsWith("/cases")&&opts?.method==="POST"&&!lost){lost=true;throw Error("Mất phản hồi sau commit");}return r;};
+ await submit(d,"care-create-form");assert(lost,el(d,"care-status").textContent);assert.match(el(d,"care-status").textContent,/Mất phản hồi/);
+ await submit(d,"care-create-form");assert.match(el(d,"care-status").textContent,/cùng một case/);assert.match(el(d,"care-packet").textContent,/Shop đã nhận yêu cầu/);assert(!el(d,"care-packet").textContent.includes("Shop sẽ hoàn tiền ngay"));
+ await submit(d,"care-create-form");const c=await current(d);assert.equal(c.data.workflow.cases.length,1);scenarios.lost_response_and_repeated_create_replay_one_case=true;scenarios.handoff_request_agreement_evidence_unknown_owner_next_action=true;
+ await action(d,"waiting_shop","Chờ shop",{"case-next":"Shop kiểm tra"});assert.match(el(d,"care-status").textContent,/Cần nhận việc/);
+ await action(d,"assign","Đã nhận xử lý",{"case-owner":"Lan"});assert.match(el(d,"care-packet").textContent,/Đã nhận việc/);
+ await action(d,"waiting_customer","Cần ảnh lỗi",{"case-next":"Khách cung cấp ảnh"});assert.match(el(d,"care-packet").textContent,/Chờ khách/);
+ await action(d,"record_action","Đã đối chiếu policy v1");await action(d,"waiting_shop","Chuyển người duyệt",{"case-next":"Shop kiểm ảnh lỗi"});assert.match(el(d,"care-packet").textContent,/Chờ shop/);scenarios.assign_wait_customer_wait_shop_and_action_history=true;
+ await action(d,"resolve","Đã soạn câu trả lời");assert.match(el(d,"care-status").textContent,/xác nhận công việc/);scenarios.draft_reply_does_not_close_case=true;
+ input(d,"event-at","2026-11-27T11:00");input(d,"event-kind","delivery_report");input(d,"event-source","Nhân viên ghi qua điện thoại");input(d,"event-note","Khách báo đã nhận");await submit(d,"care-event-form");
+ assert.match(el(d,"care-order-summary").textContent,/Ghi thủ công/);assert.match(el(d,"care-order-summary").textContent,/Chưa có sự kiện hãng vận chuyển/);scenarios.manual_event_keeps_source_time_not_provider_truth=true;
+ input(d,"task-title","Kiểm tra ảnh lỗi");input(d,"task-owner","Lan");input(d,"task-due","2026-11-29T16:00");await submit(d,"care-task-form");assert.match(el(d,"care-tasks").textContent,/Việc nội bộ thủ công/);
+ await action(d,"resolve","Đã xong",{"case-confirmed":true});assert.match(el(d,"care-status").textContent,/Còn việc nội bộ/);
+ const taskCard=el(d,"care-tasks").querySelector("article");taskCard.querySelector("input").value="Đã kiểm tra ảnh lỗi";taskCard.querySelector("button").click();await wait(()=>!el(d,"new-care-demo").disabled,"done task");scenarios.manual_task_has_owner_due_and_blocks_premature_resolution=true;
+ await action(d,"resolve","Người phụ trách xác nhận đã xử lý theo thỏa thuận",{"case-confirmed":true});assert.match(el(d,"care-packet").textContent,/Đã xác nhận giải quyết/);
+ await action(d,"reopen","Khách bổ sung lỗi mới",{"case-next":"Lan kiểm tra thông tin mới"});assert.match(el(d,"care-packet").textContent,/Mở lại/);assert.match(el(d,"care-packet").textContent,/Khách bổ sung lỗi mới/);assert.match(el(d,"care-packet").textContent,/Đã đối chiếu policy v1/);scenarios.explicit_resolve_and_reopen_preserve_history_context=true;
+ input(d,"gap-entity-type","policy");input(d,"gap-entity","returns_v1");input(d,"gap-field","eligibility");input(d,"gap-question","Cần làm rõ điều kiện đổi?");input(d,"gap-dependency","Xét quyền lợi lúc mua");input(d,"gap-owner","Lan");await submit(d,"care-gap-form");
+ assert.match(el(d,"care-gaps").textContent,/Chờ review/);await submit(d,"care-gap-form");assert.match(el(d,"care-gaps").textContent,/1 ghi nhận/);scenarios.gap_pending_and_repeated_submission_not_double_count=true;
+ let gapForm=el(d,"care-gaps").querySelector("form");gapForm.querySelector("textarea").value="Điều kiện v1 phải đối chiếu đơn và lỗi";gapForm.querySelector("select").value="shop";gapForm.querySelector("input").value="Đã xem policy fixture độc lập với hội thoại";gapForm.dispatchEvent(new d.window.Event("submit",{bubbles:true,cancelable:true}));await wait(()=>!el(d,"new-care-demo").disabled,"review gap");assert.match(el(d,"care-gaps").textContent,/Đã review/);
+ gapForm=el(d,"care-gaps").querySelector("form");gapForm.querySelector("input").value="Lưu ghi chú đã kiểm";gapForm.dispatchEvent(new d.window.Event("submit",{bubbles:true,cancelable:true}));await wait(()=>!el(d,"new-care-demo").disabled,"publish gap");assert.match(el(d,"care-gaps").textContent,/Đã publish/);scenarios.gap_review_then_publish_workspace_note=true;
+ input(d,"case-note","Bản ghi đang soạn chưa lưu");const saved=storage(d);d.window.close();d=await page(saved);assert.equal(el(d,"case-note").value,"Bản ghi đang soạn chưa lưu");assert.match(el(d,"care-packet").textContent,/Khách bổ sung lỗi mới/);assert(!el(d,"case-confirmed").checked);assert.equal(d.window.localStorage.getItem("sales.active"),"legacy_sentinel");scenarios.reload_keeps_case_history_draft_and_legacy_session=true;
+ const live=await current(d),caseID=el(d,"care-cases").value;await fetch(base+"/api/sales/"+live.a.id+"/care/care_demo/cases/"+caseID+"/actions",{method:"POST",headers:live.headers,body:JSON.stringify({expected_version:live.data.version,idempotency_key:"other_tab",actor:"Phiên demo khác",action:"record_action",reason:"Đối chiếu ở phiên khác"})});
+ input(d,"case-action","record_action");await submit(d,"care-action-form");assert.match(el(d,"care-status").textContent,/Workspace đã đổi/);assert.equal(el(d,"case-note").value,"Bản ghi đang soạn chưa lưu");await click(d,"care-reload");assert.equal(el(d,"case-note").value,"Bản ghi đang soạn chưa lưu");scenarios.stale_conflict_keeps_inputs_and_explicit_reload=true;
+ const last=await current(d);assert.equal(last.data.workflow.cases.length,1);assert.equal(last.data.workflow.gaps.length,1);assert.equal(last.data.workflow.tasks.length,1);assert.equal(last.data.workflow.orders[0].payment_status,"simulated_not_provider_verified");
+ assert.deepEqual(errors,[]);scenarios.no_javascript_errors=true;
+ const result={passed:true,scenarios,visual_browser_qa:false,f10_extraction:false,real_model_calls:0};const out=process.env.PROMOTION_UI_ARTIFACT_DIR||"evaluation/results/sales-workflow";fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,"s4-care-dom.json"),JSON.stringify(result,null,2)+"\n");console.log(JSON.stringify(result));d.window.close();
+})().catch(e=>{console.error(e.stack);process.exitCode=1;});

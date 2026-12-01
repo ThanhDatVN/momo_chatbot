@@ -1,0 +1,7 @@
+{
+  "failure": "S7 package checker expected sales.js while actual UI loads /assets/sales-consult.js",
+  "application_changed": false,
+  "fix": "Use actual Sales consult asset URL in read-only link assertion",
+  "already_passed_acceptance_preserved": "188 Python +7 data +21 DOM/HTTP; checkpoint inputs matched source ZIP before reuse",
+  "tests_log": "check-sales.log"
+}

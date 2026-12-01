@@ -1,0 +1,23 @@
+{
+  "status": "EMPTY_TEMPLATE_NOT_AN_OBSERVATION",
+  "session_id": null,
+  "participant_alias": null,
+  "participant_role": null,
+  "method": null,
+  "case_id": null,
+  "input_hash": null,
+  "started_at": null,
+  "finished_at": null,
+  "elapsed_seconds": null,
+  "success": null,
+  "claim_errors": null,
+  "quote_errors": null,
+  "constraint_errors": null,
+  "unnecessary_questions": null,
+  "missed_questions": null,
+  "manual_corrections": null,
+  "failure_notes": null,
+  "observer": null,
+  "review_scope": null,
+  "instruction": "Record only a real performed session. Same input hash, allowed facts, tools and timing protocol for each method. Keep failed attempts. Do not use machine execution time as human time."
+}

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "dataset_version": "sales-data-starter-0.1",
+  "counts": {
+    "catalog_skus": 16,
+    "conversations": 12,
+    "customers": 3,
+    "events": 6,
+    "historical_orders": 1,
+    "promotions": 2,
+    "quote_cases": 18,
+    "review_tasks": 45,
+    "shipping_zones": 4,
+    "shop_policies": 8
+  },
+  "public_sources": 11,
+  "reference_products": 5,
+  "reference_devices": 2,
+  "independent_decimal_quote_cases": 18,
+  "app_product_payloads_validated": 16,
+  "app_reference_payloads_validated": 5,
+  "promotion_engine_cross_checks": 16,
+  "human_reviewed": 0,
+  "limits": "Data arithmetic/schema checks only; not sales end-to-end, model accuracy, real shop review or live workflow execution",
+  "errors": []
+}

@@ -1,0 +1,110 @@
+{
+  "case": "budget_negation",
+  "text": "Củ sạc đang xem giá 350k nhưng tôi chỉ chi tối đa 100k mỗi món, không cần sạc nhanh.",
+  "expected_slots": {
+    "budget_vnd": 100000,
+    "budget_scope": "per_item"
+  },
+  "expected_slots_correct": true,
+  "extraction_mode": "fallback",
+  "model_error": "local_model_missing",
+  "extraction_required": true,
+  "extraction_passed": false,
+  "slots": {
+    "product_type": {
+      "value": "charger",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 0,
+          "end": 84
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "use_case": {
+      "value": null,
+      "status": "conflict",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 63,
+          "end": 83
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": 100000,
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 43,
+          "end": 54
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_comparison": {
+      "value": "lte",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 43,
+          "end": 54
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_scope": {
+      "value": "per_item",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_budget_negation",
+          "start": 55,
+          "end": 62
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [
+    {
+      "id": "call_351c76f25c9644dc814b4a9de9a96dd5",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "77db0ecca4760070fe12a9547014f7db743791d121960d255add8adba3c9860f",
+      "status": "local_model_missing",
+      "latency_ms": 622,
+      "input_tokens": null,
+      "output_tokens": null,
+      "charge_microusd": 0,
+      "usage_known": false
+    }
+  ],
+  "draft_complete": false,
+  "business_unchanged": true,
+  "question_contract_correct": false,
+  "result": {
+    "state": "failed",
+    "error": "local_model_missing",
+    "replayed": false
+  },
+  "draft_passed": false,
+  "passed": false
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": "research-seeds-0.2",
+  "status": "draft_pending_human_review",
+  "origin": "Team-authored normalization of public facts, not MoMo configuration",
+  "not_a_complete_eligibility_policy": true,
+  "policies": [
+    {
+      "id": "vpbank_seed",
+      "source_id": "vpbank_2026",
+      "facts": {
+        "reward_type": "fixed_discount",
+        "reward_vnd": 10000,
+        "minimum_order_vnd": 20000,
+        "funding_source": "VPBank",
+        "uses_per_participant": 1,
+        "date_start": "2026-02-01",
+        "date_end_text_date": "2026-02-28",
+        "audience_condition": "received_campaign_notification"
+      },
+      "locators": [
+        "Chi tiet the qua",
+        "Doi tuong ap dung",
+        "Dieu kien chuong trinh"
+      ],
+      "unresolved": [
+        "Exact time bounds/timezone require confirmation",
+        "Notice audience must be supplied",
+        "Real identity/history is unavailable"
+      ],
+      "source_is_historical": true
+    },
+    {
+      "id": "guardian_seed",
+      "source_id": "guardian_2026",
+      "facts": {
+        "reward_type": "percentage_discount",
+        "rate_bps": 1000,
+        "cap_vnd": 100000,
+        "minimum_order_vnd": null,
+        "new_registration_required": true,
+        "first_online_order_required": true,
+        "channel": "Guardian_VN_app",
+        "payment_method": "MoMo",
+        "uses_per_participant": 1,
+        "stacking_permitted_in_text": true,
+        "date_start": "2026-04-01",
+        "date_end_text_date": "2026-05-31"
+      },
+      "locators": [
+        "Chi tiet chuong trinh",
+        "Luu y",
+        "Dieu kien dieu khoan"
+      ],
+      "unresolved": [
+        "No minimum amount stated; null is not zero",
+        "Rounding and stacking calculation order are not specified",
+        "Remaining budget unavailable",
+        "Exact time bounds/timezone require confirmation"
+      ],
+      "source_is_historical": true
+    },
+    {
+      "id": "accident_seed",
+      "source_id": "accident_voucher_2026",
+      "facts": {
+        "reward_type": "percentage_discount",
+        "rate_bps": 1000,
+        "cap_vnd": 50000,
+        "minimum_order_vnd": 67500,
+        "coupon_code": "BHTN247",
+        "uses_per_participant_per_service": 1,
+        "date_start": "2026-11-09",
+        "date_end_text_date": "2026-12-31"
+      },
+      "locators": [
+        "2. Doi tuong tham gia",
+        "3. Chi tiet chuong trinh",
+        "5. Dieu kien & dieu khoan"
+      ],
+      "unresolved": [
+        "Identity/bank-link condition wording differs between sections; do not resolve automatically",
+        "Restricted audience definition unavailable",
+        "Rounding and remaining budget unavailable",
+        "Exact time bounds/timezone require confirmation"
+      ]
+    },
+    {
+      "id": "google_play_seed",
+      "source_id": "google_play_first_2026",
+      "facts": {
+        "reward_type": "fixed_discount",
+        "reward_vnd": 20000,
+        "minimum_order_vnd": 21000,
+        "first_google_play_payment_via_momo_required": true,
+        "date_start": "2026-11-05",
+        "date_end_text_date": null,
+        "shared_program_vouchers_per_participant": 1,
+        "stacking_permitted_in_text": false
+      },
+      "locators": [
+        "Chi ti?t ?u ??i",
+        "??i t??ng ?p d?ng",
+        "?i?u ki?n v? ?i?u kho?n"
+      ],
+      "unresolved": [
+        "No end date stated",
+        "Remaining budget and prior program-voucher usage unavailable",
+        "Identity and first-service-use scope require review"
+      ]
+    },
+    {
+      "id": "concung_general_seed",
+      "source_id": "concung_2026",
+      "facts": {
+        "reward_type": "fixed_discount",
+        "reward_vnd": 20000,
+        "minimum_order_vnd": 799000,
+        "coupon_code": "VTSYEUCON",
+        "funding_source": "Vi_Tra_Sau",
+        "merchant": "Con_Cung",
+        "shared_program_uses_per_participant": 1,
+        "excluded_product_group": "milk_for_children_under_two",
+        "date_start": "2026-02-06",
+        "date_end_text_date": "2026-03-06"
+      },
+      "locators": [
+        "Chi ti?t ch??ng tr?nh",
+        "L?u ?",
+        "?i?u ki?n ?i?u kho?n"
+      ],
+      "unresolved": [
+        "Excluded products/catalog must be supplied",
+        "Shared limit across both coupons, not a separate limit per code",
+        "Identity, payment-source eligibility and budget unavailable"
+      ],
+      "source_is_historical": true
+    },
+    {
+      "id": "concung_first_seed",
+      "source_id": "concung_2026",
+      "facts": {
+        "reward_type": "fixed_discount",
+        "reward_vnd": 30000,
+        "minimum_order_vnd": 399000,
+        "coupon_code": "VTSCONCUNG30",
+        "first_vi_tra_sau_payment_required": true,
+        "funding_source": "Vi_Tra_Sau",
+        "shared_program_uses_per_participant": 1,
+        "date_start": "2026-02-06",
+        "date_end_text_date": "2026-03-06"
+      },
+      "locators": [
+        "Chi ti?t ch??ng tr?nh",
+        "L?u ?",
+        "?i?u ki?n ?i?u kho?n"
+      ],
+      "unresolved": [
+        "Same catalog and shared-limit dependencies as concung_general_seed",
+        "Do not infer first-use history from registration date",
+        "Identity and budget unavailable"
+      ],
+      "source_is_historical": true
+    },
+    {
+      "id": "satrafoods_seed",
+      "source_id": "satrafoods_2026",
+      "facts": {
+        "reward_type": "percentage_discount",
+        "rate_bps": 3000,
+        "cap_vnd": 30000,
+        "minimum_order_vnd": null,
+        "merchant": "Satrafoods_Becamex_Binh_Duong",
+        "channel": "in_store_MoMoQR",
+        "uses_per_participant": 1,
+        "date_start": "2026-04-01",
+        "date_end_text_date": "2026-05-17"
+      },
+      "locators": [
+        "Chi ti?t ch??ng tr?nh",
+        "?i?u ki?n ?i?u kho?n"
+      ],
+      "unresolved": [
+        "No minimum amount stated; null is not zero",
+        "Rounding and remaining budget unavailable",
+        "Exact time bounds require confirmation"
+      ],
+      "source_is_historical": true
+    },
+    {
+      "id": "hotel_first_seed",
+      "source_id": "hotel_first_2026",
+      "facts": {
+        "reward_type": "percentage_discount",
+        "rate_bps": 700,
+        "cap_vnd": 500000,
+        "minimum_order_vnd": 0,
+        "coupon_code": "HOTELNEW",
+        "first_hotel_booking_on_momo_travel_required": true,
+        "uses_per_participant": 1,
+        "date_start": "2026-04-15",
+        "date_end_text_date": null
+      },
+      "locators": [
+        "Th?ng tin chi ti?t ?u ??i",
+        "Th?i gian ?p d?ng ?u ??i",
+        "?i?u ki?n & ?i?u kho?n"
+      ],
+      "unresolved": [
+        "No end date stated",
+        "First-service-use is not equivalent to new MoMo user",
+        "Rounding, source-price basis and voucher inventory require review"
+      ]
+    },
+    {
+      "id": "tammi_code_seed",
+      "source_id": "tammi_2026",
+      "facts": {
+        "reward_type": "percentage_discount",
+        "rate_bps": 2000,
+        "cap_vnd": 10000,
+        "minimum_order_vnd": null,
+        "coupon_code": "MMTAMMI",
+        "channel": "Viettel_Tammi",
+        "payment_method": "MoMo",
+        "uses_per_participant": 1,
+        "date_end_text_date": "2026-12-31"
+      },
+      "locators": [
+        "3. Chi ti?t ?u ??i",
+        "5. ?i?u ki?n & ?i?u kho?n"
+      ],
+      "unresolved": [
+        "Audience described broadly in offer table but restricted in terms; preserve both",
+        "Do not merge first-link benefit with MMTAMMI code benefit",
+        "Rounding, exact start time and remaining budget unavailable"
+      ]
+    }
+  ]
+}

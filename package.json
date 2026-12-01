@@ -1,0 +1,6 @@
+{
+  "name": "promotion-workspace-tests",
+  "private": true,
+  "scripts": {"test:ui": "node tests/workspace_dom.cjs"},
+  "devDependencies": {"jsdom": "26.1.0"}
+}

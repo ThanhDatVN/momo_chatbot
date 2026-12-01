@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-27T14:27:02.309863+07:00",
+  "demo_url": "http://127.0.0.1:51205/sales-import",
+  "demo_database": ".runtime/sales-s1-demo.sqlite3",
+  "demo_ready": true,
+  "authenticated_workflow_readback": true,
+  "workspace_id": "sales_import_2a9e1dace0df75f785c3c44a1352de2f",
+  "schema_version": "sales-workflow-0.2",
+  "offers": 16,
+  "facts": 25,
+  "cli_dry_run_created_no_database": true,
+  "user_health_status": 200,
+  "user_readiness_status": 200,
+  "user_metadata_unchanged": true,
+  "real_model_calls": 0
+}

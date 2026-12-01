@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "acceptance_source_still_matches": true,
+  "source_changed": [],
+  "protected_files_since_before_implementation": 335,
+  "protected_changed": [],
+  "missing_document_links": [],
+  "runtime_demo": "http://127.0.0.1:56111/sales-consult",
+  "next": "R2 shop workflow data editing and unified workspace"
+}

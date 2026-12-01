@@ -1,0 +1,124 @@
+{
+  "case": "independent_phrase",
+  "text": "Em chỉ cần sạc cơ bản, cáp C-C có sẵn, máy mẫu C, ngân sách 250k mỗi món.",
+  "expected_slots": {
+    "use_case": "basic_charging",
+    "budget_vnd": 250000
+  },
+  "expected_slots_correct": true,
+  "extraction_mode": "rules",
+  "model_error": null,
+  "extraction_required": false,
+  "extraction_passed": true,
+  "slots": {
+    "device_id": {
+      "value": "device_c",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_independent_phrase",
+          "start": 0,
+          "end": 73
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "product_type": {
+      "value": "charger",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_independent_phrase",
+          "start": 0,
+          "end": 73
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "owned_cable": {
+      "value": "usb_c_usb_c",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_independent_phrase",
+          "start": 0,
+          "end": 73
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "use_case": {
+      "value": "basic_charging",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_independent_phrase",
+          "start": 0,
+          "end": 21
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_vnd": {
+      "value": 250000,
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_independent_phrase",
+          "start": 50,
+          "end": 64
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_comparison": {
+      "value": "lte",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_independent_phrase",
+          "start": 50,
+          "end": 64
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    },
+    "budget_scope": {
+      "value": "per_item",
+      "status": "known",
+      "constraint": "context",
+      "evidence": [
+        {
+          "message_id": "quality_independent_phrase",
+          "start": 65,
+          "end": 72
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [],
+  "draft_complete": false,
+  "business_unchanged": true,
+  "question_contract_correct": false,
+  "result": {
+    "state": "failed",
+    "error": "local_model_missing",
+    "replayed": false
+  },
+  "draft_passed": false,
+  "passed": false
+}

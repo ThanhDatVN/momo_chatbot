@@ -1,0 +1,16 @@
+{
+  "env_present": {
+    "OPENAI_API_KEY": false,
+    "PROMOTION_OPENAI_MODEL": false,
+    "PROMOTION_INPUT_USD_PER_MILLION": false,
+    "PROMOTION_OUTPUT_USD_PER_MILLION": false,
+    "PROMOTION_PUBLIC_URL": false
+  },
+  "real_model_calls_this_session": 0,
+  "public_url": null,
+  "canonical_ledger_read_only": {
+    "charged_or_reserved_microusd": 0,
+    "calls": 0,
+    "cap_microusd": 5000000
+  }
+}

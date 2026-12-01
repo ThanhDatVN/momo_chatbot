@@ -1,0 +1,19 @@
+{
+  "schema_version": "sales-reference-facts-0.1",
+  "observed_date": "2026-11-27",
+  "origin": "team_transcribed_facts_from_official_sources",
+  "review_status": "pending_human_review",
+  "reviewer": null,
+  "limitations": ["Not a human-approved compatibility matrix", "No retail VND prices, shop stock, supplier warranty or Vietnamese shop return policies were sourced", "Source titles/model identifiers are retained; long descriptions and images are not copied"],
+  "products": [
+    {"id":"ref_apple_20w","name":"Apple 20W USB-C Power Adapter","source_id":"apple_adapter20","source_locator":"Product Information; Tech Specs","facts":{"category":"charger","output_connector":"usb_c","max_output_w":20,"cable_included":false},"not_stated":{"shop_price_vnd":null,"stock":null}},
+    {"id":"ref_apple_c60_1m","name":"Apple 60W USB-C Charge Cable (1 m)","source_id":"apple_cable60","source_locator":"Product Information; Overview","facts":{"category":"cable","connector_a":"usb_c","connector_b":"usb_c","length_cm":100,"max_charging_w":60,"data_class":"usb_2"},"not_stated":{"video_output_supported":null,"shop_price_vnd":null,"stock":null}},
+    {"id":"ref_apple_cl_1m","name":"Apple USB-C to Lightning Cable (1 m)","source_id":"apple_cable_lightning","source_locator":"Product Information; Overview","facts":{"category":"cable","connector_a":"usb_c","connector_b":"lightning","length_cm":100},"not_stated":{"max_charging_w":null,"shop_price_vnd":null,"stock":null}},
+    {"id":"ref_anker_a2637_eu","name":"Anker 511 Charger Nano Pro A2637 (EU source)","source_id":"anker_a2637_eu","source_locator":"Compatibility; Specs; Notes","facts":{"category":"charger","output_connector":"usb_c","max_output_w":20},"restrictions":["Source explicitly excludes Samsung Super Fast Charging for the listed S20/S21/Note models", "A USB-C or Lightning cable appropriate to the device is required and sold separately"],"not_stated":{"verified_iphone15_fast_charge_pair":null,"shop_price_vnd":null,"stock":null}},
+    {"id":"ref_anker_a2147","name":"Anker Nano Charger A2147 (30W, US source)","source_id":"anker_a2147_us","source_locator":"Specifications","facts":{"category":"charger","output_connector":"usb_c","output_port_count":1,"max_output_w":30},"not_stated":{"all_device_compatibility":null,"shop_price_vnd":null,"stock":null}}
+  ],
+  "devices": [
+    {"id":"ref_iphone13","name":"iPhone 13","source_id":"apple_iphone13","source_locator":"External Buttons and Connectors; In the Box","facts":{"connector":"lightning","bundled_cable":"usb_c_to_lightning"}},
+    {"id":"ref_iphone15","name":"iPhone 15","source_id":"apple_iphone15","source_locator":"Charging and Expansion; Power and Battery","facts":{"connector":"usb_c"},"restrictions":["Charging-performance claims require the actual adapter, cable and conditions; not inferred from connector alone"]}
+  ]
+}

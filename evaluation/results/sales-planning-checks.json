@@ -1,0 +1,48 @@
+{
+  "checked_for_client_date": "2026-11-27",
+  "timezone": "Asia/Saigon",
+  "kind": "documentation_and_existing_baseline_hash_checks_not_new_runtime_acceptance",
+  "passed": true,
+  "documents_checked": 24,
+  "local_links_checked": 423,
+  "errors": [],
+  "prompt_blocks": 7,
+  "each_prompt_has_handoff_and_roadmap": true,
+  "existing_runtime_baseline": {
+    "report": "evaluation/results/sales-v1-checks.json",
+    "passed": true,
+    "ui_revision": "sales-experience-0.1",
+    "python_counts": [
+      93,
+      7
+    ],
+    "dom_scenarios": 21,
+    "suite_rerun_this_update": false,
+    "source_hashes_checked": 80,
+    "stale_source_hashes": []
+  },
+  "starter_manifest_files_checked": 15,
+  "stale_starter_files": [],
+  "documentation_sha256": {
+    "README.md": "2b361f6692e83d5e001b5d6d8b225ba74808097343fd581cba168c676f5434f8",
+    "HANDOFF.md": "82a2a717185b921522cdec29b3887a279f36b8f287adc3e0f28236df549e0ef0",
+    "topic/README.md": "a37508e7f3efa74492636c84b013042f371f6f3afe08234bc4e3d157e526a7f8",
+    "topic/product-brief.md": "41977be4fa2848943434f003ed4962fad78d6d7eb755be6f3a2619d9e5f85a54",
+    "topic/sales-assistant.md": "fccdd54bc4eb139abbfa1c6f4e487d8c6d88cadeda67cf3f94b761b8d95c2ed1",
+    "topic/sales-research.md": "29f9dc3703273349bf0808fc86b44b89cba1cba211c326d94130590aaf2db137",
+    "topic/sales-feature-spec.md": "972dad0406f5933ce3f0546fc1f5e6a9c32b11e61ab08ec3ccf91853bfe84550",
+    "topic/sales-experience.md": "20b228b22900ee722965b60fd83f111eac1ba5407452703b04a4aa9aa5a7d4e7",
+    "topic/sales-local-implementation.md": "4f9e90d32ceed37cda074d7291c6369cbdbd954dd44ba8d8b226830e8e49cd5c",
+    "topic/execution-plan.md": "1577d960c93ab4e52d8637151e40e12798c0ab94fc123f22a5b565d9ed938693",
+    "topic/sources.md": "26015da17b11fa0f4e40cd7e67bf9f33ee37655c6bc33fa272fbfc61be52df29",
+    "topic/sales-improvement-roadmap.md": "3a78f040b5b1f2c3eaabf5b4d7d66f6660218d1155f9e2ffc06a31c6e0119226",
+    "topic/sales-milestone-prompts.md": "d8de14fc71110cf71c1531dd9d71b744c17540f781750c1b0e1c6c4f8e0dfe41"
+  },
+  "real_model_calls_this_update": 0,
+  "actual_api_charge_this_update_usd": 0,
+  "limits": [
+    "No application features implemented in this planning update",
+    "New milestones remain pending implementation and acceptance",
+    "Existing real-model, human review, visual browser and public-hosting gates remain open"
+  ]
+}

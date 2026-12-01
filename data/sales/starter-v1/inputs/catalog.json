@@ -1,0 +1,268 @@
+[
+  {
+    "active": true,
+    "category": "charger",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": 20,
+      "output_connector": "usb_c"
+    },
+    "id": "charger_c20_a",
+    "name": "Sạc mẫu C20 A",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 220000,
+    "source_id": "team_demo_spec",
+    "stock": 8
+  },
+  {
+    "active": true,
+    "category": "charger",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": 20,
+      "output_connector": "usb_c"
+    },
+    "id": "charger_c20_b",
+    "name": "Sạc mẫu C20 B",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 200000,
+    "source_id": "team_demo_spec",
+    "stock": 4
+  },
+  {
+    "active": true,
+    "category": "charger",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": 30,
+      "output_connector": "usb_c"
+    },
+    "id": "charger_c30",
+    "name": "Sạc mẫu C30",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 280000,
+    "source_id": "team_demo_spec",
+    "stock": 3
+  },
+  {
+    "active": true,
+    "category": "charger",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": 10,
+      "output_connector": "usb_a"
+    },
+    "id": "charger_a",
+    "name": "Sạc mẫu cổng A",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 99000,
+    "source_id": "team_demo_spec",
+    "stock": 6
+  },
+  {
+    "active": true,
+    "category": "cable",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "connector_a": "usb_c",
+      "connector_b": "usb_c"
+    },
+    "id": "cable_cc",
+    "name": "Cáp mẫu C–C",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 110000,
+    "source_id": "team_demo_spec",
+    "stock": 10
+  },
+  {
+    "active": true,
+    "category": "cable",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "connector_a": "usb_c",
+      "connector_b": "lightning"
+    },
+    "id": "cable_cl",
+    "name": "Cáp mẫu C–Lightning",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 99000,
+    "source_id": "team_demo_spec",
+    "stock": 6
+  },
+  {
+    "active": true,
+    "category": "cable",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "connector_a": "usb_c",
+      "connector_b": "usb_c"
+    },
+    "id": "cable_fraction",
+    "name": "Cáp mẫu giá lẻ",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 100005,
+    "source_id": "team_demo_spec",
+    "stock": 7
+  },
+  {
+    "active": true,
+    "category": "cable",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "connector_a": null,
+      "connector_b": null
+    },
+    "id": "cable_unknown",
+    "name": "Cáp mẫu thiếu thông số",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 29000,
+    "source_id": "team_demo_spec",
+    "stock": 4
+  },
+  {
+    "active": true,
+    "category": "charger",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": null,
+      "output_connector": "usb_c"
+    },
+    "id": "charger_price_unknown",
+    "name": "Sạc mẫu chờ báo giá",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": null,
+    "source_id": "team_demo_spec",
+    "stock": 2
+  },
+  {
+    "active": true,
+    "category": "charger",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": 20,
+      "output_connector": "usb_c"
+    },
+    "id": "charger_sold_out",
+    "name": "Sạc mẫu hết hàng",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 150000,
+    "source_id": "team_demo_spec",
+    "stock": 0
+  },
+  {
+    "active": true,
+    "category": "charger",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": 20,
+      "output_connector": "usb_c"
+    },
+    "id": "charger_stock_unknown",
+    "name": "Sạc mẫu chưa xác nhận tồn",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 180000,
+    "source_id": "team_demo_spec",
+    "stock": null
+  },
+  {
+    "active": true,
+    "category": "battery",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "max_w": null,
+      "output_connector": "usb_c"
+    },
+    "id": "battery",
+    "name": "Pin dự phòng mẫu",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 300000,
+    "source_id": "team_demo_spec",
+    "stock": 3
+  },
+  {
+    "active": true,
+    "category": "case",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "fixture_device": "device_l"
+    },
+    "id": "case_13",
+    "name": "Ốp mẫu cho thiết bị L",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 20000,
+    "source_id": "team_demo_spec",
+    "stock": 8
+  },
+  {
+    "active": true,
+    "category": "case",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "fixture_device": "device_c"
+    },
+    "id": "case_15",
+    "name": "Ốp mẫu cho thiết bị C",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 20000,
+    "source_id": "team_demo_spec",
+    "stock": 8
+  },
+  {
+    "active": true,
+    "category": "accessory",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {
+      "fixture_device": null
+    },
+    "id": "protector",
+    "name": "Miếng bảo vệ mẫu",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 15000,
+    "source_id": "team_demo_spec",
+    "stock": 9
+  },
+  {
+    "active": false,
+    "category": "accessory",
+    "description": "Sản phẩm hoàn toàn giả lập cho kiểm thử quy trình; không phải hàng/giá của hãng hoặc MoMo.",
+    "facts": {},
+    "id": "inactive",
+    "name": "Phụ kiện mẫu ngừng bán",
+    "observed_at": "2026-11-27T10:00:00+07:00",
+    "offer_version": 1,
+    "origin": "team_authored_synthetic",
+    "price_vnd": 19000,
+    "source_id": "team_demo_spec",
+    "stock": 5
+  }
+]

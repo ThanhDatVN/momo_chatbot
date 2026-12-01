@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "scenarios": {
+    "empty_state_has_one_action": true,
+    "import_timeout_reload_replays_same_workspace": true,
+    "today_opens_same_customer_and_conversation": true,
+    "source_escape_returns_keyboard_focus": true,
+    "prequote_selection_and_form_restore": true,
+    "quote_timeout_replays_without_duplicate": true,
+    "ready_quote_requires_explicit_review": true,
+    "stale_diff_survives_reload_and_requires_review": true,
+    "happy_path_one_draft_never_paid_or_reserved": true,
+    "quote_to_handoff_preserves_customer_conversation_and_draft_order": true,
+    "handoff_packet_copy_is_not_sent": true,
+    "manual_task_overdue_flows_back_to_today": true,
+    "missing_data_has_question_copy_and_queue_reason": true,
+    "quota_keeps_message_and_correction_after_reload": true,
+    "changed_input_reconciles_old_mutation_before_new_write": true,
+    "customer_correction_uses_native_profile_history": true,
+    "no_match_keeps_constraints_and_offers_handoff": true,
+    "queue_error_retains_snapshot_and_has_explicit_retry": true,
+    "single_primary_accessible_status_and_legacy_preservation": true
+  },
+  "visual_browser_qa": false,
+  "provider_errors": "injected transport only",
+  "real_model_calls": 0
+}

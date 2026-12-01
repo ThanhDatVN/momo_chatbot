@@ -1,0 +1,12 @@
+{
+  "date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "status": "NOT_VERIFIED",
+  "attempts": [
+    {"tool": "cua.getState", "result": "The browser access host is unavailable", "browsers": []},
+    {"tool": "cua.computer.launch_app Chrome", "result": "Computer Use app approval timed out"}
+  ],
+  "visual_browser_pass": false,
+  "dom_http_is_separate_evidence": true,
+  "remaining": ["desktop 1440", "tablet 768", "mobile 390/360", "zoom 200%", "keyboard/focus", "long source and stale/error layouts"]
+}

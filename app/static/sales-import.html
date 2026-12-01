@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhập dữ liệu demo · Sales Lab</title><link rel="stylesheet" href="/assets/sales.css">
+<style>body{display:block}main{margin:auto;max-width:1000px;padding:24px}textarea{width:100%;min-height:240px;font-family:monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere}button,input{margin:8px 4px 8px 0}a{display:inline-block;margin:8px 0}section{margin:20px 0}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #ddd}</style>
+<script src="/assets/sales-import.js" defer></script></head>
+<body><main><a href="/">← Bàn làm việc</a><h1>Nhập dữ liệu vào demo mới</h1>
+<p>Phụ kiện điện thoại giả lập. Dữ liệu đang dùng của bạn được giữ nguyên. Facts công khai chưa được duyệt nằm riêng với giá và tồn demo.</p>
+<p>Ở mốc này có thể xem dữ liệu đã nhập. Tư vấn nhiều lượt, báo giá và bàn giao sẽ được nối ở các mốc tiếp theo.</p>
+<label for="import-name">Tên workspace demo mới</label><input id="import-name" maxlength="120" value="Demo phụ kiện điện thoại">
+<section><button id="load-starter">Nạp bộ dữ liệu mẫu</button>
+<label for="import-file">Hoặc chọn gói JSON 0.2</label><input id="import-file" type="file" accept="application/json,.json">
+<label for="import-json">Dữ liệu để xem trước</label><textarea id="import-json" spellcheck="false"></textarea></section>
+<button id="preview-import">Xem trước, không ghi dữ liệu</button>
+<button id="commit-import" disabled>Tạo workspace demo mới</button>
+<button id="another-import" hidden>Bắt đầu demo khác</button>
+<p id="import-status" role="status" aria-live="polite"></p>
+<section id="import-preview" aria-label="Kết quả xem trước"></section>
+<section id="import-result" aria-label="Workspace vừa nhập"></section>
+<details><summary>Chi tiết dữ liệu và nguồn</summary><pre id="import-details"></pre></details>
+</main></body></html>

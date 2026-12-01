@@ -1,0 +1,43 @@
+{
+  "checked_date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "sources": {
+    "rules": {
+      "url": "https://techday.momo.vn/assets/docs/the-le-cuoc-thi.pdf",
+      "sha256": "5f276a46aa7dce8a85b5f6891490564f7821927ee27496649a4b167e3b394bcb",
+      "bytes": 274278,
+      "http_status": 200
+    },
+    "exam": {
+      "url": "https://techday.momo.vn/content/exam.json",
+      "sha256": "fe9d3e6329c7f13b109bb2f640d1d270f2da133cf37f3aa36de694fafc4c92c1",
+      "bytes": 4227,
+      "http_status": 200
+    }
+  },
+  "submission_deadline": "2026-12-03T23:59:59+07:00",
+  "registration_deadline": "2026-11-27T23:59:59+07:00",
+  "maintain_until": "2026-12-11T23:59:59+07:00",
+  "guide": {
+    "format": "PDF",
+    "max_pages": 1,
+    "paper": "A4",
+    "requires_working_public_url": true
+  },
+  "slides": {
+    "format": "PDF",
+    "max_pages": 10
+  },
+  "video": {
+    "format": "MP4",
+    "max_seconds": 180,
+    "requires_actual_running_product_capture": true
+  },
+  "source": {
+    "format": "ZIP",
+    "requires_readme_disclosures": true
+  },
+  "changes_after_submission_deadline_allowed": false,
+  "form_submitted": false,
+  "terms_accepted": false
+}

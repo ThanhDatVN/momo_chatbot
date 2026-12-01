@@ -1,0 +1,41 @@
+{
+  "ollama_cli_available": false,
+  "openai_key_present": false,
+  "openai_model_configured": false,
+  "real_model_extraction_calls": 0,
+  "api_charge_microusd": 0,
+  "ollama_status": "unavailable",
+  "ollama_error_type": "ConnectTimeout",
+  "ollama_probe_latency_ms": 2534,
+  "env_present": {
+    "OPENAI_API_KEY": false,
+    "PROMOTION_OPENAI_MODEL": false,
+    "PROMOTION_INPUT_USD_PER_MILLION": false,
+    "PROMOTION_OUTPUT_USD_PER_MILLION": false,
+    "AWS_PROFILE": false,
+    "AWS_ACCESS_KEY_ID": false,
+    "GOOGLE_APPLICATION_CREDENTIALS": false,
+    "PROMOTION_PUBLIC_URL": false
+  },
+  "installed_cli": {
+    "docker": true,
+    "aws": false,
+    "az": false,
+    "gcloud": false,
+    "railway": false,
+    "flyctl": false,
+    "modal": false,
+    "ssh": true
+  },
+  "production_env_file_present": false,
+  "host_account_confirmed": false,
+  "public_url": null,
+  "render_plugin": "available but not installed/connected at discovery; no host account accessed",
+  "canonical_ledger_read_only": {
+    "charged_or_reserved_microusd": 0,
+    "calls": 0,
+    "cap_microusd": 5000000
+  },
+  "docker_daemon_available": false,
+  "docker_daemon_error": "engine pipe missing/unavailable"
+}

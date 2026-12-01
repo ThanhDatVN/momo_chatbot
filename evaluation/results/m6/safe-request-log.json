@@ -1,0 +1,434 @@
+[
+  {
+    "event": "http_request",
+    "request_id": "16dd74194b5a45d3ba53d2eb1fb18045",
+    "method": "GET",
+    "route": "/ready",
+    "status": 200,
+    "latency_ms": 27.751
+  },
+  {
+    "event": "http_request",
+    "request_id": "0825343910ff45edbf6f8f1be86beb3a",
+    "method": "POST",
+    "route": "/api/samples/{sample_id}/projects",
+    "status": 200,
+    "latency_ms": 32.541
+  },
+  {
+    "event": "http_request",
+    "request_id": "1c831232ec0044868cdfd49e6a53c026",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/draft/initialize",
+    "status": 200,
+    "latency_ms": 14.807
+  },
+  {
+    "event": "http_request",
+    "request_id": "3b66dc976b754231bf8518c5f044e5dc",
+    "method": "PUT",
+    "route": "/api/projects/{project_id}/draft",
+    "status": 200,
+    "latency_ms": 14.416
+  },
+  {
+    "event": "http_request",
+    "request_id": "ab8b817baa22481bb14393138d19321d",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/approve",
+    "status": 200,
+    "latency_ms": 14.198
+  },
+  {
+    "event": "http_request",
+    "request_id": "1ead61c8fb924715971c05bb82075804",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/runs",
+    "status": 200,
+    "latency_ms": 87.689
+  },
+  {
+    "event": "http_request",
+    "request_id": "cdb4e242eafa4419888da3396d21b107",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 26.002
+  },
+  {
+    "event": "http_request",
+    "request_id": "80cff219dfe345adb4bd50338ff9e166",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}",
+    "status": 404,
+    "latency_ms": 1.764
+  },
+  {
+    "event": "http_request",
+    "request_id": "fe02774d1ebc4c65bc0a609ee634deed",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}",
+    "status": 200,
+    "latency_ms": 39.589
+  },
+  {
+    "event": "http_request",
+    "request_id": "f12060a774604332b35b544c5286e12d",
+    "method": "POST",
+    "route": "/api/samples/{sample_id}/projects",
+    "status": 200,
+    "latency_ms": 31.944
+  },
+  {
+    "event": "http_request",
+    "request_id": "5c6d27eca58a4fff97f20e7280d2bf63",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/draft/initialize",
+    "status": 200,
+    "latency_ms": 12.013
+  },
+  {
+    "event": "http_request",
+    "request_id": "08d09e8412874df0ab9fd2d159e63637",
+    "method": "PUT",
+    "route": "/api/projects/{project_id}/draft",
+    "status": 200,
+    "latency_ms": 13.279
+  },
+  {
+    "event": "http_request",
+    "request_id": "38def8980f874aeba0ee92c493a5c3ea",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/approve",
+    "status": 200,
+    "latency_ms": 13.349
+  },
+  {
+    "event": "http_request",
+    "request_id": "8463f6175efa48a78bbf9253ec149858",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/runs",
+    "status": 200,
+    "latency_ms": 137.236
+  },
+  {
+    "event": "http_request",
+    "request_id": "c62e2a81e9ac4879a5eb6906d602869c",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 37.662
+  },
+  {
+    "event": "http_request",
+    "request_id": "4578a582a8e64434b37fec359ff725e2",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}",
+    "status": 404,
+    "latency_ms": 0.895
+  },
+  {
+    "event": "http_request",
+    "request_id": "77b2ac576f7645799ad7456118d471aa",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}",
+    "status": 200,
+    "latency_ms": 65.696
+  },
+  {
+    "event": "http_request",
+    "request_id": "75591999afcb4acf9d265a974eb7d18d",
+    "method": "POST",
+    "route": "/api/samples/{sample_id}/projects",
+    "status": 200,
+    "latency_ms": 24.581
+  },
+  {
+    "event": "http_request",
+    "request_id": "9ddf4891d04540d3ae103720c00d0a10",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/draft/initialize",
+    "status": 200,
+    "latency_ms": 11.898
+  },
+  {
+    "event": "http_request",
+    "request_id": "28f92df2618345c486c069f75650f5f9",
+    "method": "PUT",
+    "route": "/api/projects/{project_id}/draft",
+    "status": 200,
+    "latency_ms": 13.014
+  },
+  {
+    "event": "http_request",
+    "request_id": "2ef578ccf5024917af8e284fe3788167",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/approve",
+    "status": 200,
+    "latency_ms": 12.55
+  },
+  {
+    "event": "http_request",
+    "request_id": "d26d49db2ca644d295b9cb21370915af",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/runs",
+    "status": 200,
+    "latency_ms": 80.927
+  },
+  {
+    "event": "http_request",
+    "request_id": "bd9a42c5e5a1478ab5af26172b0623c7",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 24.82
+  },
+  {
+    "event": "http_request",
+    "request_id": "fc11bd6aff9a4739b8a4952cbe0aec9e",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}",
+    "status": 404,
+    "latency_ms": 1.225
+  },
+  {
+    "event": "http_request",
+    "request_id": "c24fa3ef7c2c45e6b1a0a4471930cc38",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}",
+    "status": 200,
+    "latency_ms": 58.656
+  },
+  {
+    "event": "http_request",
+    "request_id": "1abac031bc1a4f3198b88763f32f73ef",
+    "method": "GET",
+    "route": "/health",
+    "status": 200,
+    "latency_ms": 1.504
+  },
+  {
+    "event": "http_request",
+    "request_id": "5c23c5bd6994413b8494850eaff501a2",
+    "method": "GET",
+    "route": "/ready",
+    "status": 200,
+    "latency_ms": 27.351
+  },
+  {
+    "event": "http_request",
+    "request_id": "bbbe5ea84998435289095addc2a1c1e6",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 9.751
+  },
+  {
+    "event": "http_request",
+    "request_id": "a7f371532ff44f90a83ed092fbb52b98",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 28.191
+  },
+  {
+    "event": "http_request",
+    "request_id": "fcba14e581e84cce8884040358a579b1",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 10.885
+  },
+  {
+    "event": "http_request",
+    "request_id": "143bbce00cb3427f84eb225f6de46097",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 57.572
+  },
+  {
+    "event": "http_request",
+    "request_id": "1db9d650f97341b4a4795b95a1889c40",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 7.97
+  },
+  {
+    "event": "http_request",
+    "request_id": "02a1bc22f94c4ba1be05c233f3eae34b",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 26.639
+  },
+  {
+    "event": "http_request",
+    "request_id": "e090f93b963446ca82d5870a6ce9af6c",
+    "method": "GET",
+    "route": "/ready",
+    "status": 200,
+    "latency_ms": 27.543
+  },
+  {
+    "event": "http_request",
+    "request_id": "c4fbd45e651a4421b2f4496779fd2eed",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 10.639
+  },
+  {
+    "event": "http_request",
+    "request_id": "0d5946ffeb3443ba89d82866a7383060",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 28.176
+  },
+  {
+    "event": "http_request",
+    "request_id": "47f047ea8c7e4ad7bac06a586eb7b0fd",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 11.322
+  },
+  {
+    "event": "http_request",
+    "request_id": "381fedaa8da4402681ce2f0ce6b8cb48",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 43.389
+  },
+  {
+    "event": "http_request",
+    "request_id": "b7645a50f6e840de980fbff930f7c6ce",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 8.135
+  },
+  {
+    "event": "http_request",
+    "request_id": "7e29d180f4ff42e2a7facef06847467a",
+    "method": "GET",
+    "route": "/api/projects/{project_id}/runs/{run_id}/export",
+    "status": 200,
+    "latency_ms": 24.95
+  },
+  {
+    "event": "http_request",
+    "request_id": "cd54c9be019c40ca8c4c6a80532f8a5e",
+    "method": "GET",
+    "route": "/ready",
+    "status": 200,
+    "latency_ms": 27.468
+  },
+  {
+    "event": "http_request",
+    "request_id": "dcec55293e14431290f18319dbe94691",
+    "method": "POST",
+    "route": "/api/samples/{sample_id}/projects",
+    "status": 200,
+    "latency_ms": 26.312
+  },
+  {
+    "event": "http_request",
+    "request_id": "7f48c6ebf02b4a238e31528ecb9fbc24",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/draft/initialize",
+    "status": 200,
+    "latency_ms": 13.967
+  },
+  {
+    "event": "http_request",
+    "request_id": "9d340997c2d74f298c85e0024afd572a",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/extract",
+    "status": 504,
+    "latency_ms": 75.623
+  },
+  {
+    "event": "http_request",
+    "request_id": "ff5e80ae22ab457982792c087e41089b",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 3.22
+  },
+  {
+    "event": "http_request",
+    "request_id": "df1ce871c6cf4b72b465045b61afab41",
+    "method": "GET",
+    "route": "/ready",
+    "status": 200,
+    "latency_ms": 27.295
+  },
+  {
+    "event": "http_request",
+    "request_id": "24bc7f56226245568bb3e6bd2690bce4",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 3.781
+  },
+  {
+    "event": "http_request",
+    "request_id": "d08a1c91d47140a08596de15ebe7e7cd",
+    "method": "GET",
+    "route": "/ready",
+    "status": 200,
+    "latency_ms": 27.806
+  },
+  {
+    "event": "http_request",
+    "request_id": "c1113bad7e85423c824360cb5ed3f247",
+    "method": "POST",
+    "route": "/api/samples/{sample_id}/projects",
+    "status": 200,
+    "latency_ms": 216.024
+  },
+  {
+    "event": "http_request",
+    "request_id": "a4bf9daf4ee047c8a40e1f1110131bff",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/draft/initialize",
+    "status": 200,
+    "latency_ms": 14.367
+  },
+  {
+    "event": "http_request",
+    "request_id": "e02e103e609547a3b0d3825741e2c6ce",
+    "method": "POST",
+    "route": "/api/projects/{project_id}/extract",
+    "status": 429,
+    "latency_ms": 8.794
+  },
+  {
+    "event": "http_request",
+    "request_id": "ac6ff5e52a144a37ae8b78864eaad783",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 3.487
+  },
+  {
+    "event": "http_request",
+    "request_id": "b86bfdc3cf2d4325b8d7cd39f8536730",
+    "method": "GET",
+    "route": "/ready",
+    "status": 200,
+    "latency_ms": 27.224
+  },
+  {
+    "event": "http_request",
+    "request_id": "fcab1f004cde446a9ae0669a9eaf475c",
+    "method": "GET",
+    "route": "/api/projects/{project_id}",
+    "status": 200,
+    "latency_ms": 4.283
+  }
+]

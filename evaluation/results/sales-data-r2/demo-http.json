@@ -1,0 +1,10 @@
+{
+  "origin": "http://127.0.0.1:57666",
+  "ready": true,
+  "html": true,
+  "root_uses_new_data_page": true,
+  "legacy_preserved": true,
+  "served_js_matches_source": true,
+  "unauthorized_is_404": true,
+  "passed": true
+}

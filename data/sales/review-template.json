@@ -1,0 +1,17 @@
+{
+  "schema_version": "sales-independent-review-0.1",
+  "case_id": null,
+  "created_by": null,
+  "reviewer": null,
+  "reviewer_role": null,
+  "reviewed_at": null,
+  "status": "pending",
+  "source_ids": [],
+  "source_fields_checked": [],
+  "scenario_inputs": null,
+  "expected_before_seeing_model_or_generated_labels": null,
+  "arithmetic_working": null,
+  "unresolved_questions": [],
+  "adjudication": null,
+  "notes": "Blank template. A real reviewer must fill it; do not place completed reviews under starter-v1 because regeneration overwrites generated files."
+}

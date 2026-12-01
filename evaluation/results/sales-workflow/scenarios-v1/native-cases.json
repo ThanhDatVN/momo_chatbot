@@ -1,0 +1,474 @@
+{
+  "passed": true,
+  "native_consultation_count": 32,
+  "quote_count": 17,
+  "human_review": "pending",
+  "cases": [
+    {
+      "scenario_id": "need_model",
+      "consultation_state": "needs_information",
+      "passed": true
+    },
+    {
+      "scenario_id": "need_scope",
+      "consultation_state": "needs_information",
+      "passed": true
+    },
+    {
+      "scenario_id": "multi_turn",
+      "consultation_state": "ready_for_quote",
+      "passed": true
+    },
+    {
+      "scenario_id": "correct_model",
+      "consultation_state": "ready_for_quote",
+      "passed": true
+    },
+    {
+      "scenario_id": "lower_budget",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "blocked",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 320000,
+        "required_reason": "hard_budget_exceeded",
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "blocked",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 320000
+      }
+    },
+    {
+      "scenario_id": "owns_cable",
+      "consultation_state": "ready_for_quote",
+      "passed": true
+    },
+    {
+      "scenario_id": "stop_sales",
+      "consultation_state": "stopped",
+      "passed": true
+    },
+    {
+      "scenario_id": "conflicting_model",
+      "consultation_state": "needs_information",
+      "passed": true
+    },
+    {
+      "scenario_id": "lightning_pair",
+      "consultation_state": "ready_for_quote",
+      "passed": true
+    },
+    {
+      "scenario_id": "unknown_connectors",
+      "consultation_state": "needs_verification",
+      "passed": true
+    },
+    {
+      "scenario_id": "video_unknown",
+      "consultation_state": "needs_verification",
+      "passed": true
+    },
+    {
+      "scenario_id": "fast_charge_unknown",
+      "consultation_state": "needs_verification",
+      "passed": true
+    },
+    {
+      "scenario_id": "wrong_case",
+      "consultation_state": "no_match",
+      "passed": true
+    },
+    {
+      "scenario_id": "right_case",
+      "consultation_state": "ready_for_quote",
+      "passed": true
+    },
+    {
+      "scenario_id": "pickup",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 0,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 300000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 0,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 300000
+      }
+    },
+    {
+      "scenario_id": "far_shipping",
+      "consultation_state": "needs_information",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 45000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 345000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 45000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 345000
+      }
+    },
+    {
+      "scenario_id": "shipping_unknown",
+      "consultation_state": "needs_information",
+      "passed": true,
+      "expected_independent": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": null,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": null,
+        "required_reason": "shipping_unknown",
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": null,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": null
+      }
+    },
+    {
+      "scenario_id": "member_yes",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 20000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 330000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 20000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 330000
+      }
+    },
+    {
+      "scenario_id": "member_no",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000
+      }
+    },
+    {
+      "scenario_id": "member_unknown",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": null,
+        "other_charges_vnd": 0,
+        "payable_vnd": null,
+        "required_reason": "promotion_flag_unknown",
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": null,
+        "other_charges_vnd": 0,
+        "payable_vnd": null
+      }
+    },
+    {
+      "scenario_id": "wrong_channel",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000
+      }
+    },
+    {
+      "scenario_id": "used_voucher",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000
+      }
+    },
+    {
+      "scenario_id": "threshold_30",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 320000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 320000
+      }
+    },
+    {
+      "scenario_id": "rounding",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "shipping_vnd": 20000,
+        "discount_vnd": 10001,
+        "other_charges_vnd": 0,
+        "payable_vnd": 110004,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 100005,
+        "shipping_vnd": 20000,
+        "discount_vnd": 10001,
+        "other_charges_vnd": 0,
+        "payable_vnd": 110004
+      }
+    },
+    {
+      "scenario_id": "tax_unknown",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": null,
+        "required_reason": "tax_mode_unknown",
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": null
+      }
+    },
+    {
+      "scenario_id": "extra_fee",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 9999,
+        "payable_vnd": 329999,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 9999,
+        "payable_vnd": 329999
+      }
+    },
+    {
+      "scenario_id": "quantity_two",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 660000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 650000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 660000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 30000,
+        "other_charges_vnd": 0,
+        "payable_vnd": 650000
+      }
+    },
+    {
+      "scenario_id": "quantity_short",
+      "consultation_state": "no_match",
+      "passed": true,
+      "expected_independent": {
+        "status": "blocked",
+        "subtotal_vnd": 447000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 467000,
+        "required_reason": "insufficient_stock",
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "blocked",
+        "subtotal_vnd": 447000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 467000
+      }
+    },
+    {
+      "scenario_id": "price_changes",
+      "consultation_state": "ready_for_quote",
+      "passed": true
+    },
+    {
+      "scenario_id": "stock_changes",
+      "consultation_state": "ready_for_quote",
+      "passed": true
+    },
+    {
+      "scenario_id": "expired_coupon",
+      "consultation_state": "ready_for_quote",
+      "passed": true,
+      "expected_independent": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000,
+        "required_reason": null,
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "ready_for_draft",
+        "subtotal_vnd": 330000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 350000
+      }
+    },
+    {
+      "scenario_id": "stock_unknown",
+      "consultation_state": "needs_verification",
+      "passed": true,
+      "expected_independent": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 195000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 215000,
+        "required_reason": "stock_unknown",
+        "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+      },
+      "quote_actual": {
+        "status": "needs_clarification",
+        "subtotal_vnd": 195000,
+        "shipping_vnd": 20000,
+        "discount_vnd": 0,
+        "other_charges_vnd": 0,
+        "payable_vnd": 215000
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "result": {
+    "state": "failed",
+    "error": "ai_invalid_response",
+    "replayed": false
+  },
+  "error": "AssertionError [ERR_ASSERTION]: {\"state\":\"failed\",\"error\":\"ai_invalid_response\",\"replayed\":false}\n+ actual - expected\n\n+ 'failed'\n- 'complete'\n\n    at C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\tests\\ai_real_dom.cjs:15:9\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at process.processTimers (node:internal/timers:568:9)"
+}

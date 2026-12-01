@@ -1,0 +1,44 @@
+{
+  "case": "simple_device",
+  "text": "Mình dùng thiết bị mẫu C.",
+  "expected_slots": {
+    "device_id": "device_c"
+  },
+  "expected_slots_correct": true,
+  "extraction_mode": "fallback",
+  "model_error": "local_model_unavailable",
+  "extraction_required": true,
+  "extraction_passed": false,
+  "slots": {
+    "device_id": {
+      "value": "device_c",
+      "status": "known",
+      "constraint": "hard",
+      "evidence": [
+        {
+          "message_id": "quality_simple_device",
+          "start": 0,
+          "end": 25
+        }
+      ],
+      "supersedes_revision": null,
+      "alternatives": []
+    }
+  },
+  "need_calls": [
+    {
+      "id": "call_ada0466c72b74740b4300697a94bdf07",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "model_result": true,
+      "prompt_hash": "ad75804b0cf2d675642dfd5037bd561592e90d10341daddaf9b82733ab355f98",
+      "status": "local_model_unavailable",
+      "latency_ms": 2598,
+      "input_tokens": null,
+      "output_tokens": null,
+      "charge_microusd": 0,
+      "usage_known": false
+    }
+  ],
+  "passed": false
+}

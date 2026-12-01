@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "scenarios": {
+    "native_s2_choice_to_code_quote_breakdown": true,
+    "explicit_snapshot_review_required": true,
+    "price_event_before_after_requires_new_review": true,
+    "missing_shipping_never_zero_or_ready": true,
+    "unknown_voucher_predicate_not_false": true,
+    "explicit_no_voucher_revision": true,
+    "lost_response_retry_same_key_one_order": true,
+    "reload_restores_quote_order_and_preserves_legacy": true,
+    "confirm_has_one_order_with_snapshot": true,
+    "stock_change_blocks_confirmation": true,
+    "needs_correction_invalidates_quote_immediately": true,
+    "unsaved_context_survives_reload_and_cannot_confirm": true,
+    "version_conflict_preserves_inputs": true,
+    "f07_comparison_uses_payable_and_signed_change": true,
+    "no_javascript_errors": true
+  },
+  "visual_browser_qa": false,
+  "real_model_calls": 0
+}

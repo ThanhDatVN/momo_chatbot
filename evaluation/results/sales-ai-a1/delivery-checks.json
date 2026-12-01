@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "initial_protected_files": 725,
+  "initial_protected_changed": [],
+  "acceptance_protected_files": 727,
+  "acceptance_protected_unchanged": true,
+  "source_changes_after_acceptance": [],
+  "synthetic_passed": true,
+  "real_local_acceptance_passed": true,
+  "demo_passed": true,
+  "paid_api_charge_microusd": 0,
+  "visual_browser_qa": false,
+  "missing_local_doc_links": {}
+}

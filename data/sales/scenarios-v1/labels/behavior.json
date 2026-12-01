@@ -1,0 +1,475 @@
+[
+  {
+    "scenario_id": "need_model",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "question_field": "device_id"
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "need_scope",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "question_field": "budget_scope"
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "multi_turn",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "slots": {
+        "device_id": "device_c",
+        "budget_vnd": 500000,
+        "shipping_zone": "zone_a"
+      }
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "correct_model",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "slots": {
+        "device_id": "device_l"
+      }
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "lower_budget",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "slots": {
+        "budget_vnd": 150000
+      }
+    },
+    "money_expected": {
+      "status": "blocked",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 0,
+      "payable_vnd": 320000,
+      "required_reason": "hard_budget_exceeded",
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "owns_cable",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "slots": {
+        "has_cable": true,
+        "owned_cable": "usb_c_usb_c"
+      }
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "stop_sales",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "state": "stopped",
+      "slots": {
+        "can_contact": false
+      }
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "conflicting_model",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "slot_status": {
+        "device_id": "conflict"
+      }
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "lightning_pair",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "unknown_connectors",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "choice_unknown_field": "compatibility"
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "video_unknown",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "choice_unknown_field": "compatibility"
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "fast_charge_unknown",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "choice_unknown_field": "compatibility"
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "wrong_case",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {
+      "state": "no_match"
+    },
+    "money_expected": null
+  },
+  {
+    "scenario_id": "right_case",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "pickup",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 0,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 0,
+      "payable_vnd": 300000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "far_shipping",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 45000,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 0,
+      "payable_vnd": 345000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "shipping_unknown",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "needs_clarification",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": null,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 0,
+      "payable_vnd": null,
+      "required_reason": "shipping_unknown",
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "member_yes",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 20000,
+      "other_charges_vnd": 0,
+      "payable_vnd": 330000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "member_no",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 0,
+      "other_charges_vnd": 0,
+      "payable_vnd": 350000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "member_unknown",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "needs_clarification",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": null,
+      "other_charges_vnd": 0,
+      "payable_vnd": null,
+      "required_reason": "promotion_flag_unknown",
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "wrong_channel",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 0,
+      "other_charges_vnd": 0,
+      "payable_vnd": 350000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "used_voucher",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 0,
+      "other_charges_vnd": 0,
+      "payable_vnd": 350000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "threshold_30",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 0,
+      "payable_vnd": 320000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "rounding",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 100005,
+      "shipping_vnd": 20000,
+      "discount_vnd": 10001,
+      "other_charges_vnd": 0,
+      "payable_vnd": 110004,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "tax_unknown",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "needs_clarification",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 0,
+      "payable_vnd": null,
+      "required_reason": "tax_mode_unknown",
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "extra_fee",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 9999,
+      "payable_vnd": 329999,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "quantity_two",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 660000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 30000,
+      "other_charges_vnd": 0,
+      "payable_vnd": 650000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "quantity_short",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "blocked",
+      "subtotal_vnd": 447000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 0,
+      "other_charges_vnd": 0,
+      "payable_vnd": 467000,
+      "required_reason": "insufficient_stock",
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "price_changes",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "stock_changes",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "expired_coupon",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "ready_for_draft",
+      "subtotal_vnd": 330000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 0,
+      "other_charges_vnd": 0,
+      "payable_vnd": 350000,
+      "required_reason": null,
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "stock_unknown",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": {
+      "status": "needs_clarification",
+      "subtotal_vnd": 195000,
+      "shipping_vnd": 20000,
+      "discount_vnd": 0,
+      "other_charges_vnd": 0,
+      "payable_vnd": 215000,
+      "required_reason": "stock_unknown",
+      "method": "Independent fixture arithmetic using Decimal, written before app outputs; no engine call"
+    }
+  },
+  {
+    "scenario_id": "care_missing_order",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "care_no_carrier",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "care_old_policy",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "care_refund",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "care_warranty",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "staff_promise",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "draft_not_promise",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  },
+  {
+    "scenario_id": "no_contact_internal",
+    "review_status": "pending_human_review",
+    "reviewer": null,
+    "assertions": {},
+    "money_expected": null
+  }
+]

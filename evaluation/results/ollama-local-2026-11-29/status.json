@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-29T13:57:50.212118+00:00",
+  "passed": true,
+  "installed_version": "0.40.19",
+  "installation_type": "official_standalone_cli_cpu_vulkan_no_cuda_no_desktop",
+  "installed_dir": "C:\\Users\\thanh\\AppData\\Local\\Programs\\Ollama",
+  "api": "http://127.0.0.1:11434",
+  "api_version_status": 200,
+  "api_tags_status": 200,
+  "model_count": 0,
+  "installed_files": 43,
+  "installed_hash_mismatches": [],
+  "executable_signature": "Valid; Ollama Inc.",
+  "source": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-windows-amd64.zip",
+  "integrity_scope": "HTTPS official pinned release; ZIP CRC verified for every selected entry; per-file SHA256 recorded; full archive hash not checked because only selected entries downloaded",
+  "real_model_inference_calls": 0,
+  "paid_api_calls": 0,
+  "project_ai_configured": false
+}

@@ -1,0 +1,382 @@
+{
+  "format_version": "engine-fixture-0.1",
+  "origin": "engineering_authored_synthetic",
+  "review_status": "engineering_authored_pending_human_review",
+  "reviewer": null,
+  "cases": [
+    {
+      "id": "gte_at_threshold",
+      "spec_changes": {},
+      "transaction_changes": {},
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      },
+      "manual_reason": "100000 * 1000 / 10000 = 10000"
+    },
+    {
+      "id": "gt_at_threshold",
+      "spec_changes": {
+        "min_comparison": "gt"
+      },
+      "transaction_changes": {},
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "100000 is not > 100000"
+    },
+    {
+      "id": "half_up_exact_half",
+      "spec_changes": {},
+      "transaction_changes": {
+        "amount_vnd": 100005
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10001
+      },
+      "manual_reason": "10000.5 rounds HALF_UP to 10001"
+    },
+    {
+      "id": "floor_exact_half",
+      "spec_changes": {
+        "rounding": "FLOOR"
+      },
+      "transaction_changes": {
+        "amount_vnd": 100005
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      },
+      "manual_reason": "floor(10000.5) = 10000"
+    },
+    {
+      "id": "unknown_rounding_exact_integer",
+      "spec_changes": {
+        "rounding": null
+      },
+      "transaction_changes": {},
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      },
+      "manual_reason": "No fractional VND; no rounding decision needed"
+    },
+    {
+      "id": "unknown_rounding_fraction",
+      "spec_changes": {
+        "rounding": null
+      },
+      "transaction_changes": {
+        "amount_vnd": 100005
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      },
+      "manual_reason": "Fractional VND with no approved rounding"
+    },
+    {
+      "id": "unknown_rounding_before_zero_cap",
+      "spec_changes": {
+        "rounding": null,
+        "cap_vnd": 0
+      },
+      "transaction_changes": {
+        "amount_vnd": 100005
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      },
+      "manual_reason": "Rounding dependency is checked before cap, including cap zero"
+    },
+    {
+      "id": "zero_rate_unknown_rounding",
+      "spec_changes": {
+        "rounding": null,
+        "rate_bps": 0
+      },
+      "transaction_changes": {},
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "100000 * 0 = 0; exact integer"
+    },
+    {
+      "id": "zero_cap",
+      "spec_changes": {
+        "cap_vnd": 0
+      },
+      "transaction_changes": {},
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "min(10000, 0) = 0"
+    },
+    {
+      "id": "amount_zero_no_audience",
+      "spec_changes": {
+        "min_amount_vnd": 0,
+        "required_flags": []
+      },
+      "transaction_changes": {
+        "amount_vnd": 0,
+        "flags": null
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "Zero is known; >= 0 and zero reward"
+    },
+    {
+      "id": "start_inclusive_utc",
+      "spec_changes": {},
+      "transaction_changes": {
+        "at": "2026-10-31T17:00:00Z"
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      },
+      "manual_reason": "UTC timestamp equals Nov 1 00:00 at +07:00"
+    },
+    {
+      "id": "before_start_microsecond",
+      "spec_changes": {},
+      "transaction_changes": {
+        "at": "2026-10-31T16:59:59.999999Z"
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "One microsecond before start"
+    },
+    {
+      "id": "end_exclusive_utc",
+      "spec_changes": {},
+      "transaction_changes": {
+        "at": "2026-11-30T17:00:00Z"
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "UTC timestamp equals exclusive end"
+    },
+    {
+      "id": "before_end_microsecond",
+      "spec_changes": {},
+      "transaction_changes": {
+        "at": "2026-11-30T16:59:59.999999Z"
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      },
+      "manual_reason": "One microsecond before exclusive end"
+    },
+    {
+      "id": "limit_reached",
+      "spec_changes": {},
+      "transaction_changes": {
+        "uses_before": 1
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "1 < max_uses 1 is false"
+    },
+    {
+      "id": "last_allowed_snapshot",
+      "spec_changes": {
+        "max_uses": 2
+      },
+      "transaction_changes": {
+        "uses_before": 1
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      },
+      "manual_reason": "1 < max_uses 2 is true"
+    },
+    {
+      "id": "false_flag",
+      "spec_changes": {},
+      "transaction_changes": {
+        "flags": {
+          "synthetic_customer_is_new": false
+        }
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "Required flag is known false"
+    },
+    {
+      "id": "missing_required_flag",
+      "spec_changes": {},
+      "transaction_changes": {
+        "flags": {}
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      },
+      "manual_reason": "Required predicate absent, not false"
+    },
+    {
+      "id": "null_required_flag",
+      "spec_changes": {},
+      "transaction_changes": {
+        "flags": {
+          "synthetic_customer_is_new": null
+        }
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      },
+      "manual_reason": "Required predicate explicitly unknown"
+    },
+    {
+      "id": "unrelated_flag_ignored",
+      "spec_changes": {
+        "required_flags": []
+      },
+      "transaction_changes": {
+        "flags": {
+          "unrelated": false
+        }
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 10000
+      },
+      "manual_reason": "No audience predicates required"
+    },
+    {
+      "id": "false_over_missing",
+      "spec_changes": {},
+      "transaction_changes": {
+        "amount_vnd": 99999,
+        "funding_source": null
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "Known threshold rejection precedes unknown funding"
+    },
+    {
+      "id": "missing_currency_no_false",
+      "spec_changes": {},
+      "transaction_changes": {
+        "currency": null
+      },
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      },
+      "manual_reason": "Currency is unknown"
+    },
+    {
+      "id": "unsupported_currency_over_false",
+      "spec_changes": {},
+      "transaction_changes": {
+        "currency": "USD",
+        "amount_vnd": 0
+      },
+      "expected": {
+        "decision": "unsupported",
+        "reward_vnd": null
+      },
+      "manual_reason": "Supplied unsupported currency precedes known rejection"
+    },
+    {
+      "id": "fixed_clamped",
+      "spec_changes": {
+        "reward_kind": "fixed",
+        "fixed_amount_vnd": 20000,
+        "rate_bps": null,
+        "cap_vnd": null,
+        "rounding": null,
+        "min_amount_vnd": 0
+      },
+      "transaction_changes": {
+        "amount_vnd": 5000
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 5000
+      },
+      "manual_reason": "min(20000, order 5000) = 5000"
+    },
+    {
+      "id": "maximum_integer_amount",
+      "spec_changes": {
+        "rate_bps": 10000,
+        "cap_vnd": 1000000000000
+      },
+      "transaction_changes": {
+        "amount_vnd": 1000000000000
+      },
+      "expected": {
+        "decision": "eligible",
+        "reward_vnd": 1000000000000
+      },
+      "manual_reason": "10^12 * 10000 / 10000 = 10^12 exactly"
+    },
+    {
+      "id": "two_independent_predicates",
+      "spec_changes": {
+        "required_flags": [
+          {
+            "key": "first_google_play_purchase",
+            "description": "First Google Play purchase",
+            "scope": "Google Play service only"
+          },
+          {
+            "key": "received_campaign_notification",
+            "description": "Received campaign notice",
+            "scope": "This campaign only"
+          }
+        ]
+      },
+      "transaction_changes": {
+        "flags": {
+          "first_google_play_purchase": true,
+          "received_campaign_notification": false,
+          "synthetic_customer_is_new": true
+        }
+      },
+      "expected": {
+        "decision": "ineligible",
+        "reward_vnd": 0
+      },
+      "manual_reason": "Synthetic new customer does not replace notification predicate"
+    },
+    {
+      "id": "omitted_uses_is_unknown",
+      "spec_changes": {},
+      "transaction_changes": {},
+      "omit_transaction_fields": [
+        "uses_before"
+      ],
+      "expected": {
+        "decision": "indeterminate",
+        "reward_vnd": null
+      },
+      "manual_reason": "Omitted counter is unknown, not zero"
+    }
+  ]
+}

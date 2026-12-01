@@ -1,0 +1,15 @@
+{
+  "status": "NOT_VERIFIED_TEMPLATE",
+  "model_snapshot": null,
+  "provider": null,
+  "checked_at": null,
+  "price_source_url": null,
+  "model_source_url": null,
+  "input_usd_per_million": null,
+  "output_usd_per_million": null,
+  "canonical_ledger_db": null,
+  "evaluation_ceiling_microusd": 1500000,
+  "preserve_demo_microusd": 2000000,
+  "project_cap_microusd": 5000000,
+  "operator": null
+}

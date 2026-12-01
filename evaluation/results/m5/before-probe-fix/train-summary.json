@@ -1,0 +1,176 @@
+{
+  "split": "train",
+  "dataset_role": "synthetic_regression_already_seen_not_fresh_holdout",
+  "counts": {
+    "runs": 630,
+    "status:no_mismatch_found_in_scope": 100,
+    "stop:completed": 630,
+    "truth:equivalent": 120,
+    "legacy_kind:equivalent": 120,
+    "generated_engine_results": 136800,
+    "generated_engine_correct": 136800,
+    "detected": 498,
+    "scoped_false_pass": 0,
+    "false_alarm_control": 0,
+    "known_error_returned_no_mismatch": 0,
+    "witnesses": 4536,
+    "valid_witnesses": 4536,
+    "invalid_witnesses": 0,
+    "replay_ok": 4536,
+    "replay_fail": 0,
+    "status:mismatch_found": 498,
+    "truth:determinate_error": 510,
+    "legacy_kind:behavior_change": 510,
+    "confirmed_detected": 498,
+    "legacy_detected": 498,
+    "status:inconclusive": 32
+  },
+  "engine": {
+    "correct_outcomes": {
+      "numerator": 1610,
+      "denominator": 1610,
+      "rate": 1.0
+    },
+    "latency": {
+      "count": 1610,
+      "unit": "ms",
+      "method": "nearest rank, no warm-up excluded",
+      "p50": 0.0641,
+      "p95": 0.0806,
+      "maximum": 0.2253
+    },
+    "unknown_recall": {
+      "numerator": 440,
+      "denominator": 440,
+      "rate": 1.0
+    },
+    "unknown_precision": {
+      "numerator": 440,
+      "denominator": 440,
+      "rate": 1.0
+    },
+    "unsupported_recall": {
+      "numerator": 60,
+      "denominator": 60,
+      "rate": 1.0
+    }
+  },
+  "search": {
+    "confirmed_determinate_error_recall": {
+      "numerator": 498,
+      "denominator": 510,
+      "rate": 0.9764705882352941
+    },
+    "legacy_behaviour_change_detection": {
+      "numerator": 498,
+      "denominator": 510,
+      "rate": 0.9764705882352941
+    },
+    "false_alarm_equivalent_control": {
+      "numerator": 0,
+      "denominator": 120,
+      "rate": 0.0
+    },
+    "scoped_false_pass": {
+      "numerator": 0,
+      "denominator": 100,
+      "rate": 0.0
+    },
+    "known_error_returned_no_mismatch": {
+      "numerator": 0,
+      "denominator": 510,
+      "rate": 0.0
+    },
+    "witness_validity": {
+      "numerator": 4536,
+      "denominator": 4536,
+      "rate": 1.0
+    },
+    "witness_replay": {
+      "numerator": 4536,
+      "denominator": 4536,
+      "rate": 1.0
+    },
+    "generated_outcome_correctness": {
+      "numerator": 136800,
+      "denominator": 136800,
+      "rate": 1.0
+    },
+    "latency": {
+      "count": 630,
+      "unit": "ms",
+      "method": "nearest rank, no warm-up excluded",
+      "p50": 18.3415,
+      "p95": 32.8269,
+      "maximum": 54.345
+    }
+  },
+  "by_mutation_evaluator_only": {
+    "control_correct": {
+      "runs": 60,
+      "confirmed_errors": 0,
+      "confirmed_detected": 0
+    },
+    "control_reordered_set": {
+      "runs": 60,
+      "confirmed_errors": 0,
+      "confirmed_detected": 0
+    },
+    "exclusive_threshold": {
+      "runs": 60,
+      "confirmed_errors": 60,
+      "confirmed_detected": 60
+    },
+    "threshold_changed": {
+      "runs": 60,
+      "confirmed_errors": 60,
+      "confirmed_detected": 60
+    },
+    "funding_overbroad": {
+      "runs": 60,
+      "confirmed_errors": 60,
+      "confirmed_detected": 60
+    },
+    "audience_flipped": {
+      "runs": 60,
+      "confirmed_errors": 60,
+      "confirmed_detected": 57
+    },
+    "usage_limit_changed": {
+      "runs": 60,
+      "confirmed_errors": 60,
+      "confirmed_detected": 57
+    },
+    "wrong_channel": {
+      "runs": 60,
+      "confirmed_errors": 60,
+      "confirmed_detected": 60
+    },
+    "end_extended": {
+      "runs": 60,
+      "confirmed_errors": 60,
+      "confirmed_detected": 56
+    },
+    "fixed_amount_changed": {
+      "runs": 30,
+      "confirmed_errors": 30,
+      "confirmed_detected": 30
+    },
+    "rate_changed": {
+      "runs": 30,
+      "confirmed_errors": 30,
+      "confirmed_detected": 30
+    },
+    "cap_weakened": {
+      "runs": 30,
+      "confirmed_errors": 30,
+      "confirmed_detected": 28
+    }
+  },
+  "failure_or_miss_count": 12,
+  "options": {
+    "max_cases": 200,
+    "time_limit_ms": 2000,
+    "seed": 20261126
+  }
+}

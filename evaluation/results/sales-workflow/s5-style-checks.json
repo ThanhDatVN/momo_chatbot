@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "stylesheets": [
+    {
+      "file": "sales.css",
+      "parsed_rules": 121,
+      "errors": []
+    },
+    {
+      "file": "sales-experience.css",
+      "parsed_rules": 167,
+      "errors": []
+    },
+    {
+      "file": "sales-consult.css",
+      "parsed_rules": 86,
+      "errors": []
+    },
+    {
+      "file": "sales-care.css",
+      "parsed_rules": 20,
+      "errors": []
+    }
+  ],
+  "visual_browser_qa": false
+}

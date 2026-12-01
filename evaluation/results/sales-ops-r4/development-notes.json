@@ -1,0 +1,9 @@
+{
+  "focused_tests": "Initial focused 12 limits +5 recovery +4 existing operations passed; an additional recovery test later covered provider configuration guard and an exhausted-budget restore.",
+  "recovery_guard_finding": "Sales S2 may use a separate canonical ledger. Restore now always writes a recovery marker (including zero additional reserve) and app startup disables provider configuration while the marker is pending. Extraction core unchanged.",
+  "acceptance": "239 Python +7 data, 142 DOM/HTTP; 14 local recovery checkpoints, restart/replay/S6 passed. Source unchanged during acceptance.",
+  "quota_test_fixture": "High explicit policies used only for disposable regression servers; dedicated low limits and fake clock cover real HTTP 429/413. No test routes in production app.",
+  "real_model_calls": 0,
+  "previous_archives_rebuilt": false,
+  "existing_user_databases_mutated": false
+}

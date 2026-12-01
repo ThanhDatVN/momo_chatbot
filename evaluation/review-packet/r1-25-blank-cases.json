@@ -1,0 +1,263 @@
+{
+  "format_version": "independent-review-0.1",
+  "review_status": "pending",
+  "reviewer": null,
+  "reviewed_at": null,
+  "origin": "human_authored_synthetic",
+  "review_scope": null,
+  "instructions": "Write a complete spec and 20-30 new cases independently before seeing engine/generator outputs. Never substitute zero for an unknown expected reward.",
+  "spec": null,
+  "assumptions": [],
+  "cases": [
+    {
+      "id": "r1_01",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_02",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_03",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_04",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_05",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_06",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_07",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_08",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_09",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_10",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_11",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_12",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_13",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_14",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_15",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_16",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_17",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_18",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_19",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_20",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_21",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_22",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_23",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_24",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    },
+    {
+      "id": "r1_25",
+      "transaction": {},
+      "expected": {
+        "decision": null,
+        "reward_vnd": null
+      },
+      "manual_calculation_or_reason": null,
+      "review_status": "pending"
+    }
+  ]
+}

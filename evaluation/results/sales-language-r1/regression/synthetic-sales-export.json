@@ -1,0 +1,237 @@
+{
+  "format": "sales-workspace-0.1",
+  "workspace": {
+    "id": "sales_ac37f72412a94c398e552577d58fbade",
+    "kind": "sales",
+    "name": "Synthetic DOM sales shop",
+    "demo": true,
+    "version": 11,
+    "catalog_version": 3,
+    "products": [
+      {
+        "id": "demo_headset",
+        "name": "Tai nghe mẫu A",
+        "category": "Phụ kiện mẫu",
+        "description": "Dữ liệu minh họa: tai nghe không dây gọn nhẹ.",
+        "price_vnd": 399000,
+        "stock": 12,
+        "source_note": "Catalog synthetic, không phải hàng/giá MoMo",
+        "active": true
+      },
+      {
+        "id": "demo_speaker",
+        "name": "Loa mẫu B",
+        "category": "Phụ kiện mẫu",
+        "description": "Dữ liệu minh họa: loa để bàn, dùng trong phòng.",
+        "price_vnd": 490000,
+        "stock": 5,
+        "source_note": "Catalog synthetic",
+        "active": true
+      },
+      {
+        "id": "demo_charger",
+        "name": "Bộ sạc mẫu C",
+        "category": "Phụ kiện mẫu",
+        "description": "Dữ liệu minh họa: bộ sạc di động. Chưa có giá hoặc tồn kho.",
+        "price_vnd": null,
+        "stock": null,
+        "source_note": "Cần cửa hàng xác nhận dữ kiện thiếu",
+        "active": true
+      },
+      {
+        "id": "sku_a1dc646942a140f9aace52db310d2d66",
+        "name": "Phụ kiện bổ sung giả lập",
+        "category": "",
+        "description": "",
+        "price_vnd": 0,
+        "stock": 1,
+        "source_note": "",
+        "active": true
+      }
+    ],
+    "customers": [
+      {
+        "id": "customer_19cea4f439f345c7aa94f35158162c58",
+        "name": "SYNTHETIC DOM CUSTOMER",
+        "phone": "test_only_not_a_phone",
+        "email": "",
+        "notes": "Synthetic needs, not a real customer",
+        "can_contact": null,
+        "created_at": "2026-11-28T14:34:27.122845+00:00"
+      }
+    ],
+    "drafts": [
+      {
+        "id": "draft_9a54d78ed2d34b8787fb3a33b167f1da",
+        "created_at": "2026-11-28T14:34:27.180712+00:00",
+        "task": "consult",
+        "request": "Khách cần tai nghe gọn nhẹ",
+        "customer_id": "customer_19cea4f439f345c7aa94f35158162c58",
+        "catalog_version": 1,
+        "evidence_products": [
+          {
+            "id": "demo_headset",
+            "name": "Tai nghe mẫu A",
+            "category": "Phụ kiện mẫu",
+            "description": "Dữ liệu minh họa: tai nghe không dây gọn nhẹ.",
+            "price_vnd": 299000,
+            "stock": 12,
+            "source_note": "Catalog synthetic, không phải hàng/giá MoMo",
+            "active": true
+          }
+        ],
+        "reply": "Mình có một số sản phẩm trong catalog để bạn đối chiếu. Giá và tình trạng bên dưới lấy từ dữ liệu cửa hàng cung cấp.",
+        "product_ids": [
+          "demo_headset"
+        ],
+        "questions": [
+          "Bạn ưu tiên nhu cầu nào và khoảng ngân sách bao nhiêu?"
+        ],
+        "gaps": [
+          "Gợi ý bằng tìm từ khóa và lọc ngân sách, chưa phải kết quả model AI."
+        ],
+        "origin": "rules",
+        "calls": [],
+        "cache_hit": false,
+        "outbound_sent": false,
+        "requires_human_review": true,
+        "stale": true
+      },
+      {
+        "id": "draft_9e909048b3c4489d864388fc54dab7d4",
+        "created_at": "2026-11-28T14:34:27.396761+00:00",
+        "task": "care",
+        "request": "Khách hỏi thủ tục đổi trả",
+        "customer_id": "customer_19cea4f439f345c7aa94f35158162c58",
+        "catalog_version": 1,
+        "evidence_products": [],
+        "reply": "Cảm ơn bạn đã phản hồi. Mình đã ghi nhận vấn đề và cần kiểm tra thêm thông tin đơn hàng trước khi xác nhận cách xử lý.",
+        "product_ids": [],
+        "questions": [
+          "Bạn có thể cung cấp mã đơn và mô tả cụ thể vấn đề không?"
+        ],
+        "gaps": [
+          "Chưa có chính sách áp dụng; cần người phụ trách xác nhận.",
+          "Chưa kết nối vận chuyển, gửi tin hoặc hệ thống hoàn tiền; đây là phản hồi nháp."
+        ],
+        "origin": "rules",
+        "calls": [],
+        "cache_hit": false,
+        "outbound_sent": false,
+        "requires_human_review": true,
+        "human_reply": "Synthetic human edited care response",
+        "human_edited_at": "2026-11-28T14:34:27.443058+00:00",
+        "stale": true
+      }
+    ],
+    "orders": [
+      {
+        "id": "order_08f5ce1f1be546b5a6a668eea4036d42",
+        "status": "draft",
+        "created_at": "2026-11-28T14:34:27.242069+00:00",
+        "customer_id": "customer_19cea4f439f345c7aa94f35158162c58",
+        "lines": [
+          {
+            "product_id": "demo_headset",
+            "name": "Tai nghe mẫu A",
+            "unit_price_vnd": 299000,
+            "quantity": 2,
+            "subtotal_vnd": 598000
+          }
+        ],
+        "total_vnd": 598000,
+        "currency": "VND",
+        "catalog_version": 1,
+        "note": "",
+        "warnings": [],
+        "stock_reserved": false,
+        "payment_status": "not_connected",
+        "kind": "legacy_draft",
+        "amount_basis": "items_only_legacy",
+        "payable_vnd": null,
+        "quote_ready": false
+      }
+    ],
+    "followups": [
+      {
+        "id": "followup_5c18611034384ce98ec9d79521296782",
+        "status": "done",
+        "created_at": "2026-11-28T14:34:27.303960+00:00",
+        "customer_id": "customer_19cea4f439f345c7aa94f35158162c58",
+        "title": "Synthetic internal followup",
+        "due_at": null,
+        "note": ""
+      },
+      {
+        "id": "followup_90a715f603684d2092959687e5416ba8",
+        "status": "pending",
+        "created_at": "2026-11-28T14:34:27.647942+00:00",
+        "customer_id": "customer_19cea4f439f345c7aa94f35158162c58",
+        "title": "Việc giả lập quá hạn",
+        "due_at": "2000-01-01T02:00:00Z",
+        "note": ""
+      }
+    ],
+    "audit": [
+      {
+        "kind": "edit_customer",
+        "at": "2026-11-28T14:34:27.122845+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "create_reply_draft",
+        "at": "2026-11-28T14:34:27.181717+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "create_order_draft",
+        "at": "2026-11-28T14:34:27.242069+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "create_followup",
+        "at": "2026-11-28T14:34:27.303960+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "change_followup_status",
+        "at": "2026-11-28T14:34:27.350418+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "create_reply_draft",
+        "at": "2026-11-28T14:34:27.396761+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "edit_reply_draft",
+        "at": "2026-11-28T14:34:27.443058+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "edit_catalog",
+        "at": "2026-11-28T14:34:27.490083+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "create_followup",
+        "at": "2026-11-28T14:34:27.647942+00:00",
+        "actor": "workspace_user"
+      },
+      {
+        "kind": "edit_catalog",
+        "at": "2026-11-28T14:34:27.709443+00:00",
+        "actor": "workspace_user"
+      }
+    ],
+    "policies": {
+      "shipping": "",
+      "returns": "",
+      "warranty": ""
+    },
+    "ai_configured": false,
+    "outbound_integrations": [],
+    "payments_connected": false
+  },
+  "note": "Private customer data; drafts only. No messages sent, stock reserved or payments processed."
+}

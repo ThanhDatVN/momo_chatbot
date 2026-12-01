@@ -1,0 +1,56 @@
+{
+  "database": ".runtime/sales-s2-demo.sqlite3",
+  "workspace_id": "sales_import_e471f5a8f64757d23fb50cde90cef89d",
+  "conversation_id": "conv_e00d39ce5f964231ae84875f1ce7e5e5",
+  "profile_revision": 1,
+  "slots": {
+    "device_id": {
+      "value": "device_c",
+      "status": "known"
+    },
+    "product_type": {
+      "value": "charger",
+      "status": "known"
+    },
+    "use_case": {
+      "value": "basic_charging",
+      "status": "known"
+    },
+    "has_cable": {
+      "value": true,
+      "status": "known"
+    },
+    "owned_cable": {
+      "value": "usb_c_usb_c",
+      "status": "known"
+    },
+    "budget_vnd": {
+      "value": 350000,
+      "status": "known"
+    },
+    "budget_comparison": {
+      "value": "lte",
+      "status": "known"
+    },
+    "budget_scope": {
+      "value": "including_shipping",
+      "status": "known"
+    },
+    "shipping_zone": {
+      "value": "zone_a",
+      "status": "known"
+    }
+  },
+  "state": "ready_for_quote",
+  "choice_count": 3,
+  "payable_values": [
+    null,
+    null,
+    null
+  ],
+  "replay_without_duplicate": true,
+  "reopened_readback_matches": true,
+  "origin": "synthetic_script_not_real_customer",
+  "real_model_calls": 0,
+  "human_approved": 0
+}

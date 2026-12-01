@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "scenarios": {
+    "synthetic_history_missing_carrier_and_historical_policy": true,
+    "wrong_code_retained_without_leak": true,
+    "lost_response_and_repeated_create_replay_one_case": true,
+    "handoff_request_agreement_evidence_unknown_owner_next_action": true,
+    "assign_wait_customer_wait_shop_and_action_history": true,
+    "draft_reply_does_not_close_case": true,
+    "manual_event_keeps_source_time_not_provider_truth": true,
+    "manual_task_has_owner_due_and_blocks_premature_resolution": true,
+    "explicit_resolve_and_reopen_preserve_history_context": true,
+    "gap_pending_and_repeated_submission_not_double_count": true,
+    "gap_review_then_publish_workspace_note": true,
+    "reload_keeps_case_history_draft_and_legacy_session": true,
+    "stale_conflict_keeps_inputs_and_explicit_reload": true,
+    "no_javascript_errors": true
+  },
+  "visual_browser_qa": false,
+  "f10_extraction": false,
+  "real_model_calls": 0
+}

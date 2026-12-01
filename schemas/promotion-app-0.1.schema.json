@@ -1,0 +1,205 @@
+{
+  "$defs": {
+    "Predicate": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$",
+          "title": "Key",
+          "type": "string"
+        },
+        "description": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "scope": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Scope",
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "description",
+        "scope"
+      ],
+      "title": "Predicate",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "promotion-app-0.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "currency": {
+      "const": "VND",
+      "title": "Currency",
+      "type": "string"
+    },
+    "reward_kind": {
+      "enum": [
+        "fixed",
+        "percentage_capped"
+      ],
+      "title": "Reward Kind",
+      "type": "string"
+    },
+    "fixed_amount_vnd": {
+      "anyOf": [
+        {
+          "maximum": 1000000000000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Fixed Amount Vnd"
+    },
+    "rate_bps": {
+      "anyOf": [
+        {
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Rate Bps"
+    },
+    "cap_vnd": {
+      "anyOf": [
+        {
+          "maximum": 1000000000000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Cap Vnd"
+    },
+    "rounding": {
+      "anyOf": [
+        {
+          "enum": [
+            "HALF_UP",
+            "FLOOR"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Rounding"
+    },
+    "calculation_basis": {
+      "const": "transaction_amount",
+      "title": "Calculation Basis",
+      "type": "string"
+    },
+    "reward_application": {
+      "const": "discount",
+      "title": "Reward Application",
+      "type": "string"
+    },
+    "reward_never_exceeds_order": {
+      "title": "Reward Never Exceeds Order",
+      "type": "boolean"
+    },
+    "min_amount_vnd": {
+      "maximum": 1000000000000,
+      "minimum": 0,
+      "title": "Min Amount Vnd",
+      "type": "integer"
+    },
+    "min_comparison": {
+      "enum": [
+        "gte",
+        "gt"
+      ],
+      "title": "Min Comparison",
+      "type": "string"
+    },
+    "channel": {
+      "enum": [
+        "app",
+        "web",
+        "qr"
+      ],
+      "title": "Channel",
+      "type": "string"
+    },
+    "funding_sources": {
+      "items": {
+        "maxLength": 64,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$",
+        "type": "string"
+      },
+      "maxItems": 16,
+      "minItems": 1,
+      "title": "Funding Sources",
+      "type": "array"
+    },
+    "required_flags": {
+      "items": {
+        "$ref": "#/$defs/Predicate"
+      },
+      "maxItems": 16,
+      "title": "Required Flags",
+      "type": "array"
+    },
+    "max_uses": {
+      "maximum": 1000000,
+      "minimum": 1,
+      "title": "Max Uses",
+      "type": "integer"
+    },
+    "start_at": {
+      "format": "date-time",
+      "title": "Start At",
+      "type": "string"
+    },
+    "end_at_exclusive": {
+      "format": "date-time",
+      "title": "End At Exclusive",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "currency",
+    "reward_kind",
+    "fixed_amount_vnd",
+    "rate_bps",
+    "cap_vnd",
+    "rounding",
+    "calculation_basis",
+    "reward_application",
+    "reward_never_exceeds_order",
+    "min_amount_vnd",
+    "min_comparison",
+    "channel",
+    "funding_sources",
+    "required_flags",
+    "max_uses",
+    "start_at",
+    "end_at_exclusive"
+  ],
+  "title": "PromotionSpec",
+  "type": "object"
+}

@@ -1,0 +1,85 @@
+name: momo-cloud
+services:
+  ollama:
+    image: ollama/ollama:0.40.19
+    restart: unless-stopped
+    environment:
+      OLLAMA_HOST: 127.0.0.1:11434
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+      OLLAMA_MAX_QUEUE: "4"
+      OLLAMA_NO_CLOUD: "1"
+    volumes: [momo-models:/root/.ollama]
+    expose: ["8000"]
+    mem_limit: 6g
+    cpus: 3
+    pids_limit: 256
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: [CMD, ollama, list]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+  model-init:
+    image: momo-cloud-app:local
+    network_mode: service:ollama
+    depends_on:
+      ollama: {condition: service_healthy}
+    volumes: ["./cloud/prepare_model.py:/opt/prepare_model.py:ro"]
+    entrypoint: [python, /opt/prepare_model.py]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 128m
+  app:
+    image: momo-cloud-app:local
+    build:
+      context: ..
+    restart: unless-stopped
+    init: true
+    # The unchanged local-only AI adapter reaches Ollama over loopback.
+    network_mode: service:ollama
+    depends_on:
+      model-init: {condition: service_completed_successfully}
+    environment:
+      PROMOTION_DB: /state/sales.sqlite3
+      PROMOTION_LEDGER_DB: /state/sales.sqlite3
+      PROMOTION_SALES_AI_MODEL: qwen3:4b
+      PROMOTION_SALES_AI_DIGEST: 359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7
+      SALES_HTTP_CREATIONS_PER_HOUR: "20"
+      SALES_HTTP_GLOBAL_CREATIONS_PER_HOUR: "60"
+    volumes: [momo-state:/state]
+    read_only: true
+    tmpfs: ["/tmp:size=32m,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    cpus: 1
+    pids_limit: 128
+    stop_grace_period: 60s
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+  proxy:
+    image: caddy:2.10.2-alpine
+    profiles: [public]
+    restart: unless-stopped
+    environment:
+      PROMOTION_DOMAIN: ${PROMOTION_DOMAIN:-localhost}
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./cloud/Caddyfile:/etc/caddy/Caddyfile:ro
+      - momo-tls:/data
+      - momo-caddy:/config
+    depends_on:
+      app: {condition: service_healthy}
+    mem_limit: 128m
+    security_opt: [no-new-privileges:true]
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+volumes:
+  momo-models:
+  momo-state:
+  momo-tls:
+  momo-caddy:

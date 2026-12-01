@@ -1,0 +1,154 @@
+{
+  "report_version": "m3-integration-0.1",
+  "checked_at": "2026-11-27T00:14:19.605305+07:00",
+  "prompt_version": "promotion-extract-0.1.0",
+  "automated_checks_passed": true,
+  "milestones": {
+    "M0": "DONE",
+    "M1": "WAITING_REVIEW",
+    "M2": "DONE",
+    "M3": "DONE_INTEGRATION_TEST_DOUBLE"
+  },
+  "provider_availability_measured": {
+    "ollama_cli_available": false,
+    "openai_key_present": false,
+    "openai_model_configured": false,
+    "real_model_extraction_calls": 0,
+    "api_charge_microusd": 0,
+    "ollama_status": "unavailable",
+    "ollama_error_type": "ConnectTimeout",
+    "ollama_probe_latency_ms": 2303
+  },
+  "real_model_extraction_calls": 0,
+  "actual_api_charge_this_run_microusd": 0,
+  "api_budget_limit_microusd": 5000000,
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "passed": true,
+      "test_methods": 55,
+      "log": "C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\ntest_all_corpus_labels_and_candidate_witnesses (test_engine.EngineTests.test_all_corpus_labels_and_candidate_witnesses) ... ok\ntest_decimal_oracle_randomized_arithmetic_and_conditions (test_engine.EngineTests.test_decimal_oracle_randomized_arithmetic_and_conditions) ... ok\ntest_demo_outcomes_and_fix (test_engine.EngineTests.test_demo_outcomes_and_fix) ... ok\ntest_integer_arithmetic_trace (test_engine.EngineTests.test_integer_arithmetic_trace) ... ok\ntest_malformed_transaction_rejected_before_any_decision (test_engine.EngineTests.test_malformed_transaction_rejected_before_any_decision) ... ok\ntest_new_explicit_engineering_cases (test_engine.EngineTests.test_new_explicit_engineering_cases) ... ok\ntest_original_16_fixture_cases (test_engine.EngineTests.test_original_16_fixture_cases) ... ok\ntest_pure_repeatable_and_typed_input_revalidated (test_engine.EngineTests.test_pure_repeatable_and_typed_input_revalidated) ... ok\ntest_trace_keeps_false_unknown_missing_and_null (test_engine.EngineTests.test_trace_keeps_false_unknown_missing_and_null) ... ok\ntest_ambiguous_external_and_unsupported_stay_explicit (test_extraction.ExtractionTests.test_ambiguous_external_and_unsupported_stay_explicit) ... ok\ntest_bad_quote_repaired_once_with_recorded_test_double_usage (test_extraction.ExtractionTests.test_bad_quote_repaired_once_with_recorded_test_double_usage) ... ok\ntest_budget_reservation_survives_restart_and_timeout_unknown_usage (test_extraction.ExtractionTests.test_budget_reservation_survives_restart_and_timeout_unknown_usage) ... ok\ntest_cache_changes_with_source_and_model (test_extraction.ExtractionTests.test_cache_changes_with_source_and_model) ... ok\ntest_concurrent_reservations_cannot_each_spend_the_same_budget (test_extraction.ExtractionTests.test_concurrent_reservations_cannot_each_spend_the_same_budget) ... ok\ntest_evidence_wrong_source_bounds_and_schema_are_rejected (test_extraction.ExtractionTests.test_evidence_wrong_source_bounds_and_schema_are_rejected) ... Executing <Task finished name='Task-27' coro=<ExtractionTests.test_evidence_wrong_source_bounds_and_schema_are_rejected() done, defined at C:\\Users\\thanh\\OneDrive\\Documents\\GitHub\\Momo\\tests\\test_extraction.py:69> result=None created at C:\\Users\\thanh\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\asyncio\\runners.py:100> took 0.141 seconds\nok\ntest_first_service_predicate_is_distinct_and_synthetic_flag_rejected_on_public (test_extraction.ExtractionTests.test_first_service_predicate_is_distinct_and_synthetic_flag_rejected_on_public) ... ok\ntest_http_adapters_wire_usage_refusal_and_no_secret_in_fingerprint (test_extraction.ExtractionTests.test_http_adapters_wire_usage_refusal_and_no_secret_in_fingerprint) ... ok\ntest_missing_preserves_unknown_not_zero (test_extraction.ExtractionTests.test_missing_preserves_unknown_not_zero) ... ok\ntest_port_pending_fields_and_cache_never_reviewer_authority (test_extraction.ExtractionTests.test_port_pending_fields_and_cache_never_reviewer_authority) ... ok\ntest_provider_errors_retry_bounded_and_timeout (test_extraction.ExtractionTests.test_provider_errors_retry_bounded_and_timeout) ... ok\ntest_refusal_truncation_and_http_failure_are_bounded_and_sanitized (test_extraction.ExtractionTests.test_refusal_truncation_and_http_failure_are_bounded_and_sanitized) ... ok\ntest_complete_workflow_immutable_reference_run_restart_and_stale_source (test_review.ReviewTests.test_complete_workflow_immutable_reference_run_restart_and_stale_source) ... ok\ntest_editing_even_same_value_invalidates_approval_and_old_runs (test_review.ReviewTests.test_editing_even_same_value_invalidates_approval_and_old_runs) ... ok\ntest_invalid_quote_in_user_edit_is_rejected (test_review.ReviewTests.test_invalid_quote_in_user_edit_is_rejected) ... ok\ntest_provider_failure_preserves_draft_and_authenticated_access_cas (test_review.ReviewTests.test_provider_failure_preserves_draft_and_authenticated_access_cas) ... ok\ntest_rounding_unknown_approval_keeps_limitations_and_run_inconclusive (test_review.ReviewTests.test_rounding_unknown_approval_keeps_limitations_and_run_inconclusive) ... ok\ntest_source_changed_during_extraction_cannot_overwrite_new_draft_state (test_review.ReviewTests.test_source_changed_during_extraction_cannot_overwrite_new_draft_state) ... ok\ntest_store_enforces_immutable_reference_history (test_review.ReviewTests.test_store_enforces_immutable_reference_history) ... ok\ntest_unknown_requires_explicit_assumption_and_note_acknowledgement (test_review.ReviewTests.test_unknown_requires_explicit_assumption_and_note_acknowledgement) ... ok\ntest_unsupported_and_external_dependency_block_even_confirmed_fields (test_review.ReviewTests.test_unsupported_and_external_dependency_block_even_confirmed_fields) ... ok\ntest_checked_in_json_schema_matches_parser (test_schemas.SchemaTests.test_checked_in_json_schema_matches_parser) ... ok\ntest_corpus_adapter_and_no_false_to_old_customer_rule (test_schemas.SchemaTests.test_corpus_adapter_and_no_false_to_old_customer_rule) ... ok\ntest_health_and_private_files (test_schemas.SchemaTests.test_health_and_private_files) ... ok\ntest_malformed_specs_rejected (test_schemas.SchemaTests.test_malformed_specs_rejected) ... ok\ntest_missing_null_zero_false_and_unconstrained (test_schemas.SchemaTests.test_missing_null_zero_false_and_unconstrained) ... ok\ntest_partial_percentage_requires_explicit_rounding_key (test_schemas.SchemaTests.test_partial_percentage_requires_explicit_rounding_key) ... ok\ntest_public_seeds_remain_pending_and_partial (test_schemas.SchemaTests.test_public_seeds_remain_pending_and_partial) ... ok\ntest_semantic_hash_normalizes_sets_flags_and_timezone (test_schemas.SchemaTests.test_semantic_hash_normalizes_sets_flags_and_timezone) ... ok\ntest_two_families_round_trip (test_schemas.SchemaTests.test_two_families_round_trip) ... ok\ntest_all_condition_families_expose_differences (test_verification.VerificationTests.test_all_condition_families_expose_differences) ... ok\ntest_case_limit_time_limit_cancellation_and_late_witness (test_verification.VerificationTests.test_case_limit_time_limit_cancellation_and_late_witness) ... ok\ntest_cli_report_replay_corrected_and_unapproved_exit_codes (test_verification.VerificationTests.test_cli_report_replay_corrected_and_unapproved_exit_codes) ... ok\ntest_equivalent_set_order_and_predicate_order (test_verification.VerificationTests.test_equivalent_set_order_and_predicate_order) ... ok\ntest_execution_errors_are_inconclusive_and_do_not_leak_messages (test_verification.VerificationTests.test_execution_errors_are_inconclusive_and_do_not_leak_messages) ... ok\ntest_extreme_schema_bounds_and_one_microsecond_window (test_verification.VerificationTests.test_extreme_schema_bounds_and_one_microsecond_window) ... ok\ntest_mismatch_has_priority_over_unknown_and_partial_scope (test_verification.VerificationTests.test_mismatch_has_priority_over_unknown_and_partial_scope) ... ok\ntest_missing_null_survive_json_and_replay_detects_tampering (test_verification.VerificationTests.test_missing_null_survive_json_and_replay_detects_tampering) ... ok\ntest_over_and_under_do_not_cancel_and_groups_sum_to_total (test_verification.VerificationTests.test_over_and_under_do_not_cancel_and_groups_sum_to_total) ... ok\ntest_plan_contains_both_boundaries_and_eligible_contexts (test_verification.VerificationTests.test_plan_contains_both_boundaries_and_eligible_contexts) ... ok\ntest_required_missing_and_unsupported_are_not_diagnostics (test_verification.VerificationTests.test_required_missing_and_unsupported_are_not_diagnostics) ... ok\ntest_seed_determinism_purity_and_no_file_or_label_access (test_verification.VerificationTests.test_seed_determinism_purity_and_no_file_or_label_access) ... ok\ntest_two_demos_discovered_and_repaired_without_demo_transactions (test_verification.VerificationTests.test_two_demos_discovered_and_repaired_without_demo_transactions) ... ok\ntest_unapproved_invalid_unsupported_and_stale_are_blocked (test_verification.VerificationTests.test_unapproved_invalid_unsupported_and_stale_are_blocked) ... ok\ntest_unknown_rounding_required_is_inconclusive_and_not_zero (test_verification.VerificationTests.test_unknown_rounding_required_is_inconclusive_and_not_zero) ... ok\ntest_zero_reward_eligibility_difference_is_a_witness (test_verification.VerificationTests.test_zero_reward_eligibility_difference_is_a_witness) ... ok\n\n----------------------------------------------------------------------\nRan 55 tests in 7.874s\n\nOK\n"
+    },
+    {
+      "command": "python -m unittest discover -s data_tools -v",
+      "passed": true,
+      "test_methods": 7,
+      "log": "test_changed_rate_can_be_masked_by_cap (test_data_pipeline.DatasetTests.test_changed_rate_can_be_masked_by_cap) ... ok\ntest_existing_dataset_independent_validation (test_data_pipeline.DatasetTests.test_existing_dataset_independent_validation) ... ok\ntest_fixed_discount_clamped_to_order (test_data_pipeline.DatasetTests.test_fixed_discount_clamped_to_order) ... ok\ntest_independent_fixture_16_cases (test_data_pipeline.DatasetTests.test_independent_fixture_16_cases) ... ok\ntest_reproducibility_without_filesystem_mutation (test_data_pipeline.DatasetTests.test_reproducibility_without_filesystem_mutation) ... ok\ntest_rounding_and_missing_rule (test_data_pipeline.DatasetTests.test_rounding_and_missing_rule) ... ok\ntest_timezone_and_half_open_window (test_data_pipeline.DatasetTests.test_timezone_and_half_open_window) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.585s\n\nOK\n"
+    }
+  ],
+  "acceptance": {
+    "fixed": {
+      "passed": true,
+      "artifact": "evaluation/results/m3/fixed-workflow.json",
+      "measured_latency_ms": 198,
+      "model_result": false,
+      "sha256": "f4f39fdea8a804cbaed0b48005559dd87cab08b893fafdfffa1dbe3b081ce348"
+    },
+    "percentage": {
+      "passed": true,
+      "artifact": "evaluation/results/m3/percentage-workflow.json",
+      "measured_latency_ms": 271,
+      "model_result": false,
+      "sha256": "b13708733b702be31b68a33a7aa6fa4405a451a0752524b80057cfef86b1c5ec"
+    },
+    "missing": {
+      "passed": true,
+      "artifact": "evaluation/results/m3/missing.json",
+      "model_result": false,
+      "measured_latency_ms": 35,
+      "sha256": "017a6422a07caa3889cb634c0f5c700e8106ecedb72849e9aa86aa1ddc4e323d"
+    },
+    "bad-evidence": {
+      "passed": true,
+      "artifact": "evaluation/results/m3/bad-evidence.json",
+      "model_result": false,
+      "measured_latency_ms": 33,
+      "sha256": "bddfae78e0037b1e529c8a4df85d172a99b2ab8e79c214f0c7e96118f39a9ac6"
+    },
+    "repair": {
+      "passed": true,
+      "artifact": "evaluation/results/m3/repair.json",
+      "model_result": false,
+      "measured_latency_ms": 51,
+      "sha256": "878d77ba960ceb9cfb5af07acd61f07361e46c398e012cce11bddfa06a7af687"
+    },
+    "provider-error": {
+      "passed": true,
+      "artifact": "evaluation/results/m3/provider-error.json",
+      "model_result": false,
+      "measured_latency_ms": 33,
+      "sha256": "279618906d7029332e91878240eed7a7cc17f1baac1602bccb57fc287ea3589e"
+    }
+  },
+  "http_smoke": {
+    "passed": true,
+    "kind": "actual_localhost_http_smoke_provider_disabled",
+    "model_calls": 0,
+    "health_status": 200,
+    "create_status": 200,
+    "unauthorized_status": 404,
+    "unconfigured_provider_status": 503,
+    "draft_preserved": true,
+    "measured_latency_ms": 811
+  },
+  "r1": {
+    "status": "WAITING_REVIEW",
+    "independent_files": []
+  },
+  "limitations": [
+    "Provider availability is measured; extraction and user approvals in artifacts are simulated integration fixtures",
+    "Latency is measured on this machine for integration, not real model latency",
+    "Token counts in test-double receipts are scripted; no model accuracy, cost-per-workflow or throughput measured",
+    "No real public policy or R1 review was approved; independent human business review remains pending",
+    "Global budget guard depends on all instances sharing the same durable SQLite file and verified provider prices",
+    "UI, production hosting and provider/model evaluation remain M4-M6 work"
+  ],
+  "source_sha256": {
+    "app/__init__.py": "538a28fd07e6a5b0aedb3b87ed87d4e2f55888e693b594cea34dd98f24c94df0",
+    "app/adapters/__init__.py": "fc11de63246f5c6990ff08aaf854735887f6fa94c3b693b62a700ec8684de105",
+    "app/adapters/dataset.py": "af94b1bdde88172f738c2e706b3cdeeacf1efe51d0b9224fce0613f56d309470",
+    "app/adapters/public_seed.py": "16dcd6b8950ec111be245b21791f42b7677b9394a9d434f7888b12371ad4df1e",
+    "app/api.py": "aab56876f7df36ed1c45af9c32f8495fd5f21b1fb0fe0e29319b08f97062ff12",
+    "app/cli.py": "0b86f4ca51af69f672d7f75b9aafc3c8fc6e64b6540555c5bd860bf2b9a8c35c",
+    "app/engine/__init__.py": "88dc11978ad4f0ca032125daf8b4455263576f0fbc5fb84e5022fc2e28432ec6",
+    "app/engine/evaluate.py": "09f5bb76eb0ee17e538f4766519e767eaf171cbff6be5603b119514913fdf4aa",
+    "app/extraction/__init__.py": "9125254274052d20cfc936c515800aef22387eaa4bab12d4954447ac820e1bdd",
+    "app/extraction/__main__.py": "a185248b391cbf7ef15df1692b404599fa2074daec46d58e5f67d65aefe358b5",
+    "app/extraction/models.py": "ee62c363eef28c2c362eff4261400b91142d76cd39ee33d78ad8074022743647",
+    "app/extraction/ports.py": "a61527c907316766b444fa5381901b980075bcfa1c29f883001d593f3db69c06",
+    "app/extraction/prompt.py": "98956ca0ebd37ba617cc902d5c8b3450e41dffe3ca44eb556e9db2fa04c47bbe",
+    "app/extraction/providers.py": "179344d4650943b4d799ca562172efb3106b285a15e0e5134bc6aa0508d498dd",
+    "app/extraction/service.py": "59054c884aed45b5d93f9e6a8a7987c34af464a932061cb783147b8ffe5e3cbf",
+    "app/extraction/validation.py": "8d4b821043e77800083dfcd398595d497562a1d2a90a815537a735adc377db7d",
+    "app/main.py": "3e143c41082828a7a5c09015cec29239840ec5459a1c8e4bea5ee904b422943f",
+    "app/schemas.py": "8f642f09808b70dd2f61b68196b4f951ed8be282d715b3eca90aa616701f03b4",
+    "app/services/__init__.py": "87410c67e652de0f3ab62576a1943f410a97147ab00dcf867564f33cbc7636fb",
+    "app/services/projects.py": "085d9a02c7682a5488cc1f979e39681b854d3c8b81f952c6c87398550bbd1383",
+    "app/storage/__init__.py": "550f2433bf605e6e853c5c4dbc93d9ffe064a6db12fb6ff1160772755e8a93f3",
+    "app/storage/ports.py": "f5ddcdf8490305f64aede4c7febb025327eb1b073902181780fa1e05d7022906",
+    "app/storage/sqlite.py": "74f18f63014d2be261ebc78f876e3bc7d1a2c99748b92ead179d4231463b54c4",
+    "app/verification/__init__.py": "e29f1e82412443ab070bda0bb558d528e4e5459fb4af1683634e592f10f18ed4",
+    "app/verification/__main__.py": "5e8c86edfaaf39634cb2582ef00c800b78526761cc2af9baae3518b622c6f647",
+    "app/verification/models.py": "828b245249b271a592a7aaccf3beb775b0a52918026ff461ba13efc75bc614b1",
+    "app/verification/probes.py": "5f34587096a34233e2061f3ced441172d7e915704ef3729970efa74827ad54b4",
+    "app/verification/replay.py": "54ecc7cf443fa15524693ca41110d09c112be731e4aee72bc0f86926e5884d6d",
+    "app/verification/runner.py": "a400cea5c0e4a26b35193b97e44610d1d4e7a496e03751d2193748cf429b3d21",
+    "examples/fixed.json": "ec214f95340cd896782ba7adc131ae2d58ca5e8d205fa1aa29187ad2e7194d7f",
+    "examples/percentage.json": "5fb3cee386ec803b5872c1d6806f6c7370fed3ed57bb55bfeac45c72a44f4c18",
+    "requirements.lock": "84a860e2ab3898bdab20ca2c06b70f0b48562ab5fdbf05d24323a838c42c246a",
+    "schemas/promotion-app-0.1.schema.json": "d318d6ac09072cdbf2948eee69d4b48892347f9c32d1db7054d9ffa5a05925f1",
+    "scripts/check_http.py": "96fb998102cb526af8b03c727c38d605e8361e10cc7324db95a7bd11ffd364ce",
+    "scripts/check_m2.py": "106792b100fccd1e02d7b4979fd72e0bd44509492227c904b8181534269b3a57",
+    "scripts/check_m3.py": "371389c20d7824a033591a703f8e6c52be1886ff228f92b27b58f957951f8eed",
+    "scripts/check_milestones.py": "84159985ddf7144f1044acf84eb9ed09ee27750423d02a09506ec7460165be81",
+    "scripts/export_schema.py": "1ab582578839267c499422317214586a2c2565d66abd26ca4d3680014e04c615",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/extraction_fakes.py": "a12e541a98232dc29d6b08eb5742d962045530530337be75715753ae876f947d",
+    "tests/fixtures/engine-cases.json": "e7679270bdb9568207b1a67b2db5a38412944a1fc7123f1b9db6d369f6b325ce",
+    "tests/test_engine.py": "4570e4e6078f6e0296c8e549b8f8d2788c0d52853b01ce491f4d34eac2c3f80d",
+    "tests/test_extraction.py": "131c84fe47fc5a9d1c41cf20c6678793b00d1299ad325dbdd49eeb5b9e2d6d8f",
+    "tests/test_review.py": "cc00dac20d7a714218b60f06dcbdc0293e725eb7041a4c8092bad578826da999",
+    "tests/test_schemas.py": "7b0f8c55f860ce9b26e8ba90b494d59b2aae6c5a1adc4a4edeacdccb81993f07",
+    "tests/test_verification.py": "892f327cb6a17a3d9a05e9900b7aa3dbd730aafbc9d2c8111f13041e3e759f33"
+  }
+}

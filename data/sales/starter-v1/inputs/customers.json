@@ -1,0 +1,26 @@
+[
+  {
+    "can_contact": null,
+    "email": null,
+    "id": "customer_demo_1",
+    "name": "Khách giả lập 1",
+    "origin": "team_authored_synthetic",
+    "phone": null
+  },
+  {
+    "can_contact": false,
+    "email": null,
+    "id": "customer_demo_2",
+    "name": "Khách giả lập 2",
+    "origin": "team_authored_synthetic",
+    "phone": null
+  },
+  {
+    "can_contact": true,
+    "email": null,
+    "id": "customer_demo_3",
+    "name": "Khách giả lập 3",
+    "origin": "team_authored_synthetic",
+    "phone": null
+  }
+]

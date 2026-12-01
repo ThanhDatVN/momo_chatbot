@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "acceptance_source_unchanged": true,
+  "protected_before_implementation": 337,
+  "protected_changes": [],
+  "missing_document_links": [],
+  "demo_http_passed": true,
+  "real_model_calls": 0,
+  "visual_browser_qa": false
+}

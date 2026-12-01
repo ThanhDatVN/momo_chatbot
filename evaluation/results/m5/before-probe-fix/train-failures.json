@@ -1,0 +1,173 @@
+{
+  "engine_outcome_failures": [],
+  "search_failures_or_misses": [
+    {
+      "id": "c_09995f3ac0c5b408",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_85b5778d680f97e8",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_1f72c4d7430a7389",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_bb55df9ee86cce5c",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_e92e9ed26c8acaed",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_509bd5ca290a2f76",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_967ba6be925f18d7",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_b31c6c77eb07af4a",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_5dc69d393db95817",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_d82248c711e47a19",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_c9db0f8c99654a60",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    },
+    {
+      "id": "c_d6ea4dedced9b4c9",
+      "truth": "determinate_error",
+      "status": "inconclusive",
+      "stop_reason": "completed",
+      "invalid_witnesses": 0,
+      "replay_failures": 0,
+      "scoring": {
+        "detected": false,
+        "scoped_false_pass": false,
+        "false_alarm_control": false,
+        "known_error_returned_no_mismatch": false
+      }
+    }
+  ]
+}

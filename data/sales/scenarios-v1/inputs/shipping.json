@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sample_near",
+    "name": "Giao gần",
+    "fee_vnd": 15000
+  },
+  {
+    "id": "sample_far",
+    "name": "Giao xa",
+    "fee_vnd": 45000
+  },
+  {
+    "id": "sample_remote",
+    "name": "Vùng cần xác minh",
+    "fee_vnd": null
+  },
+  {
+    "id": "sample_free",
+    "name": "Giao miễn phí theo fixture",
+    "fee_vnd": 0
+  }
+]

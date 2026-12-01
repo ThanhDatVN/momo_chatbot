@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "actual_process_restart": true,
+  "new_port_same_database": true,
+  "replay_before_old_expected_version": true,
+  "same_order_snapshot": true,
+  "one_order_confirmation_receipt_audit": true,
+  "unauthorized_replay_http": 404,
+  "changed_payload_http": 409,
+  "order_kind": "quote_draft",
+  "stock_reserved": false,
+  "payment_status": "not_connected",
+  "real_model_calls": 0
+}

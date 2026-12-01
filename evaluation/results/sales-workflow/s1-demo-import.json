@@ -1,0 +1,65 @@
+{
+  "database": ".runtime/sales-s1-demo.sqlite3",
+  "first": {
+    "valid": true,
+    "created": true,
+    "replayed": false,
+    "workspace_id": "sales_import_2a9e1dace0df75f785c3c44a1352de2f",
+    "bundle_digest": "da207a4b1ff664e3932d36911b13582225ce71ecd3988993314d21c63a043842",
+    "counts": {
+      "sources": 18,
+      "facts": 25,
+      "offers": 16,
+      "policies": 8,
+      "shipping": 4,
+      "promotions": 2,
+      "customers": 3,
+      "conversations": 12,
+      "profiles": 0,
+      "quotes": 0,
+      "orders": 1,
+      "cases": 0,
+      "tasks": 0
+    }
+  },
+  "repeat": {
+    "valid": true,
+    "created": false,
+    "replayed": true,
+    "workspace_id": "sales_import_2a9e1dace0df75f785c3c44a1352de2f",
+    "bundle_digest": "da207a4b1ff664e3932d36911b13582225ce71ecd3988993314d21c63a043842",
+    "counts": {
+      "sources": 18,
+      "facts": 25,
+      "offers": 16,
+      "policies": 8,
+      "shipping": 4,
+      "promotions": 2,
+      "customers": 3,
+      "conversations": 12,
+      "profiles": 0,
+      "quotes": 0,
+      "orders": 1,
+      "cases": 0,
+      "tasks": 0
+    }
+  },
+  "readback_counts": {
+    "sources": 18,
+    "facts": 25,
+    "offers": 16,
+    "policies": 8,
+    "shipping": 4,
+    "promotions": 2,
+    "customers": 3,
+    "conversations": 12,
+    "profiles": 0,
+    "quotes": 0,
+    "orders": 1,
+    "cases": 0,
+    "tasks": 0
+  },
+  "labels_in_runtime": false,
+  "human_approved_records": 0,
+  "real_model_calls": 0
+}

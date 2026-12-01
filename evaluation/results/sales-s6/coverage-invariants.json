@@ -1,0 +1,15 @@
+{
+  "preserved": true,
+  "fields": [
+    "id",
+    "inputs",
+    "expected",
+    "expected_method",
+    "review_status",
+    "reviewer",
+    "reviewed_at",
+    "status"
+  ],
+  "before_sha256": "93c1634ae02cf8f75bdbe13958628166133260d54564c3eee9c652f511c31bbd",
+  "after_sha256": "93c1634ae02cf8f75bdbe13958628166133260d54564c3eee9c652f511c31bbd"
+}

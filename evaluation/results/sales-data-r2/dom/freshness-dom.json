@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scenarios": {
+    "pending_input_blocks_old_quote_and_old_choices": true,
+    "pending_state_and_unsent_drafts_survive_reload": true,
+    "noop_analysis_recovers_without_changing_money_or_quote": true,
+    "cross_tab_confirm_409_refreshes_state_and_preserves_edits": true,
+    "rules_recovery_enforces_new_hard_budget": true,
+    "customer_stop_is_applied_before_any_new_draft": true,
+    "assistant_draft_is_never_a_customer_change": true
+  },
+  "errors": [],
+  "real_model_calls": 0,
+  "visual_browser_qa": false,
+  "interruption": "test harness append without derive on disposable DB"
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chăm sóc và bàn giao · Momo</title>
+<link rel="stylesheet" href="/assets/sales-consult.css"><link rel="stylesheet" href="/assets/sales-care.css"><link rel="stylesheet" href="/assets/sales-shell.css">
+<script src="/assets/sales-workspace.js" defer></script><script src="/assets/sales-care.js" defer></script></head>
+<body><a class="skip" href="#care-main">Đến nội dung chăm sóc</a>
+<header><a href="/sales-consult#today-desk" class="brand" aria-label="Momo · Bàn làm việc"><span class="brand-mark" aria-hidden="true">m</span>Momo</a><span>TRỢ LÝ BÁN HÀNG</span><nav aria-label="Công việc"><a href="/sales-consult#today-desk" data-workspace-nav="today">Hôm nay</a><a href="/sales-consult#consult-content" id="back-consult" data-workspace-nav="sales">Bán hàng</a><a href="/sales-care" data-workspace-nav="care">Chăm sóc</a><a href="/sales-data" data-workspace-nav="data">Dữ liệu</a></nav></header><p id="workspace-context" class="workspace-context" aria-live="polite"></p>
+<main id="care-main"><div class="heading"><div><p class="eyebrow">CHĂM SÓC · BÀN GIAO</p><h1>Chăm sóc khách hàng</h1></div></div>
+<p class="muted">Mỗi sự kiện có nguồn riêng. Hoàn tiền, gửi tin và vận chuyển chưa được kết nối.</p><details class="panel demo-corner"><summary>Góc thử · Chăm sóc với dữ liệu giả lập</summary><p>Tạo workspace riêng để thử đơn lịch sử, chính sách và bàn giao.</p><button id="new-care-demo" type="button">Tạo demo chăm sóc riêng</button><a href="/sales-import">Kiểm tra dữ liệu mẫu</a></details>
+<p id="care-status" role="status" aria-live="polite" aria-atomic="true"></p>
+<section class="toolbar case-picker" aria-label="Chọn hồ sơ"><label>Cửa hàng<select id="care-workspace"></select></label><label>Hội thoại / khách<select id="care-conversation"></select></label><button id="care-reload">Tải lại hồ sơ</button></section>
+<div id="care-content" hidden>
+<section class="panel"><h2 id="care-customer">Khách đang xử lý</h2><p id="care-consent" class="muted"></p>
+<div class="toolbar"><label>Mã đơn của khách<input id="care-order" list="care-orders" maxlength="120" placeholder="Nhập mã đơn, hoặc để trống"><datalist id="care-orders"></datalist></label>
+<label>Nhóm vấn đề<select id="care-kind"><option value="returns">Đổi / trả</option><option value="refund">Yêu cầu hoàn tiền</option><option value="order_status">Trạng thái đơn</option><option value="warranty">Bảo hành</option><option value="policy">Hỏi policy</option><option value="human">Cần gặp người xử lý</option></select></label><button id="care-lookup">Đối chiếu đơn và policy</button></div>
+<div id="care-order-summary"></div><div id="care-policy-summary"></div>
+<details><summary>Ghi thêm sự kiện thủ công</summary><p>Chỉ ghi điều được báo lại; sự kiện này không xác minh giao hàng hoặc thanh toán.</p>
+<form id="care-event-form" data-permission="sell" class="form-grid"><label>Loại ghi nhận<select id="event-kind"><option value="shop_note">Ghi chú shop</option><option value="customer_report">Khách báo lại</option><option value="delivery_report">Thông tin giao được báo lại</option><option value="payment_report">Thông tin thanh toán được báo lại</option></select></label>
+<label>Thời điểm xảy ra · giờ Việt Nam<input id="event-at" type="datetime-local" required></label><label>Nguồn cụ thể<input id="event-source" required maxlength="120" placeholder="Ví dụ: nhân viên đối chiếu điện thoại"></label><label>Nội dung<textarea id="event-note" required maxlength="4000"></textarea></label><button type="submit">Lưu ghi nhận thủ công</button></form></details></section>
+<div class="care-columns">
+<section class="panel"><h2>Lập phiếu bàn giao</h2><p>Chọn câu khách yêu cầu và phần shop đã xác nhận. Bản nháp AI được giữ ở lịch sử hội thoại.</p>
+<form id="care-create-form" data-permission="sell"><label>Người đang ghi / xác nhận<input id="care-actor" required maxlength="120" autocomplete="name"></label>
+<label>Câu khách yêu cầu<select id="care-request" required></select></label><div id="care-request-text" class="message customer"></div>
+<fieldset><legend>Shop đã xác nhận · chọn câu có liên quan</legend><div id="care-agreements"></div></fieldset>
+<label>Vấn đề cần xử lý<textarea id="care-issue" required maxlength="4000" rows="3"></textarea></label>
+<label>Phần chưa rõ · mỗi dòng một mục<textarea id="care-unknowns" maxlength="2000" rows="2"></textarea></label>
+<label>Lý do chuyển người<textarea id="care-reason" required maxlength="4000" rows="2"></textarea></label>
+<label>Việc tiếp theo<textarea id="care-next" required maxlength="4000" rows="2"></textarea></label>
+<label class="check-label"><input id="care-exception" type="checkbox">Khách cần ngoại lệ / cần người có thẩm quyền quyết định</label>
+<button type="submit">Lưu case và phiếu bàn giao</button></form>
+<details><summary>Hội thoại nguồn · gồm bản nháp chưa gửi</summary><div id="care-messages"></div></details></section>
+<section class="panel"><h2>Ca cần theo dõi</h2><label>Mở case<select id="care-cases"><option value="">Chưa chọn case</option></select></label>
+<div id="care-packet"></div>
+<div id="care-case-work" hidden>
+<form id="care-action-form" data-permission="sell"><h3>Ghi nhận xử lý</h3><label>Thao tác<select id="case-action"><option value="assign">Nhận việc / giao lại</option><option value="waiting_customer">Chờ khách</option><option value="waiting_shop">Chờ shop</option><option value="record_action">Ghi việc đã làm</option><option value="resolve">Xác nhận đã giải quyết</option><option value="reopen">Mở lại case</option></select></label>
+<label>Người phụ trách<input id="case-owner" maxlength="120"></label><label>Việc tiếp theo<textarea id="case-next" maxlength="4000" rows="2"></textarea></label>
+<label>Lý do / việc đã làm / kết quả<textarea id="case-note" required maxlength="4000" rows="2"></textarea></label>
+<label class="check-label"><input id="case-confirmed" type="checkbox">Tôi xác nhận công việc đã được giải quyết</label><button type="submit">Lưu bước xử lý</button></form>
+<details><summary>Hẹn việc nội bộ thủ công</summary><p>Người bán tự tạo và xác nhận việc. Câu khách yêu cầu vẫn là yêu cầu khách; chưa có F10 tự trích lời hứa. Không cấp quyền gọi hoặc gửi tin.</p>
+<form id="care-task-form" data-permission="sell"><label>Tên việc<input id="task-title" required maxlength="120"></label><label>Người làm<input id="task-owner" required maxlength="120"></label><label>Hạn cụ thể · Asia/Saigon<input id="task-due" type="datetime-local" required></label><button type="submit">Xác nhận việc thủ công</button></form><div id="care-tasks"></div></details>
+<details><summary>Ghi dữ liệu còn thiếu và review</summary><p>Gap giữ nguồn, field và người phụ trách. Phải review trước publish; ghi chú đã publish trong workspace vẫn cần sửa policy/catalog qua quy trình riêng.</p>
+<form id="care-gap-form" data-permission="sell" class="form-grid"><label>Loại dữ liệu<select id="gap-entity-type"><option value="order">Đơn</option><option value="policy">Policy</option><option value="product">Sản phẩm</option><option value="customer">Khách</option></select></label><label>Mã dữ liệu<input id="gap-entity" required maxlength="120"></label><label>Field còn thiếu<input id="gap-field" required maxlength="120" pattern="[A-Za-z0-9_:-]+"></label><label>Câu hỏi<input id="gap-question" required maxlength="120"></label><label>Việc đang bị chặn<input id="gap-dependency" required maxlength="120"></label><label>Người bổ sung<input id="gap-owner" required maxlength="120"></label><button type="submit">Ghi gap chờ review</button></form><div id="care-gaps"></div></details>
+</div></section></div></div></main><aside id="care-next-tray" class="next-tray" aria-label="Việc chăm sóc tiếp theo"><div><strong id="care-next-title">Chọn hồ sơ</strong><p id="care-next-reason">Mở ca từ Hôm nay hoặc chọn hội thoại.</p></div><button id="care-primary" data-permission="sell" type="button" data-primary aria-describedby="care-next-reason">Chọn hồ sơ</button></aside></body></html>

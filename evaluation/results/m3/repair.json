@@ -1,0 +1,586 @@
+{
+  "draft": {
+    "schema_version": "promotion-app-0.1",
+    "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+    "model_version": "model_0b40bb0f139fe89ea9a6",
+    "prompt_version": "promotion-extract-0.1.0",
+    "fields": [
+      {
+        "path": "currency",
+        "value": "VND",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 59,
+            "end": 75,
+            "quote": "currency = \"VND\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "reward_kind",
+        "value": "fixed",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 76,
+            "end": 97,
+            "quote": "reward_kind = \"fixed\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "fixed_amount_vnd",
+        "value": 10000,
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 98,
+            "end": 122,
+            "quote": "fixed_amount_vnd = 10000"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "rate_bps",
+        "value": null,
+        "semantic_status": "not_applicable",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 123,
+            "end": 138,
+            "quote": "rate_bps = null"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "cap_vnd",
+        "value": null,
+        "semantic_status": "not_applicable",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 139,
+            "end": 153,
+            "quote": "cap_vnd = null"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "rounding",
+        "value": null,
+        "semantic_status": "not_applicable",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 154,
+            "end": 169,
+            "quote": "rounding = null"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "calculation_basis",
+        "value": "transaction_amount",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 170,
+            "end": 210,
+            "quote": "calculation_basis = \"transaction_amount\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "reward_application",
+        "value": "discount",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 211,
+            "end": 242,
+            "quote": "reward_application = \"discount\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "reward_never_exceeds_order",
+        "value": true,
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 243,
+            "end": 276,
+            "quote": "reward_never_exceeds_order = true"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "min_amount_vnd",
+        "value": 20000,
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 277,
+            "end": 299,
+            "quote": "min_amount_vnd = 20000"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "min_comparison",
+        "value": "gte",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 300,
+            "end": 322,
+            "quote": "min_comparison = \"gte\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "channel",
+        "value": "app",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 323,
+            "end": 338,
+            "quote": "channel = \"app\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "funding_sources",
+        "value": [
+          "wallet"
+        ],
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 339,
+            "end": 367,
+            "quote": "funding_sources = [\"wallet\"]"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "required_flags",
+        "value": [],
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 368,
+            "end": 387,
+            "quote": "required_flags = []"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "max_uses",
+        "value": 1,
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 388,
+            "end": 400,
+            "quote": "max_uses = 1"
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "start_at",
+        "value": "2026-10-31T17:00:00Z",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 401,
+            "end": 434,
+            "quote": "start_at = \"2026-10-31T17:00:00Z\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      },
+      {
+        "path": "end_at_exclusive",
+        "value": "2026-11-30T17:00:00Z",
+        "semantic_status": "stated",
+        "evidence": [
+          {
+            "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+            "start": 435,
+            "end": 476,
+            "quote": "end_at_exclusive = \"2026-11-30T17:00:00Z\""
+          }
+        ],
+        "reviewer_decision": "pending",
+        "assumption": null
+      }
+    ],
+    "unresolved": [],
+    "unsupported": []
+  },
+  "receipts": [
+    {
+      "draft": {
+        "schema_version": "promotion-app-0.1",
+        "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+        "model_version": "model_0b40bb0f139fe89ea9a6",
+        "prompt_version": "promotion-extract-0.1.0",
+        "fields": [
+          {
+            "path": "currency",
+            "value": "VND",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 59,
+                "end": 75,
+                "quote": "currency = \"VND\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "reward_kind",
+            "value": "fixed",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 76,
+                "end": 97,
+                "quote": "reward_kind = \"fixed\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "fixed_amount_vnd",
+            "value": 10000,
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 98,
+                "end": 122,
+                "quote": "fixed_amount_vnd = 10000"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "rate_bps",
+            "value": null,
+            "semantic_status": "not_applicable",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 123,
+                "end": 138,
+                "quote": "rate_bps = null"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "cap_vnd",
+            "value": null,
+            "semantic_status": "not_applicable",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 139,
+                "end": 153,
+                "quote": "cap_vnd = null"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "rounding",
+            "value": null,
+            "semantic_status": "not_applicable",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 154,
+                "end": 169,
+                "quote": "rounding = null"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "calculation_basis",
+            "value": "transaction_amount",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 170,
+                "end": 210,
+                "quote": "calculation_basis = \"transaction_amount\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "reward_application",
+            "value": "discount",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 211,
+                "end": 242,
+                "quote": "reward_application = \"discount\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "reward_never_exceeds_order",
+            "value": true,
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 243,
+                "end": 276,
+                "quote": "reward_never_exceeds_order = true"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "min_amount_vnd",
+            "value": 20000,
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 277,
+                "end": 299,
+                "quote": "min_amount_vnd = 20000"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "min_comparison",
+            "value": "gte",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 300,
+                "end": 322,
+                "quote": "min_comparison = \"gte\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "channel",
+            "value": "app",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 323,
+                "end": 338,
+                "quote": "channel = \"app\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "funding_sources",
+            "value": [
+              "wallet"
+            ],
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 339,
+                "end": 367,
+                "quote": "funding_sources = [\"wallet\"]"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "required_flags",
+            "value": [],
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 368,
+                "end": 387,
+                "quote": "required_flags = []"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "max_uses",
+            "value": 1,
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 388,
+                "end": 400,
+                "quote": "max_uses = 1"
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "start_at",
+            "value": "2026-10-31T17:00:00Z",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 401,
+                "end": 434,
+                "quote": "start_at = \"2026-10-31T17:00:00Z\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          },
+          {
+            "path": "end_at_exclusive",
+            "value": "2026-11-30T17:00:00Z",
+            "semantic_status": "stated",
+            "evidence": [
+              {
+                "source_id": "src_2d61efb2432c48feb0efd239cd33e1d8",
+                "start": 435,
+                "end": 476,
+                "quote": "end_at_exclusive = \"2026-11-30T17:00:00Z\""
+              }
+            ],
+            "reviewer_decision": "pending",
+            "assumption": null
+          }
+        ],
+        "unresolved": [],
+        "unsupported": []
+      },
+      "provider": "test_double",
+      "model": "scripted-integration-fixture",
+      "model_result": false,
+      "source_hash": "7f1aa027d7bfcdc976c1f9d14c143cc59f8a361436622c1a1abc0c676fe0c0ba",
+      "cache_hit": false,
+      "latency_ms": 41,
+      "calls": [
+        {
+          "id": "call_b55ac92e46514aecb7ff7c0715d84ac8",
+          "provider": "test_double",
+          "model": "scripted-integration-fixture",
+          "model_result": false,
+          "prompt_hash": "92c6651ac4d3d83c46298cf0b83d9c6079fa726ceab6eb37d8d2119245c573f0",
+          "status": "invalid_evidence_locator",
+          "latency_ms": 0,
+          "input_tokens": 50,
+          "output_tokens": 100,
+          "charge_microusd": 0,
+          "usage_known": true
+        },
+        {
+          "id": "call_4c7bb81cd9504300b43f55f82f90727f",
+          "provider": "test_double",
+          "model": "scripted-integration-fixture",
+          "model_result": false,
+          "prompt_hash": "5a69980548e50afe971e77ef382e930e5a27c10cb9b23dd8fb5e77d8ce3990f4",
+          "status": "success",
+          "latency_ms": 2,
+          "input_tokens": 50,
+          "output_tokens": 100,
+          "charge_microusd": 0,
+          "usage_known": true
+        }
+      ],
+      "pricing": {
+        "note": "Scripted test-double prices; not provider billing"
+      }
+    }
+  ],
+  "kind": "test_double_integration_not_model_result",
+  "model_result": false,
+  "measured_latency_ms": 51,
+  "token_counts_note": "Scripted fixture counts, not actual model usage",
+  "simulated_ledger": {
+    "limit_microusd": 5000000,
+    "charged_or_reserved_microusd": 0,
+    "calls": 2
+  }
+}

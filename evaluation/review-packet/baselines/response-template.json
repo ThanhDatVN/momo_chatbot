@@ -1,0 +1,13 @@
+{
+  "origin": "empty_response_form_not_observation",
+  "task_id": null,
+  "input_hash": null,
+  "method": null,
+  "reviewer": null,
+  "reviewed_at": null,
+  "elapsed_seconds": null,
+  "tools_used": [],
+  "verdict": null,
+  "probe_id": null,
+  "reason": null
+}

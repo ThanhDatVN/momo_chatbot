@@ -1,0 +1,44 @@
+[
+  {
+    "command": "node tests/sales_dom.cjs",
+    "passed": true,
+    "stdout": "{\n  \"ui_revision\": \"sales-experience-0.1\",\n  \"passed\": true,\n  \"kind\": \"jsdom_actual_HTTP_synthetic_not_human_or_visual_QA\",\n  \"scenarios\": {\n    \"stylesheet_served_and_accessible_controls_have_unique_ids\": true,\n    \"explicit_synthetic_catalog\": true,\n    \"home_uses_real_workspace_counts_and_explicit_checklist\": true,\n    \"scenario_fills_draft_without_calling_model_and_can_undo\": true,\n    \"template_undo_preserves_subsequent_user_edits\": true,\n    \"accent_insensitive_search_and_missing_data_filter\": true,\n    \"comparison_keeps_unknowns_and_restores_focus\": true,\n    \"customer_created_without_invented_contact_consent\": true,\n    \"catalog_recommendation_and_budget\": true,\n    \"advice_to_followup_is_manual_not_a_created_promise\": true,\n    \"server_priced_draft_order_no_payment\": true,\n    \"internal_followup_can_be_completed\": true,\n    \"missing_policy_kept_unknown_no_refund_promise\": true,\n    \"human_can_edit_reply_without_overwriting_original\": true,\n    \"catalog_change_stales_advice_preserves_order_snapshot\": true,\n    \"reload_restores_records_and_unsaved_text\": true,\n    \"overdue_tasks_and_home_queue_use_actual_saved_tasks\": true,\n    \"comparison_limit_is_three_and_does_not_drop_existing_choices\": true,\n    \"zero_price_is_known_and_cart_add_respects_known_stock\": true,\n    \"catalog_shortcut_focuses_search\": true,\n    \"private_export_without_access_token\": true\n  },\n  \"requests\": 13,\n  \"client_errors\": [],\n  \"real_model_calls\": 0\n}",
+    "stderr": ""
+  },
+  {
+    "command": "node tests/sales_import_dom.cjs",
+    "passed": true,
+    "stdout": "{\"passed\":true,\"kind\":\"jsdom_actual_HTTP_synthetic_not_visual_QA\",\"scenarios\":{\"load_starter_does_not_write\":true,\"field_errors_block_import\":true,\"preview_has_no_commit_request\":true,\"commit_reads_back_imported_catalog\":true,\"user_session_preserved\":true,\"repeat_replays_same_workspace\":true,\"no_evaluation_labels_and_public_facts_separate\":true,\"explicit_new_demo_gets_new_identity\":true},\"request_count\":11,\"real_model_calls\":0}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tests/consultation_dom.cjs",
+    "passed": true,
+    "stdout": "{\"passed\":true,\"kind\":\"jsdom_actual_HTTP_synthetic_not_visual_or_human_QA\",\"scenarios\":{\"new_demo_preserves_legacy_session\":true,\"one_question_after_initial_message\":true,\"no_duplicate_budget_question\":true,\"sourced_choices_and_unknown_final_total\":true,\"open_message_evidence\":true,\"seller_correction_keeps_history\":true,\"unsent_draft_not_customer_fact\":true,\"customer_and_case_isolation\":true,\"open_fact_source\":true,\"reload_keeps_profile_and_local_draft\":true,\"conflict_preserves_unsent_text\":true,\"provider_unavailable_fallback_labeled\":true,\"untrusted_instruction_is_data_not_action\":true,\"stop_has_no_further_offer\":true},\"client_errors\":[],\"real_model_calls\":0}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tests/quotes_dom.cjs",
+    "passed": true,
+    "stdout": "{\"passed\":true,\"scenarios\":{\"native_s2_choice_to_code_quote_breakdown\":true,\"explicit_snapshot_review_required\":true,\"price_event_before_after_requires_new_review\":true,\"missing_shipping_never_zero_or_ready\":true,\"unknown_voucher_predicate_not_false\":true,\"explicit_no_voucher_revision\":true,\"lost_response_retry_same_key_one_order\":true,\"reload_restores_quote_order_and_preserves_legacy\":true,\"confirm_has_one_order_with_snapshot\":true,\"stock_change_blocks_confirmation\":true,\"needs_correction_invalidates_quote_immediately\":true,\"unsaved_context_survives_reload_and_cannot_confirm\":true,\"version_conflict_preserves_inputs\":true,\"f07_comparison_uses_payable_and_signed_change\":true,\"no_javascript_errors\":true},\"visual_browser_qa\":false,\"real_model_calls\":0}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tests/care_dom.cjs",
+    "passed": true,
+    "stdout": "{\"passed\":true,\"scenarios\":{\"synthetic_history_missing_carrier_and_historical_policy\":true,\"wrong_code_retained_without_leak\":true,\"lost_response_and_repeated_create_replay_one_case\":true,\"handoff_request_agreement_evidence_unknown_owner_next_action\":true,\"assign_wait_customer_wait_shop_and_action_history\":true,\"draft_reply_does_not_close_case\":true,\"manual_event_keeps_source_time_not_provider_truth\":true,\"manual_task_has_owner_due_and_blocks_premature_resolution\":true,\"explicit_resolve_and_reopen_preserve_history_context\":true,\"gap_pending_and_repeated_submission_not_double_count\":true,\"gap_review_then_publish_workspace_note\":true,\"reload_keeps_case_history_draft_and_legacy_session\":true,\"stale_conflict_keeps_inputs_and_explicit_reload\":true,\"no_javascript_errors\":true},\"visual_browser_qa\":false,\"f10_extraction\":false,\"real_model_calls\":0}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tests/scenarios_dom.cjs",
+    "passed": true,
+    "stdout": "{\"passed\":true,\"scenarios\":{\"filter_40_scenarios_in_5_groups\":true,\"new_sample_has_native_questions_and_extra_customers\":true,\"each_sample_has_new_workspace_and_preserves_sessions\":true,\"voucher_preset_keeps_predicate_unknown\":true,\"reload_restores_sample_metadata_and_quote\":true,\"false_predicate_is_known_zero_discount\":true,\"quantity_over_stock_uses_relevant_sku_and_blocks\":true,\"tax_unknown_does_not_become_zero\":true,\"multi_turn_correction_keeps_source\":true,\"zero_price_and_decimal_rounding\":true,\"care_is_input_only_with_historical_order_and_draft_role\":true,\"sample_metadata_does_not_leak_to_other_customer\":true,\"legacy_session_and_no_js_errors\":true},\"real_model_calls\":0,\"visual_browser_qa\":false}\n",
+    "stderr": ""
+  },
+  {
+    "command": "node tests/journey_dom.cjs",
+    "passed": true,
+    "stdout": "{\"passed\":true,\"scenarios\":{\"empty_state_has_one_action\":true,\"import_timeout_reload_replays_same_workspace\":true,\"today_opens_same_customer_and_conversation\":true,\"source_escape_returns_keyboard_focus\":true,\"prequote_selection_and_form_restore\":true,\"quote_timeout_replays_without_duplicate\":true,\"ready_quote_requires_explicit_review\":true,\"stale_diff_survives_reload_and_requires_review\":true,\"happy_path_one_draft_never_paid_or_reserved\":true,\"quote_to_handoff_preserves_customer_conversation_and_draft_order\":true,\"handoff_packet_copy_is_not_sent\":true,\"manual_task_overdue_flows_back_to_today\":true,\"missing_data_has_question_copy_and_queue_reason\":true,\"quota_keeps_message_and_correction_after_reload\":true,\"changed_input_reconciles_old_mutation_before_new_write\":true,\"customer_correction_uses_native_profile_history\":true,\"no_match_keeps_constraints_and_offers_handoff\":true,\"queue_error_retains_snapshot_and_has_explicit_retry\":true,\"single_primary_accessible_status_and_legacy_preservation\":true},\"visual_browser_qa\":false,\"provider_errors\":\"injected transport only\",\"real_model_calls\":0}\n",
+    "stderr": ""
+  }
+]

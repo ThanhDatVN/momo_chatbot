@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scenarios": {
+    "history_list_is_paginated": true,
+    "old_price_and_source_render_as_text": true,
+    "read_only_history_preserves_draft_preview_and_version": true,
+    "workspace_switch_clears_history": true,
+    "pre_migration_legacy_snapshot_remains_readable": true,
+    "viewer_reads_without_edit_permission": true,
+    "root_and_access_credentials_never_exposed_through_history": true,
+    "revoked_member_cannot_fetch_history": true
+  },
+  "real_model_calls": 0,
+  "visual_browser_qa": false
+}

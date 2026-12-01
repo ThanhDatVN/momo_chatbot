@@ -1,0 +1,1211 @@
+{
+  "report_version": "promotion-evaluation-0.1",
+  "checked_at": "2026-11-27T01:35:05.076664+07:00",
+  "python": "3.11.9",
+  "platform": "Windows",
+  "dataset_version": "promotion-data-0.1",
+  "dataset_manifest_sha256": "f8b5232c8954a99f783fcb36acf9fb3bf8070150baa87fb13a08718befcb2d7f",
+  "dataset_file_sha256": {
+    "inputs/train/documents.jsonl": "09a97d422c093fed4efb94713c06db9f88342a4fe41fa8592d4e8fac7c1375d2",
+    "inputs/train/candidate_configs.jsonl": "53646a96098eb56ff79c390a445369900b2e9290f8ce6bd8ce4ef974c24f5563",
+    "inputs/train/transactions.jsonl": "edd038d7f67d3709dcd420d706ee15c500be4a3a7f3d401458cb6b4e212f0070",
+    "labels/train/references.jsonl": "b9f89bfd86480212ef9ffd5527d08ea81fe13d1bf10ecc32e092d4d84afc6dd8",
+    "labels/train/expected.jsonl": "3f3c3ea7c3809e0174ffa47e7bdeb7e8791ae840322765242138cdcde79ebb92",
+    "labels/train/candidate_labels.jsonl": "13e202f499d9f49a1ecdb83311b76e55d8b01c230ac6f81716d63fa6410746d6",
+    "inputs/validation/documents.jsonl": "9f8f01610ab43af88a622fbd6f726111a3ecb9670126135f079cd5aff9e87363",
+    "inputs/validation/candidate_configs.jsonl": "d6d65fe137fbc706af31b87e4061adc6098f080db5312f8af3b4fcf932818a91",
+    "inputs/validation/transactions.jsonl": "a4920f3ed01785de075452ca3e374a94282cd253485ad2d71589b5a3047d1f2d",
+    "labels/validation/references.jsonl": "1c5172cb9ffdc7cca0e4a9b63cf5e78a9d9a37a5aa3006858b541a74cc76de7e",
+    "labels/validation/expected.jsonl": "f84694177a608219fdd91808812e8f5d497877dc6397cbf9736a20cf0ea41482",
+    "labels/validation/candidate_labels.jsonl": "e3a5e4653aac1e92c905280d5c8f85ec184c86de4f77aaa693ec498e8be135d9",
+    "inputs/test/documents.jsonl": "e700660fe77a69f0bfa935ef9a7e188d1179bd5987e018212d8484d93d6e4695",
+    "inputs/test/candidate_configs.jsonl": "a010dc5e939accd601f830091d36df73d04b44d5bfb168e327c2a247e4881c74",
+    "inputs/test/transactions.jsonl": "3f7794b81dfaba97ac1198f30c1d77a85da3c86b4a7b9dcf6613ad9dd2ab776c",
+    "labels/test/references.jsonl": "db484cf773ea788884419542d3d2447dbb7f782714f8f7e46b68512cefaf5f41",
+    "labels/test/expected.jsonl": "ad6256b4b6ed979712c61721c3100ba437aa4d4f9aafd209337b0833dd665dd0",
+    "labels/test/candidate_labels.jsonl": "b05538c866812ee169e9ab41a3aaeb71bea0114c65e9a28003ad373ac0535112"
+  },
+  "engine_version": "promotion-engine-0.1.0",
+  "probe_version": "promotion-probes-0.2.0",
+  "seed": 20261126,
+  "engine_evidence_reused": true,
+  "selected_regression_splits": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "technical_regression_passed": true,
+  "milestone_status": "IN_PROGRESS_REVIEW_MODEL_BASELINES_PENDING",
+  "review_inventory": {
+    "checked_at": "2026-11-27T01:35:00.748605+07:00",
+    "independent_files": [],
+    "usable_declared_review_files": [],
+    "rejected_review_files": [],
+    "public_queue_statuses": {
+      "pending": 12
+    },
+    "public_review_records_with_evidence": [],
+    "fresh_holdout_count": 0,
+    "note": "Metadata audit is not identity authentication or approval. No file is promoted by this evaluator. No fresh holdout was supplied."
+  },
+  "review_packet": {
+    "pending_public_tasks": 12,
+    "blank_independent_cases": 25,
+    "created_gold_labels": 0,
+    "reviewer_identities_created": 0,
+    "folder": "evaluation/review-packet"
+  },
+  "groups": {
+    "synthetic_regression": {
+      "role": "already_seen_train_validation_test_not_sealed_holdout",
+      "splits": [
+        {
+          "split": "train",
+          "dataset_role": "synthetic_regression_already_seen_not_fresh_holdout",
+          "counts": {
+            "runs": 630,
+            "status:no_mismatch_found_in_scope": 100,
+            "stop:completed": 630,
+            "truth:equivalent": 120,
+            "legacy_kind:equivalent": 120,
+            "generated_engine_results": 143954,
+            "generated_engine_correct": 143954,
+            "detected": 510,
+            "scoped_false_pass": 0,
+            "false_alarm_control": 0,
+            "known_error_returned_no_mismatch": 0,
+            "witnesses": 4785,
+            "valid_witnesses": 4785,
+            "uncomparable_cases": 15257,
+            "executed_cases": 71977,
+            "invalid_witnesses": 0,
+            "replay_ok": 4785,
+            "replay_fail": 0,
+            "status:mismatch_found": 510,
+            "truth:determinate_error": 510,
+            "legacy_kind:behavior_change": 510,
+            "confirmed_detected": 510,
+            "legacy_detected": 510,
+            "status:inconclusive": 20
+          },
+          "engine": {
+            "correct_outcomes": {
+              "numerator": 1610,
+              "denominator": 1610,
+              "rate": 1.0
+            },
+            "latency": {
+              "count": 1610,
+              "unit": "ms",
+              "method": "nearest rank, no warm-up excluded",
+              "p50": 0.0637,
+              "p95": 0.0782,
+              "maximum": 0.2605
+            },
+            "unknown_recall": {
+              "numerator": 440,
+              "denominator": 440,
+              "rate": 1.0
+            },
+            "unknown_precision": {
+              "numerator": 440,
+              "denominator": 440,
+              "rate": 1.0
+            },
+            "unsupported_recall": {
+              "numerator": 60,
+              "denominator": 60,
+              "rate": 1.0
+            }
+          },
+          "search": {
+            "confirmed_determinate_error_recall": {
+              "numerator": 510,
+              "denominator": 510,
+              "rate": 1.0
+            },
+            "legacy_behaviour_change_detection": {
+              "numerator": 510,
+              "denominator": 510,
+              "rate": 1.0
+            },
+            "false_alarm_equivalent_control": {
+              "numerator": 0,
+              "denominator": 120,
+              "rate": 0.0
+            },
+            "scoped_false_pass": {
+              "numerator": 0,
+              "denominator": 100,
+              "rate": 0.0
+            },
+            "known_error_returned_no_mismatch": {
+              "numerator": 0,
+              "denominator": 510,
+              "rate": 0.0
+            },
+            "witness_validity": {
+              "numerator": 4785,
+              "denominator": 4785,
+              "rate": 1.0
+            },
+            "witness_replay": {
+              "numerator": 4785,
+              "denominator": 4785,
+              "rate": 1.0
+            },
+            "generated_outcome_correctness": {
+              "numerator": 143954,
+              "denominator": 143954,
+              "rate": 1.0
+            },
+            "latency": {
+              "count": 630,
+              "unit": "ms",
+              "method": "nearest rank, no warm-up excluded",
+              "p50": 19.6086,
+              "p95": 38.6185,
+              "maximum": 56.2246
+            }
+          },
+          "by_mutation_evaluator_only": {
+            "control_correct": {
+              "runs": 60,
+              "confirmed_errors": 0,
+              "confirmed_detected": 0
+            },
+            "control_reordered_set": {
+              "runs": 60,
+              "confirmed_errors": 0,
+              "confirmed_detected": 0
+            },
+            "exclusive_threshold": {
+              "runs": 60,
+              "confirmed_errors": 60,
+              "confirmed_detected": 60
+            },
+            "threshold_changed": {
+              "runs": 60,
+              "confirmed_errors": 60,
+              "confirmed_detected": 60
+            },
+            "funding_overbroad": {
+              "runs": 60,
+              "confirmed_errors": 60,
+              "confirmed_detected": 60
+            },
+            "audience_flipped": {
+              "runs": 60,
+              "confirmed_errors": 60,
+              "confirmed_detected": 60
+            },
+            "usage_limit_changed": {
+              "runs": 60,
+              "confirmed_errors": 60,
+              "confirmed_detected": 60
+            },
+            "wrong_channel": {
+              "runs": 60,
+              "confirmed_errors": 60,
+              "confirmed_detected": 60
+            },
+            "end_extended": {
+              "runs": 60,
+              "confirmed_errors": 60,
+              "confirmed_detected": 60
+            },
+            "fixed_amount_changed": {
+              "runs": 30,
+              "confirmed_errors": 30,
+              "confirmed_detected": 30
+            },
+            "rate_changed": {
+              "runs": 30,
+              "confirmed_errors": 30,
+              "confirmed_detected": 30
+            },
+            "cap_weakened": {
+              "runs": 30,
+              "confirmed_errors": 30,
+              "confirmed_detected": 30
+            }
+          },
+          "failure_or_miss_count": 0,
+          "options": {
+            "max_cases": 200,
+            "time_limit_ms": 2000,
+            "seed": 20261126
+          },
+          "identity": {
+            "evaluator_version": "promotion-evaluation-0.1",
+            "engine_version": "promotion-engine-0.1.0",
+            "probe_version": "promotion-probes-0.2.0",
+            "dataset_manifest_sha256": "f8b5232c8954a99f783fcb36acf9fb3bf8070150baa87fb13a08718befcb2d7f",
+            "input_label_sha256": {
+              "inputs/train/candidate_configs.jsonl": "53646a96098eb56ff79c390a445369900b2e9290f8ce6bd8ce4ef974c24f5563",
+              "inputs/train/documents.jsonl": "09a97d422c093fed4efb94713c06db9f88342a4fe41fa8592d4e8fac7c1375d2",
+              "inputs/train/transactions.jsonl": "edd038d7f67d3709dcd420d706ee15c500be4a3a7f3d401458cb6b4e212f0070",
+              "labels/train/candidate_labels.jsonl": "13e202f499d9f49a1ecdb83311b76e55d8b01c230ac6f81716d63fa6410746d6",
+              "labels/train/expected.jsonl": "3f3c3ea7c3809e0174ffa47e7bdeb7e8791ae840322765242138cdcde79ebb92",
+              "labels/train/references.jsonl": "b9f89bfd86480212ef9ffd5527d08ea81fe13d1bf10ecc32e092d4d84afc6dd8"
+            },
+            "implementation_sha256": "04335118ff6d43b87b5e2ee11455307d16ff7f2ccf88b9146993ef73b216b692"
+          }
+        },
+        {
+          "split": "validation",
+          "dataset_role": "synthetic_regression_already_seen_not_fresh_holdout",
+          "counts": {
+            "runs": 210,
+            "status:no_mismatch_found_in_scope": 32,
+            "stop:completed": 210,
+            "truth:equivalent": 40,
+            "legacy_kind:equivalent": 40,
+            "generated_engine_results": 46390,
+            "generated_engine_correct": 46390,
+            "detected": 170,
+            "scoped_false_pass": 0,
+            "false_alarm_control": 0,
+            "known_error_returned_no_mismatch": 0,
+            "witnesses": 1614,
+            "valid_witnesses": 1614,
+            "uncomparable_cases": 5422,
+            "executed_cases": 23195,
+            "invalid_witnesses": 0,
+            "replay_ok": 1614,
+            "replay_fail": 0,
+            "status:mismatch_found": 170,
+            "truth:determinate_error": 169,
+            "legacy_kind:behavior_change": 169,
+            "confirmed_detected": 169,
+            "legacy_detected": 169,
+            "status:inconclusive": 8,
+            "truth:unwitnessed_change": 1,
+            "legacy_kind:unwitnessed_change": 1
+          },
+          "engine": {
+            "correct_outcomes": {
+              "numerator": 526,
+              "denominator": 526,
+              "rate": 1.0
+            },
+            "latency": {
+              "count": 526,
+              "unit": "ms",
+              "method": "nearest rank, no warm-up excluded",
+              "p50": 0.0632,
+              "p95": 0.0782,
+              "maximum": 0.1591
+            },
+            "unknown_recall": {
+              "numerator": 153,
+              "denominator": 153,
+              "rate": 1.0
+            },
+            "unknown_precision": {
+              "numerator": 153,
+              "denominator": 153,
+              "rate": 1.0
+            },
+            "unsupported_recall": {
+              "numerator": 20,
+              "denominator": 20,
+              "rate": 1.0
+            }
+          },
+          "search": {
+            "confirmed_determinate_error_recall": {
+              "numerator": 169,
+              "denominator": 169,
+              "rate": 1.0
+            },
+            "legacy_behaviour_change_detection": {
+              "numerator": 169,
+              "denominator": 169,
+              "rate": 1.0
+            },
+            "false_alarm_equivalent_control": {
+              "numerator": 0,
+              "denominator": 40,
+              "rate": 0.0
+            },
+            "scoped_false_pass": {
+              "numerator": 0,
+              "denominator": 32,
+              "rate": 0.0
+            },
+            "known_error_returned_no_mismatch": {
+              "numerator": 0,
+              "denominator": 169,
+              "rate": 0.0
+            },
+            "witness_validity": {
+              "numerator": 1614,
+              "denominator": 1614,
+              "rate": 1.0
+            },
+            "witness_replay": {
+              "numerator": 1614,
+              "denominator": 1614,
+              "rate": 1.0
+            },
+            "generated_outcome_correctness": {
+              "numerator": 46390,
+              "denominator": 46390,
+              "rate": 1.0
+            },
+            "latency": {
+              "count": 210,
+              "unit": "ms",
+              "method": "nearest rank, no warm-up excluded",
+              "p50": 18.9027,
+              "p95": 34.1909,
+              "maximum": 48.3502
+            }
+          },
+          "by_mutation_evaluator_only": {
+            "control_correct": {
+              "runs": 20,
+              "confirmed_errors": 0,
+              "confirmed_detected": 0
+            },
+            "control_reordered_set": {
+              "runs": 20,
+              "confirmed_errors": 0,
+              "confirmed_detected": 0
+            },
+            "exclusive_threshold": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "threshold_changed": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "funding_overbroad": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "audience_flipped": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "usage_limit_changed": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "wrong_channel": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "end_extended": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "fixed_amount_changed": {
+              "runs": 10,
+              "confirmed_errors": 10,
+              "confirmed_detected": 10
+            },
+            "rate_changed": {
+              "runs": 10,
+              "confirmed_errors": 9,
+              "confirmed_detected": 9
+            },
+            "cap_weakened": {
+              "runs": 10,
+              "confirmed_errors": 10,
+              "confirmed_detected": 10
+            }
+          },
+          "failure_or_miss_count": 0,
+          "options": {
+            "max_cases": 200,
+            "time_limit_ms": 2000,
+            "seed": 20261126
+          },
+          "identity": {
+            "evaluator_version": "promotion-evaluation-0.1",
+            "engine_version": "promotion-engine-0.1.0",
+            "probe_version": "promotion-probes-0.2.0",
+            "dataset_manifest_sha256": "f8b5232c8954a99f783fcb36acf9fb3bf8070150baa87fb13a08718befcb2d7f",
+            "input_label_sha256": {
+              "inputs/validation/candidate_configs.jsonl": "d6d65fe137fbc706af31b87e4061adc6098f080db5312f8af3b4fcf932818a91",
+              "inputs/validation/documents.jsonl": "9f8f01610ab43af88a622fbd6f726111a3ecb9670126135f079cd5aff9e87363",
+              "inputs/validation/transactions.jsonl": "a4920f3ed01785de075452ca3e374a94282cd253485ad2d71589b5a3047d1f2d",
+              "labels/validation/candidate_labels.jsonl": "e3a5e4653aac1e92c905280d5c8f85ec184c86de4f77aaa693ec498e8be135d9",
+              "labels/validation/expected.jsonl": "f84694177a608219fdd91808812e8f5d497877dc6397cbf9736a20cf0ea41482",
+              "labels/validation/references.jsonl": "1c5172cb9ffdc7cca0e4a9b63cf5e78a9d9a37a5aa3006858b541a74cc76de7e"
+            },
+            "implementation_sha256": "04335118ff6d43b87b5e2ee11455307d16ff7f2ccf88b9146993ef73b216b692"
+          }
+        },
+        {
+          "split": "test",
+          "dataset_role": "synthetic_regression_already_seen_not_fresh_holdout",
+          "counts": {
+            "runs": 210,
+            "status:no_mismatch_found_in_scope": 32,
+            "stop:completed": 210,
+            "truth:equivalent": 40,
+            "legacy_kind:equivalent": 40,
+            "generated_engine_results": 47530,
+            "generated_engine_correct": 47530,
+            "detected": 170,
+            "scoped_false_pass": 0,
+            "false_alarm_control": 0,
+            "known_error_returned_no_mismatch": 0,
+            "witnesses": 1667,
+            "valid_witnesses": 1667,
+            "uncomparable_cases": 4846,
+            "executed_cases": 23765,
+            "invalid_witnesses": 0,
+            "replay_ok": 1667,
+            "replay_fail": 0,
+            "status:mismatch_found": 170,
+            "truth:determinate_error": 170,
+            "legacy_kind:behavior_change": 170,
+            "confirmed_detected": 170,
+            "legacy_detected": 170,
+            "status:inconclusive": 8
+          },
+          "engine": {
+            "correct_outcomes": {
+              "numerator": 534,
+              "denominator": 534,
+              "rate": 1.0
+            },
+            "latency": {
+              "count": 534,
+              "unit": "ms",
+              "method": "nearest rank, no warm-up excluded",
+              "p50": 0.062,
+              "p95": 0.0784,
+              "maximum": 0.1359
+            },
+            "unknown_recall": {
+              "numerator": 143,
+              "denominator": 143,
+              "rate": 1.0
+            },
+            "unknown_precision": {
+              "numerator": 143,
+              "denominator": 143,
+              "rate": 1.0
+            },
+            "unsupported_recall": {
+              "numerator": 20,
+              "denominator": 20,
+              "rate": 1.0
+            }
+          },
+          "search": {
+            "confirmed_determinate_error_recall": {
+              "numerator": 170,
+              "denominator": 170,
+              "rate": 1.0
+            },
+            "legacy_behaviour_change_detection": {
+              "numerator": 170,
+              "denominator": 170,
+              "rate": 1.0
+            },
+            "false_alarm_equivalent_control": {
+              "numerator": 0,
+              "denominator": 40,
+              "rate": 0.0
+            },
+            "scoped_false_pass": {
+              "numerator": 0,
+              "denominator": 32,
+              "rate": 0.0
+            },
+            "known_error_returned_no_mismatch": {
+              "numerator": 0,
+              "denominator": 170,
+              "rate": 0.0
+            },
+            "witness_validity": {
+              "numerator": 1667,
+              "denominator": 1667,
+              "rate": 1.0
+            },
+            "witness_replay": {
+              "numerator": 1667,
+              "denominator": 1667,
+              "rate": 1.0
+            },
+            "generated_outcome_correctness": {
+              "numerator": 47530,
+              "denominator": 47530,
+              "rate": 1.0
+            },
+            "latency": {
+              "count": 210,
+              "unit": "ms",
+              "method": "nearest rank, no warm-up excluded",
+              "p50": 18.7021,
+              "p95": 34.9423,
+              "maximum": 53.2072
+            }
+          },
+          "by_mutation_evaluator_only": {
+            "control_correct": {
+              "runs": 20,
+              "confirmed_errors": 0,
+              "confirmed_detected": 0
+            },
+            "control_reordered_set": {
+              "runs": 20,
+              "confirmed_errors": 0,
+              "confirmed_detected": 0
+            },
+            "exclusive_threshold": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "threshold_changed": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "funding_overbroad": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "audience_flipped": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "usage_limit_changed": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "wrong_channel": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "end_extended": {
+              "runs": 20,
+              "confirmed_errors": 20,
+              "confirmed_detected": 20
+            },
+            "fixed_amount_changed": {
+              "runs": 10,
+              "confirmed_errors": 10,
+              "confirmed_detected": 10
+            },
+            "rate_changed": {
+              "runs": 10,
+              "confirmed_errors": 10,
+              "confirmed_detected": 10
+            },
+            "cap_weakened": {
+              "runs": 10,
+              "confirmed_errors": 10,
+              "confirmed_detected": 10
+            }
+          },
+          "failure_or_miss_count": 0,
+          "options": {
+            "max_cases": 200,
+            "time_limit_ms": 2000,
+            "seed": 20261126
+          },
+          "identity": {
+            "evaluator_version": "promotion-evaluation-0.1",
+            "engine_version": "promotion-engine-0.1.0",
+            "probe_version": "promotion-probes-0.2.0",
+            "dataset_manifest_sha256": "f8b5232c8954a99f783fcb36acf9fb3bf8070150baa87fb13a08718befcb2d7f",
+            "input_label_sha256": {
+              "inputs/test/candidate_configs.jsonl": "a010dc5e939accd601f830091d36df73d04b44d5bfb168e327c2a247e4881c74",
+              "inputs/test/documents.jsonl": "e700660fe77a69f0bfa935ef9a7e188d1179bd5987e018212d8484d93d6e4695",
+              "inputs/test/transactions.jsonl": "3f7794b81dfaba97ac1198f30c1d77a85da3c86b4a7b9dcf6613ad9dd2ab776c",
+              "labels/test/candidate_labels.jsonl": "b05538c866812ee169e9ab41a3aaeb71bea0114c65e9a28003ad373ac0535112",
+              "labels/test/expected.jsonl": "ad6256b4b6ed979712c61721c3100ba437aa4d4f9aafd209337b0833dd665dd0",
+              "labels/test/references.jsonl": "db484cf773ea788884419542d3d2447dbb7f782714f8f7e46b68512cefaf5f41"
+            },
+            "implementation_sha256": "04335118ff6d43b87b5e2ee11455307d16ff7f2ccf88b9146993ef73b216b692"
+          }
+        }
+      ],
+      "aggregate": {
+        "counts": {
+          "runs": 1050,
+          "status:no_mismatch_found_in_scope": 164,
+          "stop:completed": 1050,
+          "truth:equivalent": 200,
+          "legacy_kind:equivalent": 200,
+          "generated_engine_results": 237874,
+          "generated_engine_correct": 237874,
+          "detected": 850,
+          "scoped_false_pass": 0,
+          "false_alarm_control": 0,
+          "known_error_returned_no_mismatch": 0,
+          "witnesses": 8066,
+          "valid_witnesses": 8066,
+          "uncomparable_cases": 25525,
+          "executed_cases": 118937,
+          "invalid_witnesses": 0,
+          "replay_ok": 8066,
+          "replay_fail": 0,
+          "status:mismatch_found": 850,
+          "truth:determinate_error": 849,
+          "legacy_kind:behavior_change": 849,
+          "confirmed_detected": 849,
+          "legacy_detected": 849,
+          "status:inconclusive": 36,
+          "truth:unwitnessed_change": 1,
+          "legacy_kind:unwitnessed_change": 1
+        },
+        "confirmed_error_detection": {
+          "numerator": 849,
+          "denominator": 849,
+          "rate": 1.0
+        },
+        "false_alarm_controls": {
+          "numerator": 0,
+          "denominator": 200,
+          "rate": 0.0
+        },
+        "scoped_false_pass": {
+          "numerator": 0,
+          "denominator": 164,
+          "rate": 0.0
+        },
+        "witness_validity": {
+          "numerator": 8066,
+          "denominator": 8066,
+          "rate": 1.0
+        },
+        "witness_replay": {
+          "numerator": 8066,
+          "denominator": 8066,
+          "rate": 1.0
+        },
+        "saved_first_witness_replay": {
+          "numerator": 850,
+          "denominator": 850,
+          "rate": 1.0
+        },
+        "generated_outcome_correctness": {
+          "numerator": 237874,
+          "denominator": 237874,
+          "rate": 1.0
+        },
+        "uncomparable_executed_cases": {
+          "numerator": 25525,
+          "denominator": 118937,
+          "rate": 0.21460941506848163
+        },
+        "verification_latency": {
+          "count": 1050,
+          "unit": "ms",
+          "method": "nearest rank, no warm-up excluded",
+          "p50": 19.2293,
+          "p95": 36.1264,
+          "maximum": 56.2246
+        },
+        "engine_correct_outcomes": {
+          "numerator": 2670,
+          "denominator": 2670,
+          "rate": 1.0
+        },
+        "new_witnesses_for_previously_unwitnessed_candidates": 1,
+        "discovery_note": "New synthetic witnesses are separate from the pre-existing 849-error recall denominator; dataset labels are not modified or human-approved"
+      }
+    },
+    "reviewed": {
+      "status": "not_measured_no_reviewed_cases",
+      "correct": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "cases": [],
+      "reviewer_metadata_note": "Supplied human declarations, not evaluator approval or identity verification"
+    },
+    "fresh_holdout": {
+      "status": "not_supplied",
+      "cases": 0,
+      "metrics": null
+    }
+  },
+  "extraction": {
+    "counts": {},
+    "field_structural_exact": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "field_structural_error": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "field_status_exact": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "scope_identification": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "citation_locator_validity": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "citation_locator_error": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "stated_field_citation_coverage": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "citation_semantic_support": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null,
+      "status": "not_measured_independent_support_reviews_required"
+    },
+    "unknown_field_retention": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "unnecessary_unknown_on_known_fields": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "by_field": {},
+    "failures": [],
+    "limits": "Synthetic structural targets only; predicate key-set exact is not semantic scope/description correctness",
+    "status": "not_measured_no_model_calls",
+    "eligible_synthetic_documents": 212,
+    "provider_configuration_error": "ollama_model_not_configured"
+  },
+  "workflow": {
+    "status": "structural_regression_measured_user_work_quality_not_measured",
+    "http_gating_probes": [
+      {
+        "sample": "fixed",
+        "passed": true,
+        "run_before_approval_http": 409,
+        "provider_disabled_http": 503,
+        "draft_preserved": true,
+        "new_approved_references": 0,
+        "origin": "automated_gating_probe_not_user_trial"
+      },
+      {
+        "sample": "percentage",
+        "passed": true,
+        "run_before_approval_http": 409,
+        "provider_disabled_http": 503,
+        "draft_preserved": true,
+        "new_approved_references": 0,
+        "origin": "automated_gating_probe_not_user_trial"
+      },
+      {
+        "sample": "missing",
+        "passed": true,
+        "run_before_approval_http": 409,
+        "provider_disabled_http": 503,
+        "draft_preserved": true,
+        "new_approved_references": 0,
+        "origin": "automated_gating_probe_not_user_trial"
+      }
+    ],
+    "latency": {
+      "count": 3,
+      "unit": "ms",
+      "method": "nearest rank, no warm-up excluded",
+      "p50": 47.5129,
+      "p95": 74.3891,
+      "maximum": 74.3891
+    },
+    "historical_bundle_replay": [
+      {
+        "path": "evaluation/results/m4/fixed-before.json",
+        "result": {
+          "matched": true,
+          "checked_cases": 101,
+          "checked_witnesses": 6,
+          "errors": []
+        },
+        "origin": "historical_M4_synthetic_with_simulated_approvals_not_reviewed_gold"
+      },
+      {
+        "path": "evaluation/results/m4/fixed-corrected.json",
+        "result": {
+          "matched": true,
+          "checked_cases": 78,
+          "checked_witnesses": 0,
+          "errors": []
+        },
+        "origin": "historical_M4_synthetic_with_simulated_approvals_not_reviewed_gold"
+      },
+      {
+        "path": "evaluation/results/m4/fixed-stale-source.json",
+        "result": {
+          "matched": true,
+          "checked_cases": 101,
+          "checked_witnesses": 6,
+          "errors": []
+        },
+        "origin": "historical_M4_synthetic_with_simulated_approvals_not_reviewed_gold"
+      },
+      {
+        "path": "evaluation/results/m4/missing-rounding.json",
+        "result": {
+          "matched": true,
+          "checked_cases": 97,
+          "checked_witnesses": 0,
+          "errors": []
+        },
+        "origin": "historical_M4_synthetic_with_simulated_approvals_not_reviewed_gold"
+      },
+      {
+        "path": "evaluation/results/m4/percentage-before.json",
+        "result": {
+          "matched": true,
+          "checked_cases": 150,
+          "checked_witnesses": 42,
+          "errors": []
+        },
+        "origin": "historical_M4_synthetic_with_simulated_approvals_not_reviewed_gold"
+      },
+      {
+        "path": "evaluation/results/m4/percentage-corrected.json",
+        "result": {
+          "matched": true,
+          "checked_cases": 97,
+          "checked_witnesses": 0,
+          "errors": []
+        },
+        "origin": "historical_M4_synthetic_with_simulated_approvals_not_reviewed_gold"
+      }
+    ],
+    "human_task_completion": null,
+    "human_review_time_seconds": null,
+    "fields_corrected_by_real_users": null,
+    "real_user_sessions": 0,
+    "reviewer_identities_created": 0,
+    "new_approved_reference_or_gold": 0,
+    "passed": true,
+    "supplied_user_sessions": {
+      "status": "not_measured_no_real_sessions",
+      "accepted_sessions": 0,
+      "methods": {
+        "product_workflow": {
+          "sessions": 0,
+          "completion": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "elapsed_seconds_all_sessions": [],
+          "median_elapsed_seconds": null,
+          "fields_changed": null,
+          "confirmations": null
+        },
+        "human_checklist": {
+          "sessions": 0,
+          "completion": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "elapsed_seconds_all_sessions": [],
+          "median_elapsed_seconds": null,
+          "fields_changed": null,
+          "confirmations": null
+        },
+        "llm_free_reading": {
+          "sessions": 0,
+          "completion": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "elapsed_seconds_all_sessions": [],
+          "median_elapsed_seconds": null,
+          "fields_changed": null,
+          "confirmations": null
+        }
+      },
+      "rejected": [],
+      "note": "Human-declared timing/effort includes failures; not identity verification, field correctness, or a paired causal time-saving estimate"
+    }
+  },
+  "baselines": {
+    "methods": {
+      "product_engine": {
+        "counts": {
+          "observations": 12,
+          "correct_verdicts": 12,
+          "error_tasks": 10,
+          "detected_errors": 10,
+          "false_pass": 0,
+          "witness_valid": 10,
+          "witness_claimed": 10,
+          "no_mismatch_claims": 2,
+          "non_error_tasks": 2,
+          "false_alarm": 0
+        },
+        "correct_verdicts": {
+          "numerator": 12,
+          "denominator": 12,
+          "rate": 1.0
+        },
+        "witness_verified_recall": {
+          "numerator": 10,
+          "denominator": 10,
+          "rate": 1.0
+        },
+        "witness_validity": {
+          "numerator": 10,
+          "denominator": 10,
+          "rate": 1.0
+        },
+        "false_alarm": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "false_pass": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        }
+      },
+      "human_checklist": {
+        "counts": {
+          "observations": 0,
+          "correct_verdicts": 0,
+          "error_tasks": 0,
+          "detected_errors": 0,
+          "false_pass": 0,
+          "witness_valid": 0,
+          "witness_claimed": 0,
+          "no_mismatch_claims": 0,
+          "non_error_tasks": 0,
+          "false_alarm": 0
+        },
+        "correct_verdicts": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "witness_verified_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "witness_validity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "false_alarm": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "false_pass": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "llm_free_reading": {
+        "counts": {
+          "observations": 0,
+          "correct_verdicts": 0,
+          "error_tasks": 0,
+          "detected_errors": 0,
+          "false_pass": 0,
+          "witness_valid": 0,
+          "witness_claimed": 0,
+          "no_mismatch_claims": 0,
+          "non_error_tasks": 0,
+          "false_alarm": 0
+        },
+        "correct_verdicts": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "witness_verified_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "witness_validity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "false_alarm": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "false_pass": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "rejected_observations": [],
+    "paired_results": {
+      "human_checklist": {
+        "matched_tasks": 0,
+        "product_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "baseline_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "correct_count_difference": null
+      },
+      "llm_free_reading": {
+        "matched_tasks": 0,
+        "product_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "baseline_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "correct_count_difference": null
+      }
+    },
+    "note": "No superiority claim without actual matched human/LLM/product observations on the same tasks",
+    "tasks_prepared": 12,
+    "human_observations_supplied": 0,
+    "llm_observations_executed": 0
+  },
+  "provider_availability": {
+    "ollama_cli_available": false,
+    "openai_key_present": false,
+    "openai_model_configured": false,
+    "real_model_extraction_calls": 0,
+    "api_charge_microusd": 0,
+    "ollama_status": "unavailable",
+    "ollama_error_type": "ConnectTimeout",
+    "ollama_probe_latency_ms": 2288
+  },
+  "provider_execution": {
+    "requested": true,
+    "configured": false,
+    "configuration_error": "ollama_model_not_configured"
+  },
+  "model_and_effort_measurements": {
+    "real_provider_calls": 0,
+    "input_tokens_known_calls": null,
+    "output_tokens_known_calls": null,
+    "usage_known_call_coverage": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "charged_or_reserved_microusd_this_run": 0,
+    "model_latency_ms": null,
+    "human_edit_effort": null,
+    "note": "None means not measured, not zero effort/tokens. Prices/reservations use the shared project ledger; no synthetic API usage substituted."
+  },
+  "before_after_fix": {
+    "before_probe_version": "promotion-probes-0.1.0",
+    "after_probe_version": "promotion-probes-0.2.0",
+    "before_detection": {
+      "numerator": 834,
+      "denominator": 849,
+      "rate": 0.9823321554770318
+    },
+    "after_detection": {
+      "numerator": 849,
+      "denominator": 849,
+      "rate": 1.0
+    },
+    "cause": "Fractional baseline rewards with unknown rounding masked otherwise decidable eligibility/rate/cap differences",
+    "fix": "Shared integer-reward amount period for both rates; nonzero exact amounts even for minimum zero; unknown fractional probes retained; v0.1 replay retained"
+  },
+  "limits": [
+    "No real reviewer/session identities or gold approvals were created. R1/R2 remain pending if audit has no evidence",
+    "Original train/validation/test have been used for regression, including debugging this fix; no new holdout claim",
+    "Mechanical citation validity is separate from human-labelled semantic support",
+    "Known-error recall, scoped false pass, inconclusive coverage and equivalent-control false alarms have different denominators",
+    "No claim of workflow time saved, model superiority, ROI or MoMo financial losses from synthetic scenarios"
+  ],
+  "source_sha256": {
+    "app/__init__.py": "538a28fd07e6a5b0aedb3b87ed87d4e2f55888e693b594cea34dd98f24c94df0",
+    "app/adapters/__init__.py": "fc11de63246f5c6990ff08aaf854735887f6fa94c3b693b62a700ec8684de105",
+    "app/adapters/dataset.py": "af94b1bdde88172f738c2e706b3cdeeacf1efe51d0b9224fce0613f56d309470",
+    "app/adapters/public_seed.py": "16dcd6b8950ec111be245b21791f42b7677b9394a9d434f7888b12371ad4df1e",
+    "app/api.py": "4c6a26e393398b335d360afaa6763d22cdebebd033fd7b26da22b5bce1fa868b",
+    "app/cli.py": "0b86f4ca51af69f672d7f75b9aafc3c8fc6e64b6540555c5bd860bf2b9a8c35c",
+    "app/engine/__init__.py": "88dc11978ad4f0ca032125daf8b4455263576f0fbc5fb84e5022fc2e28432ec6",
+    "app/engine/evaluate.py": "09f5bb76eb0ee17e538f4766519e767eaf171cbff6be5603b119514913fdf4aa",
+    "app/extraction/__init__.py": "9125254274052d20cfc936c515800aef22387eaa4bab12d4954447ac820e1bdd",
+    "app/extraction/__main__.py": "a185248b391cbf7ef15df1692b404599fa2074daec46d58e5f67d65aefe358b5",
+    "app/extraction/models.py": "ee62c363eef28c2c362eff4261400b91142d76cd39ee33d78ad8074022743647",
+    "app/extraction/ports.py": "a61527c907316766b444fa5381901b980075bcfa1c29f883001d593f3db69c06",
+    "app/extraction/prompt.py": "98956ca0ebd37ba617cc902d5c8b3450e41dffe3ca44eb556e9db2fa04c47bbe",
+    "app/extraction/providers.py": "179344d4650943b4d799ca562172efb3106b285a15e0e5134bc6aa0508d498dd",
+    "app/extraction/service.py": "59054c884aed45b5d93f9e6a8a7987c34af464a932061cb783147b8ffe5e3cbf",
+    "app/extraction/validation.py": "8d4b821043e77800083dfcd398595d497562a1d2a90a815537a735adc377db7d",
+    "app/main.py": "a80fb606c91bac6d85cc5e5e0d7969a0fb111f145fdc4466048698bdb675d0ec",
+    "app/schemas.py": "8f642f09808b70dd2f61b68196b4f951ed8be282d715b3eca90aa616701f03b4",
+    "app/services/__init__.py": "87410c67e652de0f3ab62576a1943f410a97147ab00dcf867564f33cbc7636fb",
+    "app/services/bundles.py": "0b59387da9cbe2a9c6417c4a7c63b44524e4c38cf70a62307f027426261a4808",
+    "app/services/projects.py": "6433fd2925e89311e44a6a306270619a815ee79bc6add524a9f24d2c46591018",
+    "app/storage/__init__.py": "550f2433bf605e6e853c5c4dbc93d9ffe064a6db12fb6ff1160772755e8a93f3",
+    "app/storage/ports.py": "f5ddcdf8490305f64aede4c7febb025327eb1b073902181780fa1e05d7022906",
+    "app/storage/sqlite.py": "6b07e3c8f75417aefc70f8ff7cc8c9cf3858ec0150f5d0ef74d08ac8de92901e",
+    "app/verification/__init__.py": "e29f1e82412443ab070bda0bb558d528e4e5459fb4af1683634e592f10f18ed4",
+    "app/verification/__main__.py": "5e8c86edfaaf39634cb2582ef00c800b78526761cc2af9baae3518b622c6f647",
+    "app/verification/models.py": "b20fbd9007238a3d81b879241532b00a8c7604637a5af371d7ab790c491ac73e",
+    "app/verification/probes.py": "12c0e79ade965da12edba4cdd20df5cab9b3a596108351c4adf008e4399f36a9",
+    "app/verification/probes_v01.py": "682b585e890cdabff65689f3d84591a48615f0240416b6d2237708b88429d053",
+    "app/verification/replay.py": "dddeee8eb1d2d3fc9dc8b24ef72f494385d760df487e6f53db8b559d21183d9a",
+    "app/verification/runner.py": "a400cea5c0e4a26b35193b97e44610d1d4e7a496e03751d2193748cf429b3d21",
+    "app/workspace_samples.py": "8fc6705c444e78480cb6c1788f7ab2a646a310ebd9952bd83126c229b27f9096",
+    "evaluation/__init__.py": "9ad88e0bbec6c987eee1a34c5d96943732c199beb875701b8006655df8786c40",
+    "evaluation/__main__.py": "c1b6b4462b78094debf7789f6bcb1db0f96e76ebd0e85f6a25e3ee22fcc52082",
+    "evaluation/baselines.py": "037db814c68c4f97355ceaaf76205a605af087d24ad410825afc871d13a36ade",
+    "evaluation/common.py": "1747e8077d795015b97a88ff46a5a679fd26039a63d7ee6975007d468d0c2573",
+    "evaluation/engine_eval.py": "bcbdae4b56ff0f94d7a778e7c2c7cb38e20a0f4365f2846cd1474a43e66da3f8",
+    "evaluation/extraction_eval.py": "b9863d8997cdac2ad6241799b408764f99b17ecda0f4ca7a976e7d75678fd8b9",
+    "evaluation/model_tasks.py": "c01606bb5c228a991c2303c1318777d848a40aa70cab3081fc7786dfdfae4ff9",
+    "evaluation/reviews.py": "f81befa77b02bbdd406661e0061c667e71858064471b410cb3a7a8df7777d2d0",
+    "evaluation/runner.py": "95ad84f2462337b9fd385453cbece255b5793e2f16dde849c36d999f4541fb0c",
+    "evaluation/workflow_eval.py": "df373aad88c5916440718c8e81ab4b6ac6e37125f6c1bae82c303314b5cf95de"
+  }
+}

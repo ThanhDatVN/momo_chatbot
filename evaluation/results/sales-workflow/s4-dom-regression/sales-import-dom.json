@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "kind": "jsdom_actual_HTTP_synthetic_not_visual_QA",
+  "scenarios": {
+    "load_starter_does_not_write": true,
+    "field_errors_block_import": true,
+    "preview_has_no_commit_request": true,
+    "commit_reads_back_imported_catalog": true,
+    "user_session_preserved": true,
+    "repeat_replays_same_workspace": true,
+    "no_evaluation_labels_and_public_facts_separate": true,
+    "explicit_new_demo_gets_new_identity": true
+  },
+  "request_count": 11,
+  "real_model_calls": 0
+}

@@ -1,0 +1,27 @@
+{
+  "client_date": "2026-11-28",
+  "before": {
+    ".runtime/promotion.sqlite3": "389d3878cb112762f1d2911c26ca6db825f8ea6839f5ec4f21039de2822a4797",
+    ".runtime/promotion.sqlite3-wal": null,
+    ".runtime/local-server.json": "79b714f517de122a03c7f9ef4c2107d85441e5a0279226298c6d208ff0c3a5b1",
+    ".runtime/sales-s1-demo.sqlite3": "74efcd51af3b5aef948cb2afa9109ebd8d567e3138b8fd42cfe5f415c53f0826",
+    ".runtime/sales-s1-server.json": "bf50b0b25fc9505740d5cecc527a91991626516009a4cbbdfbbc0c1e873f8818"
+  },
+  "provider": {
+    "ollama_cli_available": false,
+    "openai_key_present": false,
+    "openai_model_configured": false,
+    "real_model_extraction_calls": 0,
+    "api_charge_microusd": 0,
+    "ollama_status": "unavailable",
+    "ollama_error_type": "ConnectTimeout",
+    "ollama_probe_latency_ms": 2559,
+    "configured": false,
+    "configuration_status": "ollama_model_not_configured"
+  },
+  "canonical_ledger": {
+    "limit_microusd": 5000000,
+    "charged_or_reserved_microusd": 0,
+    "calls": 0
+  }
+}

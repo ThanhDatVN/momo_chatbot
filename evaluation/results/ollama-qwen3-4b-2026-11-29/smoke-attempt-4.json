@@ -1,0 +1,62 @@
+{
+  "checked_at": "2026-11-29T14:27:06.793532+00:00",
+  "passed": false,
+  "model": "qwen3:4b",
+  "ollama_version": "0.40.19",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "bytes": 2497293931,
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "4.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "thinking_control": {
+    "values": [
+      true
+    ],
+    "default": true
+  },
+  "smoke": {
+    "answer": "Okay, so the user wants me to respond in Vietnamese only. Let me check the original query again. The user wrote: \"Hãy trả lời duy nhất bằng câu tiếng Việt: Chào bạn, tôi sẵn sàng hỗ trợ bán hàng.\"\n\nWait, they're asking me to respond with a single Vietnamese sentence that says \"Chào bạn, tôi sẵn sàng hỗ trợ bán hàng.\" But maybe they want me to confirm that I'm ready to help with sales. Wait, no, the instruction is to answer only in Vietnamese, and the example given is \"Chào bạn, tôi sẵn sàng hỗ trợ bán hàng.\" So the user",
+    "done_reason": "length",
+    "elapsed_seconds": 13.141,
+    "think_parameter": false,
+    "qwen_prompt_control": "official_empty_closed_think_prefill_raw_generate",
+    "thinking_characters": 0,
+    "load_seconds": 9.239,
+    "prompt_tokens": 36,
+    "output_tokens": 128,
+    "output_tokens_per_second": 34.02
+  },
+  "running_models": [
+    {
+      "name": "qwen3:4b",
+      "model": "qwen3:4b",
+      "size": 2813413292,
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-29T21:28:06.7914299+07:00",
+      "size_vram": 2411934514,
+      "context_length": 2048,
+      "runner": "llamacpp"
+    }
+  ],
+  "real_local_inference_calls": 4,
+  "paid_api_calls": 0,
+  "project_ai_configured": false,
+  "scope": "Runtime/model smoke only; not integrated UI or business quality acceptance."
+}

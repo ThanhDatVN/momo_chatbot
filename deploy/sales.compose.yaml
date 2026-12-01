@@ -1,0 +1,38 @@
+name: sales-trial
+services:
+  app:
+    build:
+      context: ..
+    restart: unless-stopped
+    init: true
+    env_file: .env.sales
+    environment:
+      PROMOTION_DB: /state/sales.sqlite3
+      PROMOTION_LEDGER_DB: /state/sales.sqlite3
+    volumes: [sales-state:/state]
+    expose: ["8000"]
+    read_only: true
+    tmpfs: ["/tmp:size=32m,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    stop_grace_period: 60s
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+  proxy:
+    image: caddy:2.10.2-alpine
+    restart: unless-stopped
+    environment:
+      PROMOTION_DOMAIN: ${PROMOTION_DOMAIN:?Set owned DNS name}
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - sales-caddy-data:/data
+      - sales-caddy-config:/config
+    depends_on:
+      app: {condition: service_healthy}
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+volumes:
+  sales-state:
+  sales-caddy-data:
+  sales-caddy-config:

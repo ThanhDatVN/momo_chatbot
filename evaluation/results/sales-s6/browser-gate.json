@@ -1,0 +1,18 @@
+{
+  "milestone": "6/S6",
+  "date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "status": "NOT_VERIFIED",
+  "tool": "cua.getState",
+  "browsers": [],
+  "error": "Browsers: Error: The browser access host is unavailable",
+  "unrelated_native_browser_sessions_accessed": false,
+  "screenshots": [],
+  "external_person_sessions": 0,
+  "pending": {
+    "width_css_px": [1440, 768, 390, 360],
+    "zoom_percent": [100, 200],
+    "checks": ["keyboard", "Escape/return focus", "sticky tray", "status announcements", "reduced motion", "long sources", "empty/loading/error/unknown/stale/409/quota"]
+  },
+  "DOM_does_not_replace_visual": true
+}

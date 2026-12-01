@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "checkpoints": {
+    "live_backup_sales_graphs_and_auth_verified": true,
+    "original_continues_after_snapshot": true,
+    "quota_counters_preserved_before_new_requests": true,
+    "restored_budget_held_without_model_call": true,
+    "snapshot_document_exact_before_restart": true,
+    "restore_locks_all_managed_keys": true,
+    "offline_owner_key_active_old_keys_stay_revoked": true,
+    "restored_runtime_disables_model_configuration": true,
+    "token_and_workspace_survive_restore": true,
+    "fresh_unauthorized_client_rejected": true,
+    "confirmed_order_replay_is_identical": true,
+    "new_owner_cannot_impersonate_old_care_actor": true,
+    "old_care_history_stays_identical": true,
+    "data_receipt_replays_after_restore": true,
+    "replays_do_not_change_business_document": true,
+    "care_context_reads_same_customer_and_order": true,
+    "source_and_backup_files_unchanged_by_restore": true
+  },
+  "cli": [
+    {
+      "command": "backup",
+      "result": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 7,
+        "charged_or_reserved_microusd": 0,
+        "managed_workspaces": 1,
+        "sha256": "f37830eb88e5bc60a60554d920cb469557075e600b0fef3c709254f346ff12c6",
+        "bytes": 212992
+      }
+    },
+    {
+      "command": "restore",
+      "result": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 7,
+        "charged_or_reserved_microusd": 5000000,
+        "managed_workspaces": 1,
+        "sha256": "e201f522fb44ea1829e83f4fb66cfdc514e04155c0aec78e7300907c7e0eb1a3",
+        "bytes": 212992,
+        "recovery_budget_hold": true,
+        "managed_access_locked": 1
+      }
+    },
+    {
+      "command": "recover_owner",
+      "result": {
+        "recovered": true
+      }
+    },
+    {
+      "command": "verify",
+      "result": {
+        "format": "sales-runtime-verification-1",
+        "integrity": "ok",
+        "projects": 1,
+        "sales_workspaces": 1,
+        "legacy_sales_workspaces": 0,
+        "other_projects": 0,
+        "authorization_joins": "ok",
+        "sales_graphs": "ok",
+        "http_quota_buckets": 7,
+        "charged_or_reserved_microusd": 5000000,
+        "managed_workspaces": 1
+      }
+    }
+  ],
+  "real_model_calls": 0,
+  "real_shop_or_reviewer": false,
+  "host_recovery": false,
+  "note": "Local disposable HTTP processes and new DB paths only; point-in-time recovery excludes later edits."
+}

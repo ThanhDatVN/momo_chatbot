@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "actual_process_restart": true,
+  "new_port_same_database": true,
+  "create_replay_before_stale_version": true,
+  "one_case": true,
+  "same_stored_case_and_packet_context_after_restart": true,
+  "comparison_excludes": "Only live policy evaluation timestamps; stored case/order/policy/evidence/history remain compared",
+  "reopened_status": "assigned",
+  "history_events": 7,
+  "unauthorized_replay_http": 404,
+  "changed_payload_http": 409,
+  "synthetic": true,
+  "real_model_calls": 0
+}

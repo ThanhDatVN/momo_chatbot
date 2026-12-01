@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-11-27T01:44:22.867353+07:00",
+  "official_rules_url": "https://techday.momo.vn/assets/docs/the-le-cuoc-thi.pdf",
+  "official_exam_url": "https://techday.momo.vn/content/exam.json",
+  "files": {
+    "app.js": "49b0f864b0f72325992d609f8863a42efeda19ffe1c677b008198aaed65f071a",
+    "config.js": "abf817c8f729b33a243830c2517fbeee7864a4598ad4a0fd6e1a3f448209d6ea",
+    "exam.json": "fe9d3e6329c7f13b109bb2f640d1d270f2da133cf37f3aa36de694fafc4c92c1",
+    "i18n.js": "5907430ed802c935ef74646dcedb67e2451f2198d7826bbf3acba69d9b3672e3",
+    "rules.pdf": "5f276a46aa7dce8a85b5f6891490564f7821927ee27496649a4b167e3b394bcb",
+    "topic.html": "3b9744a71f2c5349d7bff30990632fd0d7b92259c91e02452d3c0b9b0b90aa44",
+    "content.json": "0c33ac0d194ee3a2589050ae9b88c5f7dd4c1dbf6b37ff77c2548ff42f010735"
+  },
+  "registration_deadline": "2026-11-27T23:59:59+07:00",
+  "submission_deadline": "2026-12-03T23:59:59+07:00",
+  "service_required_until": "2026-12-11T23:59:59+07:00",
+  "required_artifacts": {
+    "guide": {
+      "format": "PDF",
+      "max_pages": 1,
+      "paper": "A4",
+      "working_public_url": true
+    },
+    "slides": {
+      "format": "PDF",
+      "max_pages": 10
+    },
+    "video": {
+      "format": "MP4",
+      "max_seconds": 180,
+      "actual_running_product": true
+    },
+    "source": {
+      "format": "ZIP",
+      "readme_disclosures": true
+    }
+  },
+  "team_registration_confirmed": false,
+  "submitted": false,
+  "official_site_content_url": "https://techday.momo.vn/content/content.json"
+}

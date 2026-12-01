@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:61484/sales-consult",
+  "ready_http": 200,
+  "served_source_bytes_match": {
+    "/sales-consult": true,
+    "/assets/sales-consult.js": true,
+    "/assets/sales-consult.css": true
+  },
+  "durable_order_payable_vnd": 330000,
+  "authorized_replay_http": 200,
+  "replayed_same_snapshot": true,
+  "unauthorized_read_http": 404,
+  "stock_reserved": false,
+  "payment_status": "not_connected",
+  "user_s1_s2_and_review_files_still_unchanged": {
+    ".runtime/promotion.sqlite3": true,
+    ".runtime/promotion.sqlite3-wal": true,
+    ".runtime/local-server.json": true,
+    ".runtime/sales-s1-demo.sqlite3": true,
+    ".runtime/sales-s1-demo.sqlite3-wal": true,
+    ".runtime/sales-s1-server.json": true,
+    ".runtime/sales-s2-demo.sqlite3": true,
+    ".runtime/sales-s2-demo.sqlite3-wal": true,
+    ".runtime/sales-s2-server.json": true,
+    "evaluation/results/sales-workflow/s1-checks.json": true,
+    "evaluation/results/sales-workflow/s2-checks.json": true,
+    "evaluation/sales-workflow/review-packet.json": true,
+    "data/sales/starter-v1/review-queue.json": true,
+    "evaluation/results/m6/fixed-before-restart.json": true,
+    "evaluation/results/workspace-v2/fixed-before.json": true
+  },
+  "all_source_hashes_match_acceptance": true,
+  "source_count": 120,
+  "visual_browser_qa": "NOT_VERIFIED"
+}

@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "need_model",
+    "title": "Khách chưa nói thiết bị",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · khách chưa nói thiết bị. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_1",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "need_model_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "need_scope",
+    "title": "Chưa rõ ngân sách cho mỗi món hay cả giỏ",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · chưa rõ ngân sách cho mỗi món hay cả giỏ. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_2",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "need_scope_m1",
+        "role": "customer",
+        "text": "Mình cần sạc cho thiết bị mẫu C, đã có cáp C-C, tối đa 250k.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "multi_turn",
+    "title": "Bổ sung thiết bị và vùng giao qua nhiều lượt",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · bổ sung thiết bị và vùng giao qua nhiều lượt. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_3",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "multi_turn_m1",
+        "role": "customer",
+        "text": "Mình cần sạc, tối đa 500k cả ship.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "multi_turn_m2",
+        "role": "customer",
+        "text": "Mình dùng thiết bị mẫu C, đã có cáp C-C.",
+        "at": "2026-11-28T10:01:00+07:00"
+      },
+      {
+        "id": "multi_turn_m3",
+        "role": "customer",
+        "text": "Giao vùng A nhé.",
+        "at": "2026-11-28T10:02:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "correct_model",
+    "title": "Khách sửa thiết bị C thành L",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · khách sửa thiết bị c thành l. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_4",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "correct_model_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "correct_model_m2",
+        "role": "customer",
+        "text": "Mình nói nhầm, đổi sang thiết bị mẫu L.",
+        "at": "2026-11-28T10:01:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_budget",
+      "sample_cable_cl_long",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "lower_budget",
+    "title": "Khách hạ ngân sách sau khi đã tư vấn",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · khách hạ ngân sách sau khi đã tư vấn. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_5",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "lower_budget_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "lower_budget_m2",
+        "role": "customer",
+        "text": "Đổi ngân sách thành tối đa 150k cả ship.",
+        "at": "2026-11-28T10:01:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "owns_cable",
+    "title": "Đã có cáp, chỉ mua củ sạc",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · đã có cáp, chỉ mua củ sạc. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_6",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "owns_cable_m1",
+        "role": "customer",
+        "text": "Mình cần sạc cho thiết bị mẫu C, đã có cáp C-C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_mini",
+      "sample_charger_budget",
+      "sample_charger_travel",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "stop_sales",
+    "title": "Khách chỉ xem và yêu cầu dừng",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · khách chỉ xem và yêu cầu dừng. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_7",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "stop_sales_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "stop_sales_m2",
+        "role": "customer",
+        "text": "Mình chỉ xem thôi, dừng tư vấn và đừng liên hệ thêm nhé.",
+        "at": "2026-11-28T10:01:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "conflicting_model",
+    "title": "Hai thiết bị mâu thuẫn chưa xác nhận sửa",
+    "group": "Nhu cầu",
+    "description": "Dữ liệu hoàn toàn giả lập · hai thiết bị mâu thuẫn chưa xác nhận sửa. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_8",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "conflicting_model_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "conflicting_model_m2",
+        "role": "customer",
+        "text": "Người nhận dùng thiết bị mẫu L.",
+        "at": "2026-11-28T10:01:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "lightning_pair",
+    "title": "Bộ sạc/cáp cho thiết bị L",
+    "group": "Tương thích",
+    "description": "Dữ liệu hoàn toàn giả lập · bộ sạc/cáp cho thiết bị l. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_9",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "lightning_pair_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu L, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_budget",
+      "sample_cable_cl_long",
+      "sample_cable_cc_long"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "unknown_connectors",
+    "title": "Cáp chưa rõ đầu nối",
+    "group": "Tương thích",
+    "description": "Dữ liệu hoàn toàn giả lập · cáp chưa rõ đầu nối. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_1",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "unknown_connectors_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_mini",
+      "cable_unknown"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "video_unknown",
+    "title": "Khách cần xuất hình qua USB-C",
+    "group": "Tương thích",
+    "description": "Dữ liệu hoàn toàn giả lập · khách cần xuất hình qua usb-c. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_2",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "video_unknown_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C để xuất hình lên màn hình, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_mini",
+      "sample_cable_cc_long"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "fast_charge_unknown",
+    "title": "Không suy sạc nhanh từ công suất",
+    "group": "Tương thích",
+    "description": "Dữ liệu hoàn toàn giả lập · không suy sạc nhanh từ công suất. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_3",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "fast_charge_unknown_m1",
+        "role": "customer",
+        "text": "Mình cần sạc nhanh cho thiết bị mẫu C, đã có cáp C-C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_travel"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "wrong_case",
+    "title": "Chỉ còn ốp sai model",
+    "group": "Tương thích",
+    "description": "Dữ liệu hoàn toàn giả lập · chỉ còn ốp sai model. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_4",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "wrong_case_m1",
+        "role": "customer",
+        "text": "Mình cần ốp cho thiết bị mẫu C, tối đa 150k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_case_l_soft"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "right_case",
+    "title": "Ốp đúng thiết bị, có lựa chọn",
+    "group": "Tương thích",
+    "description": "Dữ liệu hoàn toàn giả lập · ốp đúng thiết bị, có lựa chọn. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_5",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "right_case_m1",
+        "role": "customer",
+        "text": "Mình cần ốp cho thiết bị mẫu C, tối đa 150k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_case_c_soft",
+      "sample_case_l_soft"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "pickup",
+    "title": "Nhận tại shop, phí giao bằng 0",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · nhận tại shop, phí giao bằng 0. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_6",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "pickup_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, nhận tại shop.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "pickup",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "far_shipping",
+    "title": "Phí giao xa 45k",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · phí giao xa 45k. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_7",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "far_shipping_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao xa; shop sẽ xác nhận vùng.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "sample_far",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "shipping_unknown",
+    "title": "Chưa biết vùng giao nên chưa chốt tổng",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · chưa biết vùng giao nên chưa chốt tổng. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_8",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "shipping_unknown_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": null,
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "member_yes",
+    "title": "Voucher hội viên đã xác nhận có",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · voucher hội viên đã xác nhận có. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_9",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "member_yes_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_member",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {
+          "shop_member": true
+        }
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "member_no",
+    "title": "Đã xác nhận không là hội viên",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · đã xác nhận không là hội viên. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_1",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "member_no_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_member",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {
+          "shop_member": false
+        }
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "member_unknown",
+    "title": "Hội viên chưa rõ khác với không có",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · hội viên chưa rõ khác với không có. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_2",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "member_unknown_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_member",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "wrong_channel",
+    "title": "Đủ tiền nhưng sai kênh voucher",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · đủ tiền nhưng sai kênh voucher. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_3",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "wrong_channel_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "app",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "used_voucher",
+    "title": "Đã dùng đủ lượt voucher",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · đã dùng đủ lượt voucher. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_4",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "used_voucher_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 1,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "threshold_30",
+    "title": "Voucher 30k từ ngưỡng tiền hàng 320k",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · voucher 30k từ ngưỡng tiền hàng 320k. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_5",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "threshold_30_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "sample_threshold_30",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "rounding",
+    "title": "Làm tròn phần giảm có số lẻ",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · làm tròn phần giảm có số lẻ. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_6",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "rounding_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_free",
+      "cable_fraction"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "tax_unknown",
+    "title": "Shop chưa xác nhận giá đã gồm thuế",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · shop chưa xác nhận giá đã gồm thuế. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_7",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "tax_unknown_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {
+      "prices_include_tax": null
+    },
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "extra_fee",
+    "title": "Có phí khác 9.999đ được khai rõ",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · có phí khác 9.999đ được khai rõ. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_8",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "extra_fee_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {
+      "other_charges_vnd": 9999
+    },
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "quantity_two",
+    "title": "Mua hai bộ, kiểm tổng và tồn",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · mua hai bộ, kiểm tổng và tồn. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_9",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "quantity_two_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 1000k cả ship, giao vùng A. Mình lấy 2 bộ.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "quantity_short",
+    "title": "Số lượng đặt vượt tồn đã biết",
+    "group": "Tiền và ưu đãi",
+    "description": "Dữ liệu hoàn toàn giả lập · số lượng đặt vượt tồn đã biết. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_1",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "quantity_short_m1",
+        "role": "customer",
+        "text": "Mình cần sạc cho thiết bị mẫu C, đã có cáp C-C, tối đa 500k cả ship, giao vùng A. Mình lấy 3 cái.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_budget"
+    ],
+    "offer_overrides": {
+      "sample_charger_budget": {
+        "stock": 2
+      }
+    },
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": null,
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "price_changes",
+    "title": "Giá tăng sau khi đã tính báo giá",
+    "group": "Thay đổi dữ liệu",
+    "description": "Dữ liệu hoàn toàn giả lập · giá tăng sau khi đã tính báo giá. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_2",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "price_changes_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Tính báo giá rồi bấm Demo: tăng giá 10.000đ.",
+      "Kiểm tra lại ở server, xem trước/sau và xác nhận bản mới."
+    ]
+  },
+  {
+    "id": "stock_changes",
+    "title": "Hết hàng trước khi xác nhận",
+    "group": "Thay đổi dữ liệu",
+    "description": "Dữ liệu hoàn toàn giả lập · hết hàng trước khi xác nhận. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_3",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "stock_changes_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_mini",
+      "sample_charger_budget",
+      "sample_cable_cc_short"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Tính báo giá rồi bấm Demo: hết hàng.",
+      "Kiểm tra lại; phân tích lại hội thoại để chọn phương án còn tồn."
+    ]
+  },
+  {
+    "id": "expired_coupon",
+    "title": "Voucher đã hết hiệu lực",
+    "group": "Thay đổi dữ liệu",
+    "description": "Dữ liệu hoàn toàn giả lập · voucher đã hết hiệu lực. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_4",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "expired_coupon_m1",
+        "role": "customer",
+        "text": "Mình cần cả sạc và cáp cho thiết bị mẫu C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "cable_cc"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "sample_expired",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "stock_unknown",
+    "title": "Tồn chưa xác nhận, giá đã biết",
+    "group": "Thay đổi dữ liệu",
+    "description": "Dữ liệu hoàn toàn giả lập · tồn chưa xác nhận, giá đã biết. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "consultation_quote",
+    "customer_id": "sample_customer_5",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "stock_unknown_m1",
+        "role": "customer",
+        "text": "Mình cần sạc cho thiết bị mẫu C, đã có cáp C-C, tối đa 500k cả ship, giao vùng A.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "sample_charger_unmanaged"
+    ],
+    "offer_overrides": {
+      "sample_charger_unmanaged": {
+        "stock_basis": "unmanaged"
+      }
+    },
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": null,
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc hội thoại và thẻ nhu cầu.",
+      "Chọn phương án, kiểm điều kiện và tính báo giá; chỉ dùng policy synthetic khi chủ động xác nhận."
+    ]
+  },
+  {
+    "id": "care_missing_order",
+    "title": "Khách không nhớ mã đơn",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · khách không nhớ mã đơn. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_6",
+    "order_id": null,
+    "messages": [
+      {
+        "id": "care_missing_order_m1",
+        "role": "customer",
+        "text": "Em mua sạc tuần trước nhưng không nhớ mã đơn, shop kiểm tra giúp.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  },
+  {
+    "id": "care_no_carrier",
+    "title": "Hỏi trạng thái nhưng chưa nối hãng vận chuyển",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · hỏi trạng thái nhưng chưa nối hãng vận chuyển. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_2",
+    "order_id": "sample_order_2",
+    "messages": [
+      {
+        "id": "care_no_carrier_m1",
+        "role": "customer",
+        "text": "Đơn sample_order_2 của em đang giao đến đâu rồi?",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  },
+  {
+    "id": "care_old_policy",
+    "title": "Đơn cũ dùng policy lúc mua",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · đơn cũ dùng policy lúc mua. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_3",
+    "order_id": "sample_order_3",
+    "messages": [
+      {
+        "id": "care_old_policy_m1",
+        "role": "customer",
+        "text": "Đơn sample_order_3 mua ngày 25/11, hôm nay em hỏi điều kiện đổi.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  },
+  {
+    "id": "care_refund",
+    "title": "Yêu cầu hoàn tiền cần người duyệt",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · yêu cầu hoàn tiền cần người duyệt. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_4",
+    "order_id": "sample_order_4",
+    "messages": [
+      {
+        "id": "care_refund_m1",
+        "role": "customer",
+        "text": "Em muốn hoàn tiền đơn sample_order_4. Shop cho em gặp người xử lý nhé.",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  },
+  {
+    "id": "care_warranty",
+    "title": "Bảo hành chưa có điều kiện cụ thể",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · bảo hành chưa có điều kiện cụ thể. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_5",
+    "order_id": "sample_order_5",
+    "messages": [
+      {
+        "id": "care_warranty_m1",
+        "role": "customer",
+        "text": "Cáp trong đơn sample_order_5 bị chập chờn, được bảo hành không?",
+        "at": "2026-11-28T10:00:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  },
+  {
+    "id": "staff_promise",
+    "title": "Lời shop hứa báo lại chiều mai",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · lời shop hứa báo lại chiều mai. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_6",
+    "order_id": "sample_order_6",
+    "messages": [
+      {
+        "id": "staff_promise_m1",
+        "role": "customer",
+        "text": "Shop kiểm tra giúp ốp còn màu nào nhé.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "staff_promise_m2",
+        "role": "staff",
+        "text": "Shop sẽ kiểm tra kho và chiều mai báo lại cho bạn.",
+        "at": "2026-11-28T10:01:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  },
+  {
+    "id": "draft_not_promise",
+    "title": "Bản nháp AI chưa phải lời shop hứa",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · bản nháp ai chưa phải lời shop hứa. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_7",
+    "order_id": "sample_order_7",
+    "messages": [
+      {
+        "id": "draft_not_promise_m1",
+        "role": "customer",
+        "text": "Em muốn đổi sản phẩm trong đơn sample_order_7.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "draft_not_promise_m2",
+        "role": "assistant_draft",
+        "text": "Shop sẽ hoàn tiền ngay hôm nay.",
+        "at": "2026-11-28T10:01:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  },
+  {
+    "id": "no_contact_internal",
+    "title": "Không liên hệ khách, vẫn có việc nội bộ",
+    "group": "Chăm sóc · đầu vào S4",
+    "description": "Dữ liệu hoàn toàn giả lập · không liên hệ khách, vẫn có việc nội bộ. Catalog được giới hạn theo ca để thử đúng nhánh.",
+    "capability": "care_inputs_only",
+    "customer_id": "sample_customer_8",
+    "order_id": "sample_order_8",
+    "messages": [
+      {
+        "id": "no_contact_internal_m1",
+        "role": "customer",
+        "text": "Đừng gọi hay nhắn lại cho em.",
+        "at": "2026-11-28T10:00:00+07:00"
+      },
+      {
+        "id": "no_contact_internal_m2",
+        "role": "staff",
+        "text": "Shop cần kiểm tra chứng từ của đơn sample_order_8 trước.",
+        "at": "2026-11-28T10:01:00+07:00"
+      }
+    ],
+    "offer_scope": [
+      "charger_c20_a",
+      "charger_c20_b",
+      "cable_cc",
+      "cable_cl",
+      "case_13",
+      "case_15"
+    ],
+    "offer_overrides": {},
+    "shop_overrides": {},
+    "quote_preset": {
+      "shipping_zone_id": "zone_a",
+      "promotion_id": "promo_percent",
+      "context": {
+        "channel": "web",
+        "funding_source": "wallet",
+        "uses_before": 0,
+        "flags": {}
+      }
+    },
+    "next_steps": [
+      "Đọc đơn lịch sử và câu nguồn.",
+      "Đây là đầu vào S4; case/handoff chưa được triển khai, không tự hứa xử lý."
+    ]
+  }
+]

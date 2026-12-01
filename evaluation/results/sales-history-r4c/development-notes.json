@@ -1,0 +1,24 @@
+{
+  "initial_acceptance": {
+    "passed": true,
+    "python_test_counts": [
+      269,
+      7
+    ],
+    "dom_scenario_count": 157,
+    "archive": "initial-checks-before-legacy-history-ui.json"
+  },
+  "final_changes": [
+    "Added read-only rendering and HTTP/DOM coverage for pre-migration legacy snapshots.",
+    "Moved history below editing/review so daily data entry stays first.",
+    "Corrected UTF-8 messages introduced through Windows shell piping; final source text checked.",
+    "Final aggregate acceptance rerun passed with 158 DOM/HTTP cases and unchanged source hashes."
+  ],
+  "scope_limits": [
+    "Revision history and active provenance checked on synthetic stores; full closed-case archival and access cap compaction remain pending.",
+    "Local synthetic API/DOM checks; no real model, human review, visual browser or cloud acceptance.",
+    "R4c history and billing plan local checks completed. No model unlock/apply operation; real billing/model/shop/reviewer/host and R3 visual QA pending; S6/S7 packages remain old archives."
+  ],
+  "real_model_calls": 0,
+  "visual_browser_qa": false
+}

@@ -1,0 +1,188 @@
+{
+  "dataset_version": "promotion-data-0.1",
+  "seed": 20261126,
+  "generator_sha256": "299aec37d3b33aba2837f966fe0b755d73f1667a3ead61c7e0f57ec012042762",
+  "origin": "Entirely team-authored synthetic documents, configurations and transactions",
+  "label_method": "Integer oracle; validate_dataset.py cross-checks using an independent Decimal implementation",
+  "review_status": "Not a human-reviewed MoMo benchmark; run validate_dataset.py before use",
+  "split_policy": "Programs and exact canonical specs separated; format families separated. Vocabulary and rule families overlap.",
+  "limitations": [
+    "Finite templates; not real campaign distributions or loss frequencies",
+    "Single-transaction snapshots; no redemption sequences, refunds or concurrency",
+    "Public-policy drafts are excluded; no production MoMo configurations",
+    "Changed configs without a witness are excluded from confirmed-error labels; they are not proven equivalent",
+    "Test labels are on disk and must never enter a model prompt/RAG/training corpus",
+    "Not a sealed final holdout; a fresh human-authored set is still required"
+  ],
+  "counts": {
+    "train": {
+      "supported_policies": 60,
+      "scope_controls": 4,
+      "documents": 124,
+      "candidate_configs": 630,
+      "transactions": 1610,
+      "behavior_changes": 510,
+      "unwitnessed_changes": 0,
+      "equivalent_controls": 120,
+      "decisions": {
+        "eligible": 508,
+        "ineligible": 602,
+        "unsupported": 60,
+        "indeterminate": 440
+      },
+      "format_families": [
+        "sections",
+        "checklist"
+      ]
+    },
+    "validation": {
+      "supported_policies": 20,
+      "scope_controls": 4,
+      "documents": 44,
+      "candidate_configs": 210,
+      "transactions": 526,
+      "behavior_changes": 169,
+      "unwitnessed_changes": 1,
+      "equivalent_controls": 40,
+      "decisions": {
+        "eligible": 165,
+        "ineligible": 188,
+        "unsupported": 20,
+        "indeterminate": 153
+      },
+      "format_families": [
+        "operator_note"
+      ]
+    },
+    "test": {
+      "supported_policies": 20,
+      "scope_controls": 4,
+      "documents": 44,
+      "candidate_configs": 210,
+      "transactions": 534,
+      "behavior_changes": 170,
+      "unwitnessed_changes": 0,
+      "equivalent_controls": 40,
+      "decisions": {
+        "eligible": 175,
+        "ineligible": 196,
+        "unsupported": 20,
+        "indeterminate": 143
+      },
+      "format_families": [
+        "handover",
+        "qa_spec"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "inputs/train/documents.jsonl",
+      "rows": 124,
+      "bytes": 101541,
+      "sha256": "09a97d422c093fed4efb94713c06db9f88342a4fe41fa8592d4e8fac7c1375d2"
+    },
+    {
+      "path": "inputs/train/candidate_configs.jsonl",
+      "rows": 630,
+      "bytes": 302126,
+      "sha256": "53646a96098eb56ff79c390a445369900b2e9290f8ce6bd8ce4ef974c24f5563"
+    },
+    {
+      "path": "inputs/train/transactions.jsonl",
+      "rows": 1610,
+      "bytes": 380336,
+      "sha256": "edd038d7f67d3709dcd420d706ee15c500be4a3a7f3d401458cb6b4e212f0070"
+    },
+    {
+      "path": "labels/train/references.jsonl",
+      "rows": 64,
+      "bytes": 36768,
+      "sha256": "b9f89bfd86480212ef9ffd5527d08ea81fe13d1bf10ecc32e092d4d84afc6dd8"
+    },
+    {
+      "path": "labels/train/expected.jsonl",
+      "rows": 1610,
+      "bytes": 268470,
+      "sha256": "3f3c3ea7c3809e0174ffa47e7bdeb7e8791ae840322765242138cdcde79ebb92"
+    },
+    {
+      "path": "labels/train/candidate_labels.jsonl",
+      "rows": 630,
+      "bytes": 445751,
+      "sha256": "13e202f499d9f49a1ecdb83311b76e55d8b01c230ac6f81716d63fa6410746d6"
+    },
+    {
+      "path": "inputs/validation/documents.jsonl",
+      "rows": 44,
+      "bytes": 35706,
+      "sha256": "9f8f01610ab43af88a622fbd6f726111a3ecb9670126135f079cd5aff9e87363"
+    },
+    {
+      "path": "inputs/validation/candidate_configs.jsonl",
+      "rows": 210,
+      "bytes": 100411,
+      "sha256": "d6d65fe137fbc706af31b87e4061adc6098f080db5312f8af3b4fcf932818a91"
+    },
+    {
+      "path": "inputs/validation/transactions.jsonl",
+      "rows": 526,
+      "bytes": 124282,
+      "sha256": "a4920f3ed01785de075452ca3e374a94282cd253485ad2d71589b5a3047d1f2d"
+    },
+    {
+      "path": "labels/validation/references.jsonl",
+      "rows": 24,
+      "bytes": 12665,
+      "sha256": "1c5172cb9ffdc7cca0e4a9b63cf5e78a9d9a37a5aa3006858b541a74cc76de7e"
+    },
+    {
+      "path": "labels/validation/expected.jsonl",
+      "rows": 526,
+      "bytes": 87659,
+      "sha256": "f84694177a608219fdd91808812e8f5d497877dc6397cbf9736a20cf0ea41482"
+    },
+    {
+      "path": "labels/validation/candidate_labels.jsonl",
+      "rows": 210,
+      "bytes": 143666,
+      "sha256": "e3a5e4653aac1e92c905280d5c8f85ec184c86de4f77aaa693ec498e8be135d9"
+    },
+    {
+      "path": "inputs/test/documents.jsonl",
+      "rows": 44,
+      "bytes": 36167,
+      "sha256": "e700660fe77a69f0bfa935ef9a7e188d1179bd5987e018212d8484d93d6e4695"
+    },
+    {
+      "path": "inputs/test/candidate_configs.jsonl",
+      "rows": 210,
+      "bytes": 100622,
+      "sha256": "a010dc5e939accd601f830091d36df73d04b44d5bfb168e327c2a247e4881c74"
+    },
+    {
+      "path": "inputs/test/transactions.jsonl",
+      "rows": 534,
+      "bytes": 126140,
+      "sha256": "3f7794b81dfaba97ac1198f30c1d77a85da3c86b4a7b9dcf6613ad9dd2ab776c"
+    },
+    {
+      "path": "labels/test/references.jsonl",
+      "rows": 24,
+      "bytes": 12686,
+      "sha256": "db484cf773ea788884419542d3d2447dbb7f782714f8f7e46b68512cefaf5f41"
+    },
+    {
+      "path": "labels/test/expected.jsonl",
+      "rows": 534,
+      "bytes": 89021,
+      "sha256": "ad6256b4b6ed979712c61721c3100ba437aa4d4f9aafd209337b0833dd665dd0"
+    },
+    {
+      "path": "labels/test/candidate_labels.jsonl",
+      "rows": 210,
+      "bytes": 147782,
+      "sha256": "b05538c866812ee169e9ab41a3aaeb71bea0114c65e9a28003ad373ac0535112"
+    }
+  ]
+}

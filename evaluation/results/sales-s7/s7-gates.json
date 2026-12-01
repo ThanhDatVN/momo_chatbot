@@ -1,0 +1,24 @@
+{
+  "date_local": "2026-11-28",
+  "browser_visual": "NOT_VERIFIED",
+  "browser_error": "The browser access host is unavailable",
+  "footage_available": false,
+  "capture_taken": false,
+  "unrelated_browser_sessions_accessed": false,
+  "env_present": {
+    "OPENAI_API_KEY": false,
+    "PROMOTION_OPENAI_MODEL": false,
+    "PROMOTION_PUBLIC_URL": false,
+    "AWS_ACCESS_KEY_ID": false,
+    "AWS_PROFILE": false
+  },
+  "public_url": null,
+  "real_model_calls": 0,
+  "submitted": false,
+  "authoring_tools": {
+    "reportlab": "5.1.0",
+    "pypdf": "6.18.1",
+    "PyMuPDF": "2.1",
+    "Pillow": "12.3.0"
+  }
+}

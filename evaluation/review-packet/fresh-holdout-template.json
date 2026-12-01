@@ -1,0 +1,11 @@
+{
+  "status": "not_supplied_not_sealed",
+  "origin": null,
+  "reviewer": null,
+  "labelled_at": null,
+  "sealed_at": null,
+  "input_sha256": null,
+  "labels_sha256": null,
+  "instructions": "Create genuinely new cases, label without model/engine output, seal hashes before the first evaluation. Existing train/validation/test cannot be relabelled as unseen holdout.",
+  "cases": []
+}

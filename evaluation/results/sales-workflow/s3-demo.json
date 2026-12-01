@@ -1,0 +1,19 @@
+{
+  "database": ".runtime/sales-s3-demo.sqlite3",
+  "workspace_id": "sales_import_9f139c1cd63431f8647d2f7d8033f81b",
+  "conversation_id": "conv_95b70845a763422c902055521ff88f42",
+  "quote_id": "quote_1908ca783a3b4efdadcf29f5080e139d",
+  "order_id": "order_54b22b1433de442ca87fb08d56bde1e1",
+  "before_payable_vnd": 320000,
+  "after_payable_vnd": 330000,
+  "delta_vnd": 10000,
+  "replay_after_reopen": true,
+  "same_order_snapshot": true,
+  "stock_reserved": false,
+  "payment_status": "not_connected",
+  "kind": "quote_draft",
+  "amount_basis": "quote_snapshot",
+  "origin": "synthetic_native_rules_not_real_customer",
+  "human_approved": 0,
+  "real_model_calls": 0
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "reviewed_pages": 10,
+  "reviewer": "Codex agent in this S7 session; not independent human review",
+  "method": "Rendered with PyMuPDF at 1.5x; inspected guide and slides 1-9 individually with view_image",
+  "checks": [
+    "Vietnamese glyphs readable",
+    "no clipped or overlapping body/footer text observed",
+    "money totals match 320000 -> 330000 synthetic quote",
+    "coverage denominators and missing gates explicit",
+    "guide one A4, slides nine 16:9 pages"
+  ],
+  "pdf_sha256": {
+    "huong-dan-sales.pdf": "7213ebc72ede7d8f56e7582a9cc3c037641740252106cc0896498cc7eeb21793",
+    "slide-sales.pdf": "ded5d4d0daf4bc4688abf0db3cd89aa810be911af4bed8edc90b77a42a53cd1e"
+  },
+  "product_browser_review": false,
+  "capture_taken": false
+}

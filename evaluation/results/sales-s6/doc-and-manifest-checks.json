@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "missing_doc_targets": [],
+  "candidate_file_hash_mismatch": [],
+  "forbidden_candidate_files": [],
+  "runtime_data_files": 15,
+  "protected_files": 144,
+  "protected_changed": [],
+  "user_scope": "User explicitly chose to continue local preparation; no deployment requested in this session after clarification."
+}

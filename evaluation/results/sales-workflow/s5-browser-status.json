@@ -1,0 +1,20 @@
+{
+  "milestone": "5/S5",
+  "checked_date_local": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "status": "NOT_VERIFIED",
+  "attempts": [
+    {"tool": "cua.getState", "result": "Browsers: Error: The browser access host is unavailable", "browsers": []},
+    {"tool": "cua.createBrowserTab", "target": "dedicated chrome Sales QA session at localhost S5", "result": "The browser access host is unavailable"}
+  ],
+  "screenshots": [],
+  "unrelated_native_browser_sessions_accessed": false,
+  "dom_is_visual_substitute": false,
+  "pending_matrix": {
+    "viewport_css_px": [1440, 768, 390, 360],
+    "zoom_percent": [100, 200],
+    "interaction": ["Tab/Shift-Tab/Enter/Space", "Escape and return focus", "sticky tray and focus visibility", "status announcements with assistive technology", "long sources", "reduced motion"],
+    "states": ["empty", "loading", "error", "unknown", "stale", "409", "quota"]
+  },
+  "separate_technical_evidence": "s5-regression/s5-journey-dom.json"
+}

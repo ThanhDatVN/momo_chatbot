@@ -1,0 +1,85 @@
+{
+  "renderer": "PyMuPDF (Poppler unavailable)",
+  "pages": [
+    {
+      "file": "huong-dan-sales",
+      "page": 1,
+      "png": "tmp\\sales-s7-render\\huong-dan-sales-01.png",
+      "width": 595.2755737304688,
+      "height": 841.8897705078125,
+      "text_blocks": 17
+    },
+    {
+      "file": "slide-sales",
+      "page": 1,
+      "png": "tmp\\sales-s7-render\\slide-sales-01.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 6
+    },
+    {
+      "file": "slide-sales",
+      "page": 2,
+      "png": "tmp\\sales-s7-render\\slide-sales-02.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 6
+    },
+    {
+      "file": "slide-sales",
+      "page": 3,
+      "png": "tmp\\sales-s7-render\\slide-sales-03.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 11
+    },
+    {
+      "file": "slide-sales",
+      "page": 4,
+      "png": "tmp\\sales-s7-render\\slide-sales-04.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 10
+    },
+    {
+      "file": "slide-sales",
+      "page": 5,
+      "png": "tmp\\sales-s7-render\\slide-sales-05.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 7
+    },
+    {
+      "file": "slide-sales",
+      "page": 6,
+      "png": "tmp\\sales-s7-render\\slide-sales-06.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 12
+    },
+    {
+      "file": "slide-sales",
+      "page": 7,
+      "png": "tmp\\sales-s7-render\\slide-sales-07.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 11
+    },
+    {
+      "file": "slide-sales",
+      "page": 8,
+      "png": "tmp\\sales-s7-render\\slide-sales-08.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 9
+    },
+    {
+      "file": "slide-sales",
+      "page": 9,
+      "png": "tmp\\sales-s7-render\\slide-sales-09.png",
+      "width": 960.0,
+      "height": 540.0,
+      "text_blocks": 10
+    }
+  ]
+}

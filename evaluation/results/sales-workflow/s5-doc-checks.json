@@ -1,0 +1,30 @@
+{
+  "files_checked": [
+    "HANDOFF.md",
+    "README.md",
+    "topic/sales-s5-journey.md",
+    "topic/sales-experience.md",
+    "topic/sales-local-implementation.md",
+    "topic/sales-improvement-roadmap.md",
+    "topic/sales-assistant.md",
+    "topic/execution-plan.md",
+    "topic/README.md"
+  ],
+  "missing_local_targets": [],
+  "protected_files": 72,
+  "protected_changed": [],
+  "coverage_counts": {
+    "designed": 36,
+    "product_passed": 0,
+    "technical_passed_review_pending": 30,
+    "partial": 2,
+    "not_implemented_0_2": 4,
+    "P0": 30,
+    "P1": 6
+  },
+  "review_statuses": [
+    "pending"
+  ],
+  "coverage_inputs_expected_review_status_preserved_during_update": true,
+  "passed": true
+}

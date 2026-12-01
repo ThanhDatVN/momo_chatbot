@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "scenarios": {
+    "create_empty_shop_without_synthetic_data": true,
+    "customer_preview_does_not_write_or_invent_consent": true,
+    "product_draft_and_exact_preview_survive_reload": true,
+    "import_lost_response_retry_creates_no_duplicates": true,
+    "review_is_explicit_and_source_bound": true,
+    "consultation_uses_same_shop_customer_and_exact_catalog_device": true,
+    "reviewed_shop_quote_creates_draft_without_fixture_bypass": true,
+    "care_reads_same_customer_and_draft_order": true,
+    "workspace_switch_isolates_drafts_and_preserves_legacy_selection": true,
+    "edit_requires_review_again_and_keeps_confirmed_draft_snapshot": true
+  },
+  "real_model_calls": 0,
+  "visual_browser_qa": false
+}

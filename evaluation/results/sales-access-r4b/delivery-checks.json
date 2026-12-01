@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "acceptance_source_unchanged": true,
+  "source_changes": [],
+  "protected_before_implementation": 500,
+  "protected_changes": [],
+  "missing_document_links": [],
+  "demo_http_passed": true,
+  "demo_refreshed_after_final_acceptance": true,
+  "previous_task_demo_processes_stopped": false,
+  "real_model_calls": 0,
+  "real_members_provisioned": false,
+  "visual_browser_qa": false,
+  "public_host_recovery": false
+}
