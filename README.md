@@ -1,6 +1,6 @@
 # Trợ lý bán hàng - mã nguồn
 
-Bản giao diện ngày 01/12/2026 trên nền sales-0.3.0-ai-a1.5. Python 3.11, FastAPI, Pydantic, SQLite, HTML/CSS/JavaScript. AI local dùng Ollama với Qwen3:4b. Đây là source chuẩn bị nộp, chưa có URL public hoặc biên nhận.
+Bản cập nhật 02/12/2026 trên nền sales-0.3.0-ai-a1.5. Python 3.11, FastAPI, Pydantic, SQLite, HTML/CSS/JavaScript. Sản phẩm online: https://momo-contest-production.up.railway.app. Web dùng Railway Free; AI dùng Qwen3-4B tại Space ZeroGPU của đội. Bản local vẫn hỗ trợ Ollama/GGUF. Chưa có biên nhận nộp Form.
 
 ## Chạy tại máy
 
@@ -42,6 +42,6 @@ Ghi tin đúng vai trò, xem nhu cầu và câu nguồn, chọn hàng, tính ph�
 
 ## Khai báo và phạm vi
 
-Đọc `KHAI-BAO.md`, `THIRD_PARTY_NOTICES.md`, `third_party/` và các data card. Codex/ChatGPT hỗ trợ code, dữ liệu và tài liệu. Runtime AI Qwen3:4b qua Ollama đã có preview thật; dữ liệu synthetic do đội soạn, labels đánh giá nằm ngoài runtime/prompt. Chưa có dữ liệu shop thật trong gói, chưa kết nối API/giao dịch MoMo hoặc gửi tin thật. Các file font, model weights, môi trường cài đặt, DB, token và secret không nằm trong ZIP.
+Đọc `KHAI-BAO.md`, `THIRD_PARTY_NOTICES.md`, `third_party/` và các data card. Codex/ChatGPT hỗ trợ code, dữ liệu và tài liệu. Cả Ollama local và ZeroGPU cloud đã có preview thật, nhưng không đồng nhất fingerprint/độ chính xác. Dữ liệu synthetic do đội soạn, labels đánh giá nằm ngoài runtime/prompt. Chưa có dữ liệu shop thật trong gói, chưa kết nối API/giao dịch MoMo hoặc gửi tin thật. Font, model weights, môi trường cài đặt, DB, token và secret không nằm trong ZIP nguồn.
 
 Gói có script dữ liệu và kiểm thử. Các script dựng media chỉ chạy trên môi trường authoring có quyền quay cửa sổ, không phải dependency của ứng dụng. Coverage và giới hạn được ghi ở tài liệu đi kèm, không đồng nghĩa nghiệm thu người thật.

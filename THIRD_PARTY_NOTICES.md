@@ -1,5 +1,13 @@
 # Khai báo thư viện, AI và dữ liệu
 
+## Cập nhật bản online · 02/12/2026
+
+Web chạy FastAPI/SQLite trên Railway Free, AI chạy tại Space ZeroGPU của đội. `deploy/zerogpu/requirements.txt` pin Gradio 6.32.0 (trong metadata Space), spaces 0.52.1, PyTorch 2.12.1, Transformers 5.24.1, Accelerate 1.16.0 và Outlines 1.3.3. Đây là phụ thuộc môi trường Space, không được chép vào ZIP nguồn. Model cloud `Qwen/Qwen3-4B` pin revision `1cfa9a7208912126459214e8b04321603b3df60c`, dùng weights BF16; bản video dùng GGUF qua Ollama với fingerprint khác. Không phân phối model weights.
+
+Đã kiểm preview thật trên cả local và cloud, một ca mới qua HTTPS và giữ dữ liệu/quyền/nháp AI qua restart/redeploy. Đây không phải benchmark độ chính xác hoặc nghiệm thu người bán. Khóa AI server-only không có trong tài liệu BGK; guide chỉ có khóa của cửa hàng dữ liệu hư cấu.
+
+Nguồn thành phần: [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B), [Transformers](https://github.com/huggingface/transformers), [PyTorch](https://github.com/pytorch/pytorch), [Gradio](https://github.com/gradio-app/gradio), [Outlines](https://github.com/dottxt-ai/outlines). Đọc license tương ứng của từng thành phần khi cài đặt hoặc phân phối lại. Các ghi chép phía dưới giữ bối cảnh lịch sử trước bản online.
+
 Bản chuẩn bị 27/11/2026. Không có xác nhận quyền phát hành MoMo hoặc review nghiệp vụ nguồn thật.
 
 Cập nhật Sales 0.3: catalog ba sản phẩm mẫu và toàn bộ customer/task/order trong acceptance là synthetic, không phải hàng/giá/tồn hoặc khách MoMo. Workspace cho phép người dùng tự nhập dữ liệu riêng; token/key/DB không thuộc export source công khai. Chưa có model tư vấn/chăm sóc thật được đo. Prettier 3.6.2 được dùng một lần qua npm để định dạng HTML/CSS/JS, không là dependency runtime. Bộ PDF/ZIP cũ phía dưới là bản chuẩn bị ưu đãi lịch sử, chưa đại diện gói Sales.

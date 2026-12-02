@@ -1,5 +1,13 @@
 # Kế hoạch phát triển sau review · 28/11/2026
 
+## Chốt hồ sơ và bản online · 02/12/2026
+
+Đã triển khai https://momo-contest-production.up.railway.app từ nhánh GitHub `deploy/contest-2026-12-01`, chỉ dùng Railway Free và Space ZeroGPU miễn phí. Có volume SQLite, khóa cửa hàng hư cấu cho BGK, một lượt AI mới qua HTTPS và kiểm giữ dữ liệu/quyền/nháp qua restart/redeploy. Lỗi redeploy chọn Dockerfile local đã sửa bằng ghim `Dockerfile.free` trong service settings và biến build. [Bằng chứng](../evaluation/results/cloud-free-2026-12-02.json), [hướng triển khai](../deploy/cloud/FREE-DEPLOY.md).
+
+Guide 1 A4 và slide 8 trang đã cập nhật URL, truy cập và thông tin đội dreamer/TD26-YPAQAT. Video 02:56 không âm thanh, phụ đề gắn trong hình; tệp Drive tải không đăng nhập khớp byte với MP4 đã duyệt. Bộ hiện hành vẫn ở [nop-bai](../output/ban-nop-2026-12-01/nop-bai/); không tạo thêm thư mục output theo ngày.
+
+Ưu tiên còn lại: chốt source/hash/Git, gắn PDF/PDF/ZIP vào đúng Form bằng tài khoản đăng ký và lưu biên nhận. Không coi đóng gói là đã nộp. Sau nộp giữ nguyên bài/video/sản phẩm đến hết 11/12/2026. Restore trên host, nghiệm thu người bán và đo hiệu quả chưa đóng; giữ 30 full kỹ thuật / 2 partial / 4 F10 chưa làm / 0 reviewed thật. Các khối ngày trước phía dưới là lịch sử.
+
 ## Bản nộp sau kiểm duyệt giao diện · 01/12/2026
 
 Theo hướng dẫn nộp bổ sung do người dùng cung cấp, các tệp đã đạt giới hạn 1 MB/10 MB/100 MB tương ứng guide/slide/source. Trước nộp cần chốt URL public và tài khoản BGK trong guide, đồng thời tải MP4 02:56 lên Drive của đội, kiểm quyền xem bằng liên kết và dùng link tệp. Không dùng link localhost hoặc bản video 16 phút ở trường video demo.

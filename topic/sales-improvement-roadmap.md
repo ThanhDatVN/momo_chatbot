@@ -1,5 +1,7 @@
 # Cải tiến và các mốc hoàn thiện Trợ lý bán hàng
 
+**Hiện hành 02/12/2026:** đã có bản HTTPS Railway Free + ZeroGPU, truy cập BGK, AI thật và dữ liệu giữ qua restart/redeploy. Guide/slide/video/source chốt trong bộ hiện hành; video Drive mở không đăng nhập và khớp MP4 đã duyệt. Xem [kế hoạch cập nhật](sales-development-plan-2026-11-28.md), [bằng chứng cloud](../evaluation/results/cloud-free-2026-12-02.json) và [bộ hồ sơ](../output/ban-nop-2026-12-01/INDEX.html). Chưa có biên nhận Form, restore trên host hoặc nghiệm thu người bán. Các trạng thái local/online chưa đạt ghi ở ngày trước phía dưới là snapshot lịch sử.
+
 **Kế hoạch hiện hành 29/11:** [R1–R5, A1 và điều kiện nhận](sales-development-plan-2026-11-28.md). [A1 đã tích hợp Qwen3:4b thật](sales-ai-a1.md) trong Bán hàng: tóm tắt, câu hỏi, nháp có nguồn và kiểm tra trước copy. Tiếp tục chất lượng nháp, trích slot còn fallback, visual và người bán thật trước R4d archival/access/apply đối soát. R4a–R4c giữ runtime/quyền/lịch sử và khóa model sau restore; R5 sau các gate. Lịch/dự toán 54 giờ bên dưới là lịch sử, không là lượng việc còn lại. Chưa SSO, human/shop/online acceptance hoặc visual QA.
 
 **Chốt kế hoạch ngày 27/11/2026, giờ Việt Nam.** Xây một bàn làm việc giúp người bán hoàn thành ca tư vấn, báo giá và chăm sóc có căn cứ. Giữ phân khúc cửa hàng bán lẻ nhỏ; dùng phụ kiện điện thoại làm giả định triển khai cho demo hiện có, chưa coi là ngành người dùng đã xác nhận.

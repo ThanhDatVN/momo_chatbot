@@ -12,7 +12,7 @@ Không chọn gói Hobby/Pro, GPU tính giờ hoặc thêm phương thức thanh
 
 1. Chỉ triển khai trong workspace có plan `FREE`. Dùng một project mới nếu còn slot; nếu hết slot, thêm service Momo riêng vào project hiện có được chọn, không xóa hoặc ghi đè dịch vụ cũ.
 2. Kết nối đúng nhánh GitHub. Build từ `Dockerfile.free`, health check `/ready`, một replica, bật Serverless. Mount volume 500 MB tại `/state` trước deploy đầu.
-3. Biến thường: `PROMOTION_SALES_REMOTE_URL=https://datk4-momo-qwen3-4b.hf.space`. Đặt `MOMO_SERVICE_TOKEN` trong secret manager của service, cùng giá trị với secret ở Space. Không đặt `PROMOTION_SALES_AI_MODEL` ở service web; biến này chỉ dành cho Ollama chạy cùng máy.
+3. Biến thường: `RAILWAY_DOCKERFILE_PATH=Dockerfile.free` và `PROMOTION_SALES_REMOTE_URL=https://datk4-momo-qwen3-4b.hf.space`. Ghim cả đường dẫn Dockerfile trong service settings để lượt redeploy không quay về Dockerfile local có chỉ thị VOLUME. Đặt `MOMO_SERVICE_TOKEN` trong secret manager của service, cùng giá trị với secret ở Space. Không đặt `PROMOTION_SALES_AI_MODEL` ở service web; biến này chỉ dành cho Ollama chạy cùng máy.
 4. Không đưa token vào Git, URL, tài liệu BGK hoặc log. App kiểm HTTPS hostname Space, API version và model revision trước khi dùng kết quả. Fingerprint công khai không chứa credential.
 5. Tạo domain HTTPS của Railway, để port theo biến `PORT` của nền tảng. Test ngoài mạng, một lượt AI mới và dữ liệu qua restart/redeploy trước khi dùng domain trong hướng dẫn.
 
